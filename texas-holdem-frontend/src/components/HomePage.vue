@@ -55,6 +55,11 @@ export default {
                     title: "Blackjack Quiz",
                     description: "Test your Blackjack basic strategy knowledge with a quiz.",
                     path: "/blackjack-quiz"
+                },
+                {
+                    title: "NFL Weather O/U",
+                    description: "Outdoor NFL weather + Michigan sportsbook Over/Under OLS model, live watchlist, historical performance, and Risk of Ruin analytics.",
+                    path: "/nfl-weather"
                 }
             ]
         }

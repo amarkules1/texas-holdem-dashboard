@@ -1,0 +1,355 @@
+"""
+Resend email notification service for NFL Weather O/U bet triggers.
+
+Condenses multiple newly triggered bets from a single scrape run into ONE
+clean HTML + plain-text email per active subscriber (respecting each subscriber's
+notify_4d / notify_2d flags) and logs every send attempt to PostgreSQL `nfl_weather.email_logs`.
+"""
+import datetime
+import html
+import os
+import time
+
+import requests
+
+from nfl_weather.db import db_session, get_db_schema
+
+RESEND_API_URL = "https://api.resend.com/emails"
+
+
+def _utc_now_iso() -> str:
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def get_resend_config() -> dict:
+    api_key = os.environ.get("RESEND_API_KEY", "").strip()
+    from_email = os.environ.get(
+        "RESEND_FROM_EMAIL", "NFL Weather Alerts <onboarding@resend.dev>"
+    ).strip()
+    app_url = os.environ.get("APP_PUBLIC_URL", "http://localhost:5000/#/nfl-weather").strip().rstrip("/")
+    return {
+        "configured": bool(api_key),
+        "api_key": api_key,
+        "from_email": from_email,
+        "app_url": app_url,
+    }
+
+
+def _fmt_odds(odds) -> str:
+    if odds is None:
+        return "—"
+    n = int(round(float(odds)))
+    return f"+{n}" if n > 0 else f"{n}"
+
+
+def _fmt_weather(b: dict) -> str:
+    parts = []
+    if b.get("pred_wind_mph") is not None:
+        parts.append(f"{float(b['pred_wind_mph']):.1f} mph wind")
+    if b.get("pred_rain_in") and float(b["pred_rain_in"]) > 0:
+        parts.append(f"{float(b['pred_rain_in']):.3f}\" rain")
+    if b.get("pred_snow_in") and float(b["pred_snow_in"]) > 0:
+        parts.append(f"{float(b['pred_snow_in']):.3f}\" snow")
+    if b.get("pred_temp_f") is not None:
+        parts.append(f"{round(float(b['pred_temp_f']))}°F")
+    return " · ".join(parts) if parts else "—"
+
+
+def _strategy_label(strat: str) -> str:
+    return "4d 0.5 Under" if strat == "4d_under_0.5" else "2d 0.5 O/U"
+
+
+def build_digest_email(bets: list[dict], app_url: str, is_test: bool = False) -> tuple[str, str, str]:
+    """
+    Returns (subject, html_body, text_body) condensing 1..N triggered bets into a single email.
+    """
+    prefix = "[TEST] " if is_test else ""
+    if len(bets) == 1:
+        b = bets[0]
+        subject = (
+            f"{prefix}[NFL Weather Bet] {b['side'].upper()} {b['line']} "
+            f"— {b['matchup']} ({b['sportsbook']} {_fmt_odds(b['american_odds'])})"
+        )
+    else:
+        matchups = ", ".join(b["matchup"] for b in bets[:3])
+        extra = f" +{len(bets) - 3} more" if len(bets) > 3 else ""
+        subject = f"{prefix}[NFL Weather Bets] {len(bets)} New Triggers ({matchups}{extra})"
+
+    text_lines = [
+        f"{'TEST ' if is_test else ''}NFL Weather O/U — {len(bets)} New Bet Trigger{'s' if len(bets) != 1 else ''}",
+        "=" * 60,
+        "",
+    ]
+    for i, b in enumerate(bets, 1):
+        strat_lbl = _strategy_label(b["strategy"])
+        dev = float(b["predicted_deviation"])
+        text_lines.append(
+            f"{i}. {b['matchup']} ({b.get('venue_name') or 'Outdoor'}) — Kickoff: {b['kickoff_utc']}\n"
+            f"   Play:     {b['side'].upper()} {b['line']} ({_fmt_odds(b['american_odds'])}) @ {b['sportsbook']}\n"
+            f"   Strategy: {strat_lbl} | Model Edge: {dev:+.2f} pts | Stake: ${float(b.get('stake', 100)):.0f}\n"
+            f"   Weather:  {_fmt_weather(b)}\n"
+        )
+    text_lines.append(f"Dashboard: {app_url}")
+    text_body = "\n".join(text_lines)
+
+    rows_html = []
+    for b in bets:
+        side = str(b["side"]).upper()
+        side_bg = "#0ea5e9" if side == "UNDER" else "#f59e0b"
+        strat_lbl = html.escape(_strategy_label(b["strategy"]))
+        matchup = html.escape(str(b["matchup"]))
+        venue = html.escape(str(b.get("venue_name") or "Outdoor Stadium"))
+        kickoff = html.escape(str(b.get("kickoff_utc") or ""))
+        book = html.escape(str(b.get("sportsbook") or ""))
+        line_str = f"{float(b['line']):.1f}"
+        odds_str = html.escape(_fmt_odds(b.get("american_odds")))
+        dev_str = f"{float(b['predicted_deviation']):+.2f} pts"
+        weather_str = html.escape(_fmt_weather(b))
+        stake_str = f"${float(b.get('stake', 100)):.0f}"
+
+        rows_html.append(
+            f"""
+            <tr>
+              <td style="padding:12px 10px;border-bottom:1px solid #1e293b;">
+                <div style="font-weight:700;color:#f8fafc;font-size:14px;">{matchup}</div>
+                <div style="color:#94a3b8;font-size:12px;margin-top:2px;">{venue} &middot; {kickoff}</div>
+                <div style="color:#cbd5e1;font-size:12px;margin-top:4px;">{weather_str}</div>
+              </td>
+              <td style="padding:12px 10px;border-bottom:1px solid #1e293b;white-space:nowrap;">
+                <span style="display:inline-block;padding:3px 8px;border-radius:999px;background:{side_bg};color:#0b1120;font-weight:700;font-size:11px;">
+                  {side} {line_str}
+                </span>
+                <div style="color:#94a3b8;font-size:11px;margin-top:4px;">{strat_lbl}</div>
+              </td>
+              <td style="padding:12px 10px;border-bottom:1px solid #1e293b;white-space:nowrap;">
+                <div style="font-weight:700;color:#f8fafc;font-size:13px;">{book}</div>
+                <div style="color:#38bdf8;font-size:12px;">Odds: {odds_str}</div>
+              </td>
+              <td style="padding:12px 10px;border-bottom:1px solid #1e293b;text-align:right;white-space:nowrap;">
+                <div style="font-weight:700;color:#4ade80;font-size:13px;">{dev_str}</div>
+                <div style="color:#94a3b8;font-size:11px;">Stake: {stake_str}</div>
+              </td>
+            </tr>
+            """
+        )
+
+    banner = (
+        '<div style="background:#78350f;color:#fef3c7;padding:8px 12px;border-radius:6px;'
+        'font-size:12px;margin-bottom:14px;"><strong>TEST ALERT:</strong> Sample condensed digest verifying Resend delivery.</div>'
+        if is_test else ""
+    )
+
+    html_body = f"""<!DOCTYPE html>
+<html>
+<body style="margin:0;padding:20px;background:#0b1120;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#e2e8f0;">
+  <div style="max-width:680px;margin:0 auto;background:#111827;border:1px solid #24324d;border-radius:12px;padding:22px;">
+    {banner}
+    <h2 style="margin:0 0 6px;color:#f8fafc;font-size:19px;">
+      NFL Weather O/U — {len(bets)} New Bet Trigger{'s' if len(bets) != 1 else ''}
+    </h2>
+    <p style="margin:0 0 16px;color:#94a3b8;font-size:13px;">
+      Triggered at single-shot 96h (4d) / 48h (2d) evaluation mark using best available Michigan sportsbook line.
+    </p>
+    <table style="width:100%;border-collapse:collapse;background:#0f172a;border:1px solid #1e293b;border-radius:8px;overflow:hidden;">
+      <thead>
+        <tr style="background:#151f33;color:#94a3b8;font-size:11px;text-transform:uppercase;letter-spacing:0.05em;">
+          <th style="padding:9px 10px;text-align:left;">Game &amp; Forecast</th>
+          <th style="padding:9px 10px;text-align:left;">Play</th>
+          <th style="padding:9px 10px;text-align:left;">Best Book</th>
+          <th style="padding:9px 10px;text-align:right;">Model Edge</th>
+        </tr>
+      </thead>
+      <tbody>
+        {"".join(rows_html)}
+      </tbody>
+    </table>
+    <div style="margin-top:18px;display:flex;justify-content:space-between;align-items:center;">
+      <a href="{html.escape(app_url)}" style="display:inline-block;padding:9px 16px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:8px;font-weight:600;font-size:13px;">
+        Open Dashboard &rarr;
+      </a>
+    </div>
+    <p style="margin:16px 0 0;color:#64748b;font-size:11px;">
+      Sent automatically by NFL Weather O/U Edge. Manage alert preferences in the Admin panel.
+    </p>
+  </div>
+</body>
+</html>"""
+
+    return subject, html_body, text_body
+
+
+def _send_via_resend(api_key: str, from_email: str, to_email: str, subject: str, html_body: str, text_body: str) -> tuple[bool, str | None, str | None]:
+    try:
+        r = requests.post(
+            RESEND_API_URL,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "from": from_email,
+                "to": [to_email],
+                "subject": subject,
+                "html": html_body,
+                "text": text_body,
+            },
+            timeout=15,
+        )
+        data = {}
+        try:
+            data = r.json()
+        except Exception:
+            pass
+        if 200 <= r.status_code < 300:
+            return True, str(data.get("id") or ""), None
+        err = data.get("message") or data.get("error") or f"HTTP {r.status_code}: {r.text[:200]}"
+        return False, None, str(err)
+    except Exception as exc:
+        return False, None, str(exc)
+
+
+def _log_email_attempt(cur, recipient: str, subject: str, bet_count: int, ok: bool, provider_id: str | None, error: str | None, schema: str | None = None):
+    sc = schema or get_db_schema()
+    cur.execute(
+        f"""
+        INSERT INTO {sc}.email_logs (sent_at, recipient, subject, bet_count, status, provider_id, error)
+        VALUES (%s, %s, %s, %s, %s, %s, %s)
+        """,
+        (_utc_now_iso(), recipient, subject, bet_count, "sent" if ok else "failed", provider_id, error),
+    )
+
+
+def send_bet_trigger_alerts(new_bets: list[dict], conn_string: str | None = None) -> dict:
+    """
+    Condenses newly triggered bets into ONE email per active subscriber matching their
+    strategy preferences (notify_4d / notify_2d) and sends via Resend.
+    """
+    if not new_bets:
+        return {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "no_new_bets"}
+
+    cfg = get_resend_config()
+    if not cfg["configured"]:
+        return {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "RESEND_API_KEY not configured"}
+
+    sc = get_db_schema()
+    with db_session(conn_string) as (_, cur):
+        cur.execute(
+            f"SELECT email, name, notify_4d, notify_2d FROM {sc}.email_subscribers WHERE active = 1 ORDER BY id ASC"
+        )
+        subs = [dict(r) for r in cur.fetchall()]
+
+    if not subs:
+        return {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "no_active_subscribers"}
+
+    attempted = sent = failed = 0
+    errors = []
+
+    for idx, sub in enumerate(subs):
+        matching = [
+            b for b in new_bets
+            if (b["strategy"] == "4d_under_0.5" and sub["notify_4d"])
+            or (b["strategy"] == "2d_both_0.5" and sub["notify_2d"])
+        ]
+        if not matching:
+            continue
+
+        subject, html_body, text_body = build_digest_email(matching, cfg["app_url"], is_test=False)
+        ok, provider_id, err = _send_via_resend(
+            cfg["api_key"], cfg["from_email"], sub["email"], subject, html_body, text_body
+        )
+        attempted += 1
+        if ok:
+            sent += 1
+        else:
+            failed += 1
+            errors.append(f"{sub['email']}: {err}")
+
+        with db_session(conn_string) as (_, cur):
+            _log_email_attempt(cur, sub["email"], subject, len(matching), ok, provider_id, err, schema=sc)
+
+        if idx < len(subs) - 1:
+            time.sleep(0.6)
+
+    return {
+        "attempted": attempted,
+        "sent": sent,
+        "failed": failed,
+        "errors": errors,
+    }
+
+
+def send_test_email(target_email: str | None = None, conn_string: str | None = None) -> dict:
+    """
+    Sends a realistic condensed 2-bet sample email via Resend so the admin can verify
+    RESEND_API_KEY, sender domain, and formatting before games hit the 96h/48h marks.
+    """
+    cfg = get_resend_config()
+    if not cfg["configured"]:
+        raise RuntimeError("RESEND_API_KEY is not set. Add it to .env and restart the server.")
+
+    sc = get_db_schema()
+    recipients = []
+    if target_email and target_email.strip():
+        recipients = [target_email.strip().lower()]
+    else:
+        with db_session(conn_string) as (_, cur):
+            cur.execute(f"SELECT email FROM {sc}.email_subscribers WHERE active = 1 ORDER BY id ASC")
+            recipients = [r["email"] for r in cur.fetchall()]
+    if not recipients:
+        raise RuntimeError("No recipient specified and no active subscribers on the email list.")
+
+    sample_bets = [
+        {
+            "game_id": 0,
+            "matchup": "CIN @ CLE",
+            "venue_name": "Huntington Bank Field",
+            "kickoff_utc": "2026-12-06T18:00:00Z",
+            "strategy": "2d_both_0.5",
+            "side": "Under",
+            "sportsbook": "BetMGM",
+            "line": 42.5,
+            "american_odds": -110,
+            "predicted_deviation": -3.37,
+            "pred_wind_mph": 21.4,
+            "pred_rain_in": 0.113,
+            "pred_snow_in": 0.0,
+            "pred_temp_f": 57.7,
+            "stake": 100.0,
+        },
+        {
+            "game_id": 0,
+            "matchup": "BUF @ NE",
+            "venue_name": "Gillette Stadium",
+            "kickoff_utc": "2026-12-06T21:25:00Z",
+            "strategy": "2d_both_0.5",
+            "side": "Over",
+            "sportsbook": "FanDuel",
+            "line": 43.5,
+            "american_odds": -108,
+            "predicted_deviation": 1.07,
+            "pred_wind_mph": 4.9,
+            "pred_rain_in": 0.0,
+            "pred_snow_in": 0.0,
+            "pred_temp_f": 37.7,
+            "stake": 100.0,
+        },
+    ]
+
+    subject, html_body, text_body = build_digest_email(sample_bets, cfg["app_url"], is_test=True)
+    sent = failed = 0
+    errors = []
+    for idx, rcpt in enumerate(recipients):
+        ok, provider_id, err = _send_via_resend(
+            cfg["api_key"], cfg["from_email"], rcpt, subject, html_body, text_body
+        )
+        if ok:
+            sent += 1
+        else:
+            failed += 1
+            errors.append(f"{rcpt}: {err}")
+        with db_session(conn_string) as (_, cur):
+            _log_email_attempt(cur, rcpt, subject, len(sample_bets), ok, provider_id, err, schema=sc)
+        if idx < len(recipients) - 1:
+            time.sleep(0.6)
+
+    return {"sent": sent, "failed": failed, "recipients": recipients, "errors": errors}

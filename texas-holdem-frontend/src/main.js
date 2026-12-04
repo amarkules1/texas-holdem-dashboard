@@ -16,6 +16,7 @@ import OutsTracker from './components/OutsTracker.vue'
 import BlackjackStrategy from './components/BlackjackStrategy.vue'
 import BlackjackQuiz from './components/BlackjackQuiz.vue'
 import BetSummary from './components/BetSummary.vue'
+import NflWeatherPage from './components/nfl_weather/NflWeatherPage.vue'
 
 const router = createRouter({
     history: createWebHashHistory(),
@@ -29,6 +30,8 @@ const router = createRouter({
         { path: '/blackjack-strategy', component: BlackjackStrategy },
         { path: '/blackjack-quiz', component: BlackjackQuiz },
         { path: '/bet-analysis', component: BetSummary },
+        { path: '/nfl-weather', component: NflWeatherPage },
+        { path: '/nfl-weather/admin', component: NflWeatherPage, props: { initialTab: 'admin' } },
         { path: '/', redirect: '/home' }
     ]
 })

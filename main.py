@@ -15,6 +15,8 @@ from texas_hold_em_utils.outs_counter import OutsMetrics
 from game_tracking.game_tracker import GameTracker
 from game_tracking.player_round_stats_repository import PlayerRoundStatsRepository
 from betting_odds.odds_functions import get_bet_summary, get_bet_summary_multi
+from nfl_weather.db import init_db as init_nfl_weather_db
+from nfl_weather.routes import nfl_weather_bp
 
 # create console logger and file logger
 
@@ -40,6 +42,9 @@ _ = load_dotenv(find_dotenv())
 preflop_stats_repo = PreflopStatsRepository()
 player_round_stats_repo = PlayerRoundStatsRepository()
 game_tracker = GameTracker(player_round_stats_repo=player_round_stats_repo)
+
+init_nfl_weather_db()
+app.register_blueprint(nfl_weather_bp)
 
 
 @app.route('/')

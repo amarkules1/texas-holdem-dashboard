@@ -1,0 +1,477 @@
+.nfl-weather-page {
+  --nw-bg: #0b1120;
+  --nw-bg-elev: #111827;
+  --nw-bg-card: #151f33;
+  --nw-bg-hover: #1c2942;
+  --nw-border: #24324d;
+  --nw-text: #f1f5f9;
+  --nw-text-muted: #94a3b8;
+  --nw-text-dim: #64748b;
+  --nw-accent: #38bdf8;
+  --nw-accent-bg: rgba(56, 189, 248, 0.12);
+  --nw-green: #22c55e;
+  --nw-green-bg: rgba(34, 197, 94, 0.14);
+  --nw-red: #f87171;
+  --nw-red-bg: rgba(248, 113, 113, 0.14);
+  --nw-amber: #fbbf24;
+  --nw-amber-bg: rgba(251, 191, 36, 0.14);
+  --nw-purple: #a78bfa;
+  --nw-purple-bg: rgba(167, 139, 250, 0.14);
+  --nw-radius: 10px;
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: var(--nw-bg);
+  color: var(--nw-text);
+  line-height: 1.45;
+  text-align: left;
+  border-radius: 12px;
+  max-width: 1440px;
+  margin: 0 auto 24px;
+  padding: 22px 24px 48px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.nfl-weather-page *,
+.nfl-weather-page *::before,
+.nfl-weather-page *::after {
+  box-sizing: border-box;
+}
+
+/* Header */
+.nfl-weather-page .nw-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--nw-border);
+}
+
+.nfl-weather-page .nw-brand h1 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--nw-text);
+}
+
+.nfl-weather-page .nw-brand-sub {
+  color: var(--nw-text-muted);
+  font-size: 0.85rem;
+  margin-top: 3px;
+}
+
+.nfl-weather-page .nw-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.nfl-weather-page .nw-meta-chip {
+  font-size: 0.8rem;
+  color: var(--nw-text-muted);
+  background: var(--nw-bg-card);
+  border: 1px solid var(--nw-border);
+  padding: 7px 12px;
+  border-radius: 8px;
+}
+
+.nfl-weather-page .nw-meta-chip strong {
+  color: var(--nw-text);
+}
+
+/* Buttons */
+.nfl-weather-page .nw-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid var(--nw-border);
+  background: var(--nw-bg-card);
+  color: var(--nw-text);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.nfl-weather-page .nw-btn:hover:not(:disabled) {
+  background: var(--nw-bg-hover);
+  border-color: var(--nw-accent);
+  color: var(--nw-text);
+}
+
+.nfl-weather-page .nw-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.nfl-weather-page .nw-btn-primary {
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+  border-color: transparent;
+  color: #fff;
+}
+
+.nfl-weather-page .nw-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+  border-color: transparent;
+  color: #fff;
+}
+
+.nfl-weather-page .nw-btn-danger {
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-color: rgba(248, 113, 113, 0.35);
+  color: var(--nw-red);
+}
+
+.nfl-weather-page .nw-btn-danger:hover:not(:disabled) {
+  background: var(--nw-red-bg);
+  border-color: var(--nw-red);
+  color: var(--nw-red);
+}
+
+/* Toast banner */
+.nfl-weather-page .nw-toast {
+  margin-bottom: 18px;
+  padding: 12px 16px;
+  border-radius: var(--nw-radius);
+  font-size: 0.86rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.nfl-weather-page .nw-toast-ok {
+  background: var(--nw-green-bg);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #bbf7d0;
+}
+
+.nfl-weather-page .nw-toast-err {
+  background: var(--nw-red-bg);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  color: #fecaca;
+}
+
+/* KPI Grid */
+.nfl-weather-page .nw-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.nfl-weather-page .nw-kpi-card {
+  background: var(--nw-bg-card);
+  border: 1px solid var(--nw-border);
+  border-radius: var(--nw-radius);
+  padding: 15px 17px;
+}
+
+.nfl-weather-page .nw-kpi-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--nw-text-muted);
+  font-weight: 600;
+}
+
+.nfl-weather-page .nw-kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin-top: 5px;
+  letter-spacing: -0.02em;
+}
+
+.nfl-weather-page .nw-kpi-sub {
+  font-size: 0.79rem;
+  color: var(--nw-text-muted);
+  margin-top: 4px;
+}
+
+/* Tabs */
+.nfl-weather-page .nw-tabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 1px solid var(--nw-border);
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+.nfl-weather-page .nw-tab-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--nw-text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 11px 16px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.nfl-weather-page .nw-tab-btn:hover {
+  color: var(--nw-text);
+}
+
+.nfl-weather-page .nw-tab-btn.active {
+  color: var(--nw-accent);
+  border-bottom-color: var(--nw-accent);
+}
+
+/* Panels / Cards */
+.nfl-weather-page .nw-card {
+  background: var(--nw-bg-card);
+  border: 1px solid var(--nw-border);
+  border-radius: var(--nw-radius);
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.nfl-weather-page .nw-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.nfl-weather-page .nw-card-title {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--nw-text);
+}
+
+.nfl-weather-page .nw-card-subtitle {
+  font-size: 0.82rem;
+  color: var(--nw-text-muted);
+  margin-top: 2px;
+}
+
+.nfl-weather-page .nw-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
+  gap: 18px;
+}
+
+/* Filters */
+.nfl-weather-page .nw-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.nfl-weather-page .nw-pill-group {
+  display: inline-flex;
+  background: var(--nw-bg-elev);
+  border: 1px solid var(--nw-border);
+  border-radius: 8px;
+  padding: 2px;
+}
+
+.nfl-weather-page .nw-pill-btn {
+  background: transparent;
+  border: none;
+  color: var(--nw-text-muted);
+  font-size: 0.79rem;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nfl-weather-page .nw-pill-btn.active {
+  background: var(--nw-accent-bg);
+  color: var(--nw-accent);
+}
+
+.nfl-weather-page .nw-input {
+  background: var(--nw-bg-elev);
+  border: 1px solid var(--nw-border);
+  color: var(--nw-text);
+  border-radius: 8px;
+  padding: 7px 11px;
+  font-size: 0.83rem;
+  outline: none;
+}
+
+.nfl-weather-page .nw-input:focus {
+  border-color: var(--nw-accent);
+}
+
+/* Tables */
+.nfl-weather-page .nw-table-wrap {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--nw-border);
+}
+
+.nfl-weather-page table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.83rem;
+  color: var(--nw-text);
+}
+
+.nfl-weather-page th {
+  background: var(--nw-bg-elev);
+  color: var(--nw-text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.71rem;
+  letter-spacing: 0.05em;
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--nw-border);
+  white-space: nowrap;
+}
+
+.nfl-weather-page td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(36, 50, 77, 0.55);
+  vertical-align: middle;
+}
+
+.nfl-weather-page tbody tr:hover {
+  background: rgba(56, 189, 248, 0.04);
+}
+
+.nfl-weather-page tbody tr.nw-row-pending {
+  background: rgba(56, 189, 248, 0.08);
+}
+
+.nfl-weather-page tbody tr.nw-row-highlight {
+  background: rgba(251, 191, 36, 0.1);
+}
+
+.nfl-weather-page .nw-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.nfl-weather-page .nw-pos { color: var(--nw-green); font-weight: 600; }
+.nfl-weather-page .nw-neg { color: var(--nw-red); font-weight: 600; }
+.nfl-weather-page .nw-muted { color: var(--nw-text-muted); }
+.nfl-weather-page .nw-dim { color: var(--nw-text-dim); }
+
+/* Badges */
+.nfl-weather-page .nw-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.nfl-weather-page .nw-badge-under   { background: rgba(56, 189, 248, 0.15); color: #7dd3fc; }
+.nfl-weather-page .nw-badge-over    { background: rgba(251, 191, 36, 0.15); color: #fde68a; }
+.nfl-weather-page .nw-badge-won     { background: var(--nw-green-bg); color: var(--nw-green); }
+.nfl-weather-page .nw-badge-lost    { background: var(--nw-red-bg); color: var(--nw-red); }
+.nfl-weather-page .nw-badge-push    { background: rgba(148, 163, 184, 0.16); color: #cbd5e1; }
+.nfl-weather-page .nw-badge-pending { background: rgba(34, 197, 94, 0.22); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.45); }
+.nfl-weather-page .nw-badge-4d      { background: var(--nw-green-bg); color: #86efac; }
+.nfl-weather-page .nw-badge-2d      { background: var(--nw-purple-bg); color: #c4b5fd; }
+.nfl-weather-page .nw-badge-live    { background: rgba(244, 63, 94, 0.18); color: #fda4af; }
+.nfl-weather-page .nw-badge-cv      { background: rgba(148, 163, 184, 0.12); color: var(--nw-text-muted); }
+
+.nfl-weather-page .nw-weather-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 0.74rem;
+  color: var(--nw-text-muted);
+}
+
+.nfl-weather-page .nw-w-chip {
+  background: var(--nw-bg-elev);
+  border: 1px solid var(--nw-border);
+  padding: 1px 6px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.nfl-weather-page .nw-w-chip-hot {
+  border-color: rgba(251, 191, 36, 0.45);
+  color: #fde68a;
+}
+
+/* Code snippet */
+.nfl-weather-page pre.nw-code-block {
+  background: #070c17;
+  border: 1px solid var(--nw-border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 0.8rem;
+  overflow-x: auto;
+  color: #7dd3fc;
+  margin: 0;
+}
+
+.nfl-weather-page code {
+  color: #7dd3fc;
+}
+
+/* Charts */
+.nfl-weather-page .nw-svg-chart {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.nfl-weather-page .nw-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.78rem;
+  color: var(--nw-text-muted);
+  margin-top: 8px;
+}
+
+.nfl-weather-page .nw-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nfl-weather-page .nw-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.nfl-weather-page .nw-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: nw-spin 0.75s linear infinite;
+}
+
+@keyframes nw-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 760px) {
+  .nfl-weather-page { padding: 14px 12px 36px; border-radius: 0; }
+  .nfl-weather-page .nw-grid-2 { grid-template-columns: 1fr; }
+}

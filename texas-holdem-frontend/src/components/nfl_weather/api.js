@@ -68,38 +68,20 @@ export function formatLocalDateTime(iso, fallback = '—') {
   }).format(d)
 }
 
-function toLocalYmd(date) {
-  const y = date.getFullYear()
-  const m = String(date.getMonth() + 1).padStart(2, '0')
-  const d = String(date.getDate()).padStart(2, '0')
-  return `${y}-${m}-${d}`
-}
-
-export function buildOpenMeteoUrl(lat, lon, kickoffIso = null) {
+export function getForecastLink(lat, lon, hoursToKickoff = null) {
   if (lat === null || lat === undefined || lon === null || lon === undefined) return null
-  const params = new URLSearchParams({
-    latitude: Number(lat).toFixed(4),
-    longitude: Number(lon).toFixed(4),
-    hourly: 'temperature_2m,rain,snowfall,wind_speed_10m',
-    temperature_unit: 'fahrenheit',
-    wind_speed_unit: 'mph',
-    precipitation_unit: 'inch',
-    timezone: getLocalTimeZone(),
-  })
-
-  const ko = parseIsoDate(kickoffIso)
-  if (ko) {
-    const daysOut = (ko.getTime() - Date.now()) / 86400000
-    if (daysOut >= -5 && daysOut <= 14.5) {
-      const endDt = new Date(ko.getTime() + 4 * 3600000)
-      params.set('start_date', toLocalYmd(ko))
-      params.set('end_date', toLocalYmd(endDt))
-    } else {
-      params.set('forecast_days', '16')
-    }
-  } else {
-    params.set('forecast_days', '14')
+  const latNum = Number(lat)
+  const lonNum = Number(lon)
+  if (!Number.isFinite(latNum) || !Number.isFinite(lonNum)) return null
+  const latStr = latNum.toFixed(3)
+  const lonStr = lonNum.toFixed(3)
+  const inConus = latNum >= 24 && latNum <= 50 && lonNum >= -125 && lonNum <= -66
+  const useHrrr = inConus && hoursToKickoff !== null && hoursToKickoff !== undefined && Number(hoursToKickoff) <= 48
+  const model = useHrrr ? 'hrrrConus' : 'gfs'
+  const label = useHrrr ? 'Windy (HRRR)' : 'Windy (GFS)'
+  return {
+    url: `https://www.windy.com/${latStr}/${lonStr}?${model},${latStr},${lonStr},9`,
+    label,
+    modelName: useHrrr ? 'NOAA HRRR (3km)' : 'NOAA GFS',
   }
-
-  return `https://open-meteo.com/en/docs?${params.toString().replaceAll('%2C', ',')}`
 }

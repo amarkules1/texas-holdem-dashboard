@@ -70,15 +70,15 @@
                   <span class="nw-w-chip">{{ Math.round(g.pred_temp_f) }}&deg;F</span>
                 </div>
                 <span v-else class="nw-dim">Pending forecast</span>
-                <div v-if="forecastUrl(g)" style="margin-top: 4px;">
+                <div v-if="forecastInfo(g)" style="margin-top: 4px;">
                   <a
-                    :href="forecastUrl(g)"
+                    :href="forecastInfo(g).url"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="nw-forecast-link"
-                    :title="`Open-Meteo hourly forecast for ${g.venue_name || g.home_team}`"
+                    :title="`View ${forecastInfo(g).modelName} forecast on Windy for ${g.venue_name || g.home_team}`"
                   >
-                    Open-Meteo Forecast &#8599;
+                    {{ forecastInfo(g).label }} &#8599;
                   </a>
                 </div>
               </td>
@@ -281,10 +281,10 @@
 /* global defineProps, defineEmits */
 import { computed, reactive, ref } from 'vue'
 import {
-  buildOpenMeteoUrl,
   formatLocalDate,
   formatLocalShortDate,
   formatLocalTime,
+  getForecastLink,
   getLocalTzAbbr,
 } from './api'
 
@@ -362,8 +362,8 @@ function formatUsd(v, signed = false) {
   return `${sign}$${Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
 }
 
-function forecastUrl(g) {
-  return buildOpenMeteoUrl(g.venue_lat, g.venue_lon, g.kickoff_utc)
+function forecastInfo(g) {
+  return getForecastLink(g.venue_lat, g.venue_lon, g.hours_to_kickoff)
 }
 
 function predClass(val, underOnly) {

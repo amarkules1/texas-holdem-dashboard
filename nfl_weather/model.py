@@ -417,7 +417,7 @@ def compute_upcoming_watchlist(cur, models: dict, schema: str | None = None) -> 
     cur.execute(
         f"""
         SELECT game_id, season, week, game_date, kickoff_utc, kickoff_ts,
-               away_team, home_team, venue_name, roof_type, status
+               away_team, home_team, venue_name, venue_lat, venue_lon, roof_type, status
         FROM {sc}.games
         WHERE indoor_outdoor = 'Outdoors'
           AND status != 'final'
@@ -543,6 +543,8 @@ def compute_upcoming_watchlist(cur, models: dict, schema: str | None = None) -> 
             "away_team": g["away_team"],
             "home_team": g["home_team"],
             "venue_name": g["venue_name"],
+            "venue_lat": g["venue_lat"],
+            "venue_lon": g["venue_lon"],
             "mean_line": mean_line,
             "num_books": len(o_rows),
             "best_under": (

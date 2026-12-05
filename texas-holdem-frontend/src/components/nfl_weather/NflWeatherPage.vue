@@ -150,7 +150,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import './nflWeather.css'
-import { NFL_WEATHER_API } from './api'
+import { NFL_WEATHER_API, formatLocalDateTime } from './api'
 import BetsTable from './BetsTable.vue'
 import ModelStatsPanel from './ModelStatsPanel.vue'
 import RiskOfRuinPanel from './RiskOfRuinPanel.vue'
@@ -267,8 +267,7 @@ function formatUsd(v, signed = false) {
 }
 
 function formatShortIso(iso) {
-  if (!iso) return 'Never'
-  return iso.replace('T', ' ').replace('Z', ' UTC')
+  return formatLocalDateTime(iso, 'Never')
 }
 
 onMounted(loadAll)

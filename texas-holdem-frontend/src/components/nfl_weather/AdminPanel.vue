@@ -145,7 +145,7 @@
                 <th>Status</th>
                 <th>4d Unders</th>
                 <th>2d O/U</th>
-                <th>Added (UTC)</th>
+                <th>Added ({{ localTzAbbr }})</th>
                 <th class="nw-num">Actions</th>
               </tr>
             </thead>
@@ -180,7 +180,7 @@
                     {{ s.notify_2d ? 'ON' : 'OFF' }}
                   </button>
                 </td>
-                <td class="nw-dim" style="white-space: nowrap; font-size: 0.78rem;">{{ s.created_at }}</td>
+                <td class="nw-dim" style="white-space: nowrap; font-size: 0.78rem;">{{ formatLocalDateTime(s.created_at) }}</td>
                 <td class="nw-num">
                   <button class="nw-btn nw-btn-danger" @click="deleteSubscriber(s)">Remove</button>
                 </td>
@@ -198,7 +198,7 @@
             <table>
               <thead>
                 <tr>
-                  <th>Sent (UTC)</th>
+                  <th>Sent ({{ localTzAbbr }})</th>
                   <th>Recipient</th>
                   <th>Subject</th>
                   <th class="nw-num">Bets</th>
@@ -208,7 +208,7 @@
               </thead>
               <tbody>
                 <tr v-for="l in emailLogs" :key="l.id">
-                  <td class="nw-dim" style="white-space: nowrap; font-size: 0.77rem;">{{ l.sent_at }}</td>
+                  <td class="nw-dim" style="white-space: nowrap; font-size: 0.77rem;">{{ formatLocalDateTime(l.sent_at) }}</td>
                   <td>{{ l.recipient }}</td>
                   <td style="font-size: 0.8rem;">{{ l.subject }}</td>
                   <td class="nw-num">{{ l.bet_count }}</td>
@@ -259,8 +259,8 @@
             <thead>
               <tr>
                 <th>Run #</th>
-                <th>Started (UTC)</th>
-                <th>Finished (UTC)</th>
+                <th>Started ({{ localTzAbbr }})</th>
+                <th>Finished ({{ localTzAbbr }})</th>
                 <th>Status</th>
                 <th class="nw-num">Games</th>
                 <th class="nw-num">MI Odds Rows</th>
@@ -273,8 +273,8 @@
             <tbody>
               <tr v-for="r in scrapeRuns" :key="r.id">
                 <td>#{{ r.id }}</td>
-                <td style="white-space: nowrap;">{{ r.started_at }}</td>
-                <td style="white-space: nowrap;">{{ r.finished_at || '—' }}</td>
+                <td style="white-space: nowrap;">{{ formatLocalDateTime(r.started_at) }}</td>
+                <td style="white-space: nowrap;">{{ formatLocalDateTime(r.finished_at) }}</td>
                 <td>
                   <span class="nw-badge" :class="r.status === 'success' ? 'nw-badge-won' : r.status === 'error' ? 'nw-badge-lost' : 'nw-badge-over'">
                     {{ r.status.toUpperCase() }}
@@ -298,7 +298,9 @@
 <script setup>
 /* global defineEmits */
 import { computed, onMounted, reactive, ref } from 'vue'
-import { NFL_WEATHER_API } from './api'
+import { NFL_WEATHER_API, formatLocalDateTime, getLocalTzAbbr } from './api'
+
+const localTzAbbr = getLocalTzAbbr()
 
 const emit = defineEmits(['scrape-complete'])
 

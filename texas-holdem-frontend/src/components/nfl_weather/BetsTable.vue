@@ -20,7 +20,7 @@
         <table>
           <thead>
             <tr>
-              <th>Kickoff (UTC)</th>
+              <th>Kickoff ({{ localTzAbbr }})</th>
               <th>Matchup &amp; Venue</th>
               <th class="nw-num">Hrs Out</th>
               <th class="nw-num">MI Consensus</th>
@@ -38,8 +38,8 @@
               :class="{ 'nw-row-pending': g.locked_bets && g.locked_bets.length > 0 }"
             >
               <td style="white-space: nowrap;">
-                <div><strong>{{ g.game_date }}</strong></div>
-                <div class="nw-dim" style="font-size: 0.74rem;">{{ formatTimeUtc(g.kickoff_utc) }}</div>
+                <div><strong>{{ formatLocalShortDate(g.kickoff_utc, g.game_date) }}</strong></div>
+                <div class="nw-dim" style="font-size: 0.74rem;">{{ formatLocalTime(g.kickoff_utc) }}</div>
               </td>
               <td>
                 <div><strong>{{ g.away_team }} @ {{ g.home_team }}</strong> <span class="nw-dim" v-if="g.week">Wk {{ g.week }}</span></div>
@@ -70,6 +70,17 @@
                   <span class="nw-w-chip">{{ Math.round(g.pred_temp_f) }}&deg;F</span>
                 </div>
                 <span v-else class="nw-dim">Pending forecast</span>
+                <div v-if="forecastUrl(g)" style="margin-top: 4px;">
+                  <a
+                    :href="forecastUrl(g)"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="nw-forecast-link"
+                    :title="`Open-Meteo hourly forecast for ${g.venue_name || g.home_team}`"
+                  >
+                    Open-Meteo Forecast &#8599;
+                  </a>
+                </div>
               </td>
               <td class="nw-num" :class="g.in_4d_window ? predClass(g.pred_dev_4d, true) : 'nw-dim'">
                 {{ g.pred_dev_4d !== null ? formatSigned(g.pred_dev_4d) : '—' }}
@@ -180,9 +191,15 @@
               :class="{ 'nw-row-pending': b.status === 'pending' }"
             >
               <td style="white-space: nowrap;">
-                <div><strong>{{ b.game_date }}</strong></div>
+                <div><strong>{{ formatLocalDate(b.kickoff_utc, b.game_date) }}</strong></div>
                 <div class="nw-dim" style="font-size: 0.73rem;">
-                  {{ b.season }} <span v-if="b.week">&middot; Wk {{ b.week }}</span>
+                  <template v-if="b.status === 'pending' && b.kickoff_utc">
+                    {{ formatLocalTime(b.kickoff_utc) }}
+                    <span v-if="b.week">&middot; Wk {{ b.week }}</span>
+                  </template>
+                  <template v-else>
+                    {{ b.season }} <span v-if="b.week">&middot; Wk {{ b.week }}</span>
+                  </template>
                 </div>
               </td>
               <td>
@@ -263,6 +280,15 @@
 <script setup>
 /* global defineProps, defineEmits */
 import { computed, reactive, ref } from 'vue'
+import {
+  buildOpenMeteoUrl,
+  formatLocalDate,
+  formatLocalShortDate,
+  formatLocalTime,
+  getLocalTzAbbr,
+} from './api'
+
+const localTzAbbr = getLocalTzAbbr()
 
 const props = defineProps({
   bets: { type: Array, default: () => [] },
@@ -336,9 +362,8 @@ function formatUsd(v, signed = false) {
   return `${sign}$${Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
 }
 
-function formatTimeUtc(iso) {
-  if (!iso) return ''
-  return iso.slice(11, 16) + ' UTC'
+function forecastUrl(g) {
+  return buildOpenMeteoUrl(g.venue_lat, g.venue_lon, g.kickoff_utc)
 }
 
 function predClass(val, underOnly) {
@@ -359,4 +384,13 @@ function evalBadgeClass(state) {
 <style scoped>
 .badge-text-under { color: #7dd3fc; }
 .badge-text-over { color: #fde68a; }
+.nw-forecast-link {
+  font-size: 0.72rem;
+  color: var(--nw-accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.nw-forecast-link:hover {
+  text-decoration: underline;
+}
 </style>

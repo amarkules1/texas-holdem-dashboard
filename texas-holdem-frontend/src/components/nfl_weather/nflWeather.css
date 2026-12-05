@@ -413,6 +413,19 @@
   color: #fde68a;
 }
 
+.nfl-weather-page .nw-forecast-link {
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--nw-accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nfl-weather-page .nw-forecast-link:hover {
+  text-decoration: underline;
+  color: #7dd3fc;
+}
+
 /* Code snippet */
 .nfl-weather-page pre.nw-code-block {
   background: #070c17;

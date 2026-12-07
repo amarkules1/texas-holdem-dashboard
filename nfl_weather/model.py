@@ -448,7 +448,7 @@ def compute_upcoming_watchlist(cur, models: dict, schema: str | None = None) -> 
     odds_by_game = defaultdict(lambda: defaultdict(list))
     cur.execute(
         f"""
-        SELECT game_id, horizon, sportsbook, total_line, over_odds, under_odds
+        SELECT game_id, horizon, sportsbook, total_line, over_odds, under_odds, captured_at
         FROM {sc}.odds_snapshots
         WHERE game_id = ANY(%s) AND horizon IN ('latest', '2d', '4d')
         """,
@@ -509,12 +509,50 @@ def compute_upcoming_watchlist(cur, models: dict, schema: str | None = None) -> 
                     3,
                 )
 
-        best_under = select_best_book(o_rows, "Under") if o_rows else None
-        best_over = select_best_book(o_rows, "Over") if o_rows else None
-        mean_line = round(float(np.mean([float(r["total_line"]) for r in o_rows])), 2) if o_rows else None
-
         evals_map = evals_by_game.get(gid, {})
         bets_by_strat = {b["strategy"]: b for b in existing_bets}
+
+        # Best MI Under/Over should reflect the snapshot at the time of the most recent signal
+        # (preferring the most recent bet trigger, then most recent evaluation, else latest live odds).
+        signal_horizon = None
+        if "2d_both_0.5" in bets_by_strat:
+            signal_horizon = "2d"
+        elif "4d_under_0.5" in bets_by_strat:
+            signal_horizon = "4d"
+        elif "2d_both_0.5" in evals_map:
+            signal_horizon = "2d"
+        elif "4d_under_0.5" in evals_map:
+            signal_horizon = "4d"
+
+        if signal_horizon and o_map.get(signal_horizon):
+            best_odds_rows = o_map[signal_horizon]
+            best_odds_source = signal_horizon
+        else:
+            best_odds_rows = o_rows
+            best_odds_source = "latest" if o_map.get("latest") else ("2d" if o_map.get("2d") else ("4d" if o_map.get("4d") else None))
+
+        best_under = select_best_book(best_odds_rows, "Under") if best_odds_rows else None
+        best_over = select_best_book(best_odds_rows, "Over") if best_odds_rows else None
+
+        # Ensure a locked bet's exact recorded line/book is preserved even if its snapshot is missing
+        active_bet = bets_by_strat.get("2d_both_0.5") or bets_by_strat.get("4d_under_0.5")
+        if active_bet and not (signal_horizon and o_map.get(signal_horizon)):
+            bet_pick = {
+                "sportsbook": active_bet["sportsbook"],
+                "line": float(active_bet["line"]),
+                "american_odds": float(active_bet["american_odds"]),
+            }
+            if active_bet["side"] == "Under":
+                best_under = bet_pick
+            elif active_bet["side"] == "Over":
+                best_over = bet_pick
+            best_odds_source = "2d" if active_bet["strategy"] == "2d_both_0.5" else "4d"
+
+        best_odds_captured_at = (
+            max((r.get("captured_at") for r in best_odds_rows if r.get("captured_at")), default=None)
+            if best_odds_rows else None
+        )
+        mean_line = round(float(np.mean([float(r["total_line"]) for r in o_rows])), 2) if o_rows else None
 
         def _horizon_status(strat_key, label_prefix, target_h, win_lo, win_hi):
             if strat_key in bets_by_strat:
@@ -555,6 +593,8 @@ def compute_upcoming_watchlist(cur, models: dict, schema: str | None = None) -> 
                 {**best_over, "sportsbook_name": sportsbook_display_name(best_over["sportsbook"])}
                 if best_over else None
             ),
+            "best_odds_source": best_odds_source,
+            "best_odds_captured_at": best_odds_captured_at,
             "pred_wind_mph": round(float(w["mean_wind_mph"]), 1) if w and w["mean_wind_mph"] is not None else None,
             "pred_rain_in": round(float(w["mean_rain_in"]), 3) if w and w["mean_rain_in"] is not None else None,
             "pred_snow_in": round(float(w["mean_snow_in"]), 3) if w and w["mean_snow_in"] is not None else None,

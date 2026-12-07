@@ -23,13 +23,13 @@
             <tr>
               <th>Kickoff ({{ localTzAbbr }})</th>
               <th>Matchup &amp; Venue</th>
+              <th>Signals</th>
+              <th title="Best Michigan sportsbook lines at the time of the most recent signal (or live if no signal yet)">Best MI Under / Over</th>
+              <th>Live Weather</th>
+              <th class="nw-num">Consensus Line</th>
               <th class="nw-num">Hrs Out</th>
-              <th class="nw-num">MI Consensus</th>
-              <th>Best MI Under / Over</th>
-              <th>Live Forecast Weather</th>
               <th class="nw-num" title="Live preview only — evaluated once at the 96h mark (94–96.5h)">4d Preview</th>
               <th class="nw-num" title="Live preview only — evaluated once at the 48h mark (46–48.5h)">2d Preview</th>
-              <th>Evaluation Status</th>
             </tr>
           </thead>
           <tbody>
@@ -46,13 +46,20 @@
                 <div><strong>{{ g.away_team }} @ {{ g.home_team }}</strong> <span class="nw-dim" v-if="g.week">Wk {{ g.week }}</span></div>
                 <div class="nw-muted" style="font-size: 0.75rem;">{{ g.venue_name || 'Outdoor Venue' }}</div>
               </td>
-              <td class="nw-num">{{ g.hours_to_kickoff }}h</td>
-              <td class="nw-num">
-                <span v-if="g.mean_line !== null">{{ g.mean_line.toFixed(1) }}</span>
-                <span v-else class="nw-dim">&mdash;</span>
-                <div class="nw-dim" style="font-size: 0.72rem;" v-if="g.num_books">{{ g.num_books }} MI books</div>
+              <td>
+                <div style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start;">
+                  <span v-if="g.status_4d" class="nw-badge" :class="evalBadgeClass(g.status_4d.state)">
+                    {{ g.status_4d.text }}
+                  </span>
+                  <span v-if="g.status_2d" class="nw-badge" :class="evalBadgeClass(g.status_2d.state)">
+                    {{ g.status_2d.text }}
+                  </span>
+                </div>
               </td>
-              <td style="font-size: 0.78rem; white-space: nowrap;">
+              <td
+                style="font-size: 0.78rem; white-space: nowrap;"
+                :title="g.best_odds_captured_at ? `Captured ${formatLocalDateTime(g.best_odds_captured_at)}` : ''"
+              >
                 <div v-if="g.best_under">
                   <span class="nw-badge nw-badge-under">U {{ g.best_under.line }}</span>
                   {{ g.best_under.sportsbook_name }} ({{ formatOdds(g.best_under.american_odds) }})
@@ -60,6 +67,9 @@
                 <div v-if="g.best_over" style="margin-top: 3px;">
                   <span class="nw-badge nw-badge-over">O {{ g.best_over.line }}</span>
                   {{ g.best_over.sportsbook_name }} ({{ formatOdds(g.best_over.american_odds) }})
+                </div>
+                <div v-if="(g.best_under || g.best_over) && (g.best_odds_source === '4d' || g.best_odds_source === '2d')" class="nw-dim" style="font-size: 0.7rem; margin-top: 3px;">
+                  Locked at {{ g.best_odds_source }} signal
                 </div>
                 <span v-if="!g.best_under && !g.best_over" class="nw-dim">No odds posted yet</span>
               </td>
@@ -83,21 +93,17 @@
                   </a>
                 </div>
               </td>
+              <td class="nw-num">
+                <span v-if="g.mean_line !== null">{{ g.mean_line.toFixed(1) }}</span>
+                <span v-else class="nw-dim">&mdash;</span>
+                <div class="nw-dim" style="font-size: 0.72rem;" v-if="g.num_books">{{ g.num_books }} MI books</div>
+              </td>
+              <td class="nw-num">{{ g.hours_to_kickoff }}h</td>
               <td class="nw-num" :class="g.in_4d_window ? predClass(g.pred_dev_4d, true) : 'nw-dim'">
                 {{ g.pred_dev_4d !== null ? formatSigned(g.pred_dev_4d) : '—' }}
               </td>
               <td class="nw-num" :class="g.in_2d_window ? predClass(g.pred_dev_2d, false) : 'nw-dim'">
                 {{ g.pred_dev_2d !== null ? formatSigned(g.pred_dev_2d) : '—' }}
-              </td>
-              <td>
-                <div style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start;">
-                  <span v-if="g.status_4d" class="nw-badge" :class="evalBadgeClass(g.status_4d.state)">
-                    {{ g.status_4d.text }}
-                  </span>
-                  <span v-if="g.status_2d" class="nw-badge" :class="evalBadgeClass(g.status_2d.state)">
-                    {{ g.status_2d.text }}
-                  </span>
-                </div>
               </td>
             </tr>
           </tbody>
@@ -283,6 +289,7 @@
 import { computed, reactive, ref } from 'vue'
 import {
   formatLocalDate,
+  formatLocalDateTime,
   formatLocalShortDate,
   formatLocalTime,
   getForecastLink,

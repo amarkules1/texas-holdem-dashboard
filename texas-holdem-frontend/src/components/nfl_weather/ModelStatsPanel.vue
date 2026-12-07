@@ -1,5 +1,64 @@
 <template>
   <div>
+    <!-- Summary KPI Cards -->
+    <section class="nw-kpi-grid">
+      <div class="nw-kpi-card">
+        <div class="nw-kpi-label">Actionable Pending Bets</div>
+        <div class="nw-kpi-value" :class="performance.combined.pending > 0 ? 'nw-pos' : ''">
+          {{ performance.combined.pending }}
+        </div>
+        <div class="nw-kpi-sub">
+          ${{ (performance.combined.pending * 100).toLocaleString() }} active risk &middot;
+          {{ watchlistCount }} upcoming outdoor games
+        </div>
+      </div>
+
+      <div class="nw-kpi-card">
+        <div class="nw-kpi-label">Combined Actual P&amp;L ($100/bet)</div>
+        <div class="nw-kpi-value" :class="performance.combined.pnl >= 0 ? 'nw-pos' : 'nw-neg'">
+          {{ formatUsd(performance.combined.pnl, true) }}
+        </div>
+        <div class="nw-kpi-sub">
+          {{ performance.combined.wins }}-{{ performance.combined.losses }}-{{ performance.combined.pushes }}
+          ({{ performance.combined.win_pct.toFixed(1) }}% win &middot;
+          {{ performance.combined.roi_pct >= 0 ? '+' : '' }}{{ performance.combined.roi_pct.toFixed(2) }}% ROI)
+        </div>
+      </div>
+
+      <div class="nw-kpi-card" v-if="models && models['4d']">
+        <div class="nw-kpi-label">4d 0.5 Unders Model</div>
+        <div class="nw-kpi-value nw-pos">
+          {{ formatUsd(performance.by_strategy['4d_under_0.5'].pnl, true) }}
+        </div>
+        <div class="nw-kpi-sub">
+          R&sup2; = {{ (models['4d'].r2 * 100).toFixed(2) }}% (p={{ models['4d'].f_pval.toFixed(4) }}) &middot;
+          {{ performance.by_strategy['4d_under_0.5'].roi_pct >= 0 ? '+' : '' }}{{ performance.by_strategy['4d_under_0.5'].roi_pct.toFixed(1) }}% ROI
+        </div>
+      </div>
+
+      <div class="nw-kpi-card" v-if="models && models['2d']">
+        <div class="nw-kpi-label">2d 0.5 Both (O/U) Model</div>
+        <div class="nw-kpi-value nw-pos">
+          {{ formatUsd(performance.by_strategy['2d_both_0.5'].pnl, true) }}
+        </div>
+        <div class="nw-kpi-sub">
+          R&sup2; = {{ (models['2d'].r2 * 100).toFixed(2) }}% (p={{ models['2d'].f_pval.toFixed(4) }}) &middot;
+          {{ performance.by_strategy['2d_both_0.5'].roi_pct >= 0 ? '+' : '' }}{{ performance.by_strategy['2d_both_0.5'].roi_pct.toFixed(1) }}% ROI
+        </div>
+      </div>
+
+      <div class="nw-kpi-card" v-if="headlineRor">
+        <div class="nw-kpi-label">5-Yr Risk of Ruin (${{ (headlineRor.bankroll / 1000).toFixed(0) }}k)</div>
+        <div class="nw-kpi-value" :class="headlineRor.ror_hard_5yr <= 1 ? 'nw-pos' : headlineRor.ror_hard_5yr <= 5 ? '' : 'nw-neg'">
+          {{ headlineRor.ror_hard_5yr.toFixed(2) }}%
+        </div>
+        <div class="nw-kpi-sub">
+          50%-edge stress: {{ headlineRor.ror_half_edge_5yr.toFixed(2) }}% &middot;
+          Inf RoR: {{ headlineRor.ror_infinite.toFixed(2) }}%
+        </div>
+      </div>
+    </section>
+
     <!-- Live OLS Regression Fit for 4d & 2d Models -->
     <div class="nw-grid-2">
       <div v-for="hKey in ['4d', '2d']" :key="hKey" class="nw-card">
@@ -216,6 +275,14 @@ import { computed } from 'vue'
 const props = defineProps({
   models: { type: Object, default: () => ({}) },
   performance: { type: Object, required: true },
+  ror: { type: Object, default: () => ({}) },
+  watchlistCount: { type: Number, default: 0 },
+})
+
+const headlineRor = computed(() => {
+  const rows = props.ror?.table || []
+  const targetB = props.ror?.custom_bankroll || 5000
+  return rows.find((r) => r.strategy_key === 'combined' && r.bankroll === targetB) || null
 })
 
 const summaryRows = computed(() => [

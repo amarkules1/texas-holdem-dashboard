@@ -6,9 +6,10 @@
         <div>
           <div class="nw-card-title">Upcoming Outdoor NFL Watchlist (Live Forecasts &amp; MI Odds)</div>
           <div class="nw-card-subtitle">
-            Outdoor games tracked hourly. Each game is evaluated <strong>strictly once</strong> at the
-            <strong>96h (4-day)</strong> mark for Unders (&le; -0.5) and <strong>strictly once</strong> at the
-            <strong>48h (2-day)</strong> mark for Unders/Overs (&plusmn;0.5), with a 2.5h grace buffer for missed cron ticks.
+            <strong>How to bet:</strong> Check back as games hit the <strong>4-day (96h)</strong> and <strong>2-day (48h)</strong> marks.
+            When a game triggers (<strong>4d: UNDER BET</strong> if predicted edge &le; &minus;0.5 pts, or <strong>2d: UNDER/OVER BET</strong> at &plusmn;0.5 pts),
+            it appears as <strong>ACTIONABLE</strong> in the table below &mdash; place a flat-unit bet on the listed side using the <strong>Best MI Book</strong>
+            (highest total for Unders, lowest total for Overs) to get the best number.
           </div>
         </div>
         <button class="nw-btn" @click="showAllWatchlist = !showAllWatchlist">
@@ -110,8 +111,8 @@
         <div>
           <div class="nw-card-title">Recommended &amp; Tracked Bets (Most Recent First)</div>
           <div class="nw-card-subtitle">
-            Showing {{ bets.length }} of {{ total }} bets across <strong>4d 0.5 Unders</strong> and <strong>2d 0.5 Both (O/U)</strong>
-            using each Michigan sportsbook's actual recorded odds ($100 flat stake).
+            Triggered plays appear at the top as <strong>ACTIONABLE</strong> &mdash; bet the listed side, line, and sportsbook (or any book offering a better line/odds).
+            Showing {{ bets.length }} of {{ total }} bets ($100 flat stake).
           </div>
         </div>
       </div>

@@ -1,124 +1,15 @@
 <template>
   <div>
-    <!-- Upcoming Outdoor Watchlist (Live Signals Approaching 4d / 2d Trigger Windows) -->
-    <div v-if="watchlist && watchlist.length" class="nw-card">
-      <div class="nw-card-header">
-        <div>
-          <div class="nw-card-title">Upcoming Outdoor NFL Watchlist (Live Forecasts &amp; MI Odds)</div>
-          <div class="nw-card-subtitle">
-            <strong>How to bet:</strong> Check back as games hit the <strong>4-day (96h)</strong> and <strong>2-day (48h)</strong> marks.
-            When a game triggers (<strong>4d: UNDER BET</strong> if predicted edge &le; &minus;0.5 pts, or <strong>2d: UNDER/OVER BET</strong> at &plusmn;0.5 pts),
-            it appears as <strong>ACTIONABLE</strong> in the table below &mdash; place a flat-unit bet on the listed side using the <strong>Best MI Book</strong>
-            (highest total for Unders, lowest total for Overs) to get the best number.
-          </div>
-        </div>
-        <button class="nw-btn" @click="showAllWatchlist = !showAllWatchlist">
-          {{ showAllWatchlist ? 'Show Next 10' : `Show All (${watchlist.length})` }}
-        </button>
-      </div>
-
-      <div class="nw-table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Kickoff ({{ localTzAbbr }})</th>
-              <th>Matchup &amp; Venue</th>
-              <th>Signals</th>
-              <th title="Best Michigan sportsbook lines at the time of the most recent signal (or live if no signal yet)">Best MI Under / Over</th>
-              <th>Live Weather</th>
-              <th class="nw-num">Consensus Line</th>
-              <th class="nw-num">Hrs Out</th>
-              <th class="nw-num" title="Live preview only — evaluated once at the 96h mark (94–96.5h)">4d Preview</th>
-              <th class="nw-num" title="Live preview only — evaluated once at the 48h mark (46–48.5h)">2d Preview</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr
-              v-for="g in visibleWatchlist"
-              :key="g.game_id"
-              :class="{ 'nw-row-pending': g.locked_bets && g.locked_bets.length > 0 }"
-            >
-              <td style="white-space: nowrap;">
-                <div><strong>{{ formatLocalShortDate(g.kickoff_utc, g.game_date) }}</strong></div>
-                <div class="nw-dim" style="font-size: 0.74rem;">{{ formatLocalTime(g.kickoff_utc) }}</div>
-              </td>
-              <td>
-                <div><strong>{{ g.away_team }} @ {{ g.home_team }}</strong> <span class="nw-dim" v-if="g.week">Wk {{ g.week }}</span></div>
-                <div class="nw-muted" style="font-size: 0.75rem;">{{ g.venue_name || 'Outdoor Venue' }}</div>
-              </td>
-              <td>
-                <div style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start;">
-                  <span v-if="g.status_4d" class="nw-badge" :class="evalBadgeClass(g.status_4d.state)">
-                    {{ g.status_4d.text }}
-                  </span>
-                  <span v-if="g.status_2d" class="nw-badge" :class="evalBadgeClass(g.status_2d.state)">
-                    {{ g.status_2d.text }}
-                  </span>
-                </div>
-              </td>
-              <td
-                style="font-size: 0.78rem; white-space: nowrap;"
-                :title="g.best_odds_captured_at ? `Captured ${formatLocalDateTime(g.best_odds_captured_at)}` : ''"
-              >
-                <div v-if="g.best_under">
-                  <span class="nw-badge nw-badge-under">U {{ g.best_under.line }}</span>
-                  {{ g.best_under.sportsbook_name }} ({{ formatOdds(g.best_under.american_odds) }})
-                </div>
-                <div v-if="g.best_over" style="margin-top: 3px;">
-                  <span class="nw-badge nw-badge-over">O {{ g.best_over.line }}</span>
-                  {{ g.best_over.sportsbook_name }} ({{ formatOdds(g.best_over.american_odds) }})
-                </div>
-                <div v-if="(g.best_under || g.best_over) && (g.best_odds_source === '4d' || g.best_odds_source === '2d')" class="nw-dim" style="font-size: 0.7rem; margin-top: 3px;">
-                  Locked at {{ g.best_odds_source }} signal
-                </div>
-                <span v-if="!g.best_under && !g.best_over" class="nw-dim">No odds posted yet</span>
-              </td>
-              <td>
-                <div class="nw-weather-pills" v-if="g.pred_temp_f !== null">
-                  <span class="nw-w-chip" :class="{ 'nw-w-chip-hot': g.pred_wind_mph >= 12 }">{{ g.pred_wind_mph }} mph</span>
-                  <span class="nw-w-chip" :class="{ 'nw-w-chip-hot': g.pred_rain_in > 0.01 }" v-if="g.pred_rain_in > 0">{{ g.pred_rain_in }}" rain</span>
-                  <span class="nw-w-chip nw-w-chip-hot" v-if="g.pred_snow_in > 0">{{ g.pred_snow_in }}" snow</span>
-                  <span class="nw-w-chip">{{ Math.round(g.pred_temp_f) }}&deg;F</span>
-                </div>
-                <span v-else class="nw-dim">Pending forecast</span>
-                <div v-if="forecastInfo(g)" style="margin-top: 4px;">
-                  <a
-                    :href="forecastInfo(g).url"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="nw-forecast-link"
-                    :title="`View ${forecastInfo(g).modelName} forecast on Windy for ${g.venue_name || g.home_team}`"
-                  >
-                    {{ forecastInfo(g).label }} &#8599;
-                  </a>
-                </div>
-              </td>
-              <td class="nw-num">
-                <span v-if="g.mean_line !== null">{{ g.mean_line.toFixed(1) }}</span>
-                <span v-else class="nw-dim">&mdash;</span>
-                <div class="nw-dim" style="font-size: 0.72rem;" v-if="g.num_books">{{ g.num_books }} MI books</div>
-              </td>
-              <td class="nw-num">{{ g.hours_to_kickoff }}h</td>
-              <td class="nw-num" :class="g.in_4d_window ? predClass(g.pred_dev_4d, true) : 'nw-dim'">
-                {{ g.pred_dev_4d !== null ? formatSigned(g.pred_dev_4d) : '—' }}
-              </td>
-              <td class="nw-num" :class="g.in_2d_window ? predClass(g.pred_dev_2d, false) : 'nw-dim'">
-                {{ g.pred_dev_2d !== null ? formatSigned(g.pred_dev_2d) : '—' }}
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
     <!-- Recommended & Historical Bets Table (Most Recent First) -->
     <div class="nw-card">
       <div class="nw-card-header">
         <div>
           <div class="nw-card-title">Recommended &amp; Tracked Bets (Most Recent First)</div>
           <div class="nw-card-subtitle">
-            Triggered plays appear at the top as <strong>ACTIONABLE</strong> &mdash; bet the listed side, line, and sportsbook (or any book offering a better line/odds).
-            Showing {{ bets.length }} of {{ total }} bets ($100 flat stake).
+            <strong>How to bet:</strong> Active plays appear at the top marked <strong>ACTIONABLE</strong> once a game hits its
+            <strong>4-day (96h)</strong> or <strong>2-day (48h)</strong> check. Place a flat-unit wager on the listed <strong>Bet</strong>
+            side and <strong>Line</strong> at the <strong>Best MI Book</strong> (or any book offering a better number &mdash; higher total for Unders,
+            lower total for Overs). Showing {{ bets.length }} of {{ total }} bets ($100 flat stake).
           </div>
         </div>
       </div>
@@ -277,8 +168,118 @@
 
       <div v-if="bets.length < total" style="margin-top: 14px; text-align: center;">
         <button class="nw-btn" @click="$emit('load-more')" :disabled="loading">
-          Load More ({{ total - bets.length }} remaining)
+          Load {{ Math.min(20, total - bets.length) }} More ({{ total - bets.length }} remaining)
         </button>
+      </div>
+    </div>
+
+    <!-- Upcoming Outdoor Watchlist (Live Signals Approaching 4d / 2d Trigger Windows) -->
+    <div v-if="watchlist && watchlist.length" class="nw-card">
+      <div class="nw-card-header">
+        <div>
+          <div class="nw-card-title">Upcoming Outdoor NFL Watchlist (Live Forecasts &amp; MI Odds)</div>
+          <div class="nw-card-subtitle">
+            Lookahead of upcoming outdoor games approaching their single-shot <strong>4d (96h, Unders &le; &minus;0.5)</strong> and
+            <strong>2d (48h, Over/Under &plusmn;0.5)</strong> triggers. Once a signal fires, <strong>Best MI Under / Over</strong> locks
+            to that signal's snapshot and any triggered play is automatically added to the Recommended Bets table above.
+          </div>
+        </div>
+        <button class="nw-btn" @click="showAllWatchlist = !showAllWatchlist">
+          {{ showAllWatchlist ? 'Show Next 10' : `Show All (${watchlist.length})` }}
+        </button>
+      </div>
+
+      <div class="nw-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Kickoff ({{ localTzAbbr }})</th>
+              <th>Matchup &amp; Venue</th>
+              <th>Signals</th>
+              <th title="Best Michigan sportsbook lines at the time of the most recent signal (or live if no signal yet)">Best MI Under / Over</th>
+              <th>Live Weather</th>
+              <th class="nw-num">Consensus Line</th>
+              <th class="nw-num">Hrs Out</th>
+              <th class="nw-num" title="Live preview only — evaluated once at the 96h mark (94–96.5h)">4d Preview</th>
+              <th class="nw-num" title="Live preview only — evaluated once at the 48h mark (46–48.5h)">2d Preview</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr
+              v-for="g in visibleWatchlist"
+              :key="g.game_id"
+              :class="{ 'nw-row-pending': g.locked_bets && g.locked_bets.length > 0 }"
+            >
+              <td style="white-space: nowrap;">
+                <div><strong>{{ formatLocalShortDate(g.kickoff_utc, g.game_date) }}</strong></div>
+                <div class="nw-dim" style="font-size: 0.74rem;">{{ formatLocalTime(g.kickoff_utc) }}</div>
+              </td>
+              <td>
+                <div><strong>{{ g.away_team }} @ {{ g.home_team }}</strong> <span class="nw-dim" v-if="g.week">Wk {{ g.week }}</span></div>
+                <div class="nw-muted" style="font-size: 0.75rem;">{{ g.venue_name || 'Outdoor Venue' }}</div>
+              </td>
+              <td>
+                <div style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start;">
+                  <span v-if="g.status_4d" class="nw-badge" :class="evalBadgeClass(g.status_4d.state)">
+                    {{ g.status_4d.text }}
+                  </span>
+                  <span v-if="g.status_2d" class="nw-badge" :class="evalBadgeClass(g.status_2d.state)">
+                    {{ g.status_2d.text }}
+                  </span>
+                </div>
+              </td>
+              <td
+                style="font-size: 0.78rem; white-space: nowrap;"
+                :title="g.best_odds_captured_at ? `Captured ${formatLocalDateTime(g.best_odds_captured_at)}` : ''"
+              >
+                <div v-if="g.best_under">
+                  <span class="nw-badge nw-badge-under">U {{ g.best_under.line }}</span>
+                  {{ g.best_under.sportsbook_name }} ({{ formatOdds(g.best_under.american_odds) }})
+                </div>
+                <div v-if="g.best_over" style="margin-top: 3px;">
+                  <span class="nw-badge nw-badge-over">O {{ g.best_over.line }}</span>
+                  {{ g.best_over.sportsbook_name }} ({{ formatOdds(g.best_over.american_odds) }})
+                </div>
+                <div v-if="(g.best_under || g.best_over) && (g.best_odds_source === '4d' || g.best_odds_source === '2d')" class="nw-dim" style="font-size: 0.7rem; margin-top: 3px;">
+                  Locked at {{ g.best_odds_source }} signal
+                </div>
+                <span v-if="!g.best_under && !g.best_over" class="nw-dim">No odds posted yet</span>
+              </td>
+              <td>
+                <div class="nw-weather-pills" v-if="g.pred_temp_f !== null">
+                  <span class="nw-w-chip" :class="{ 'nw-w-chip-hot': g.pred_wind_mph >= 12 }">{{ g.pred_wind_mph }} mph</span>
+                  <span class="nw-w-chip" :class="{ 'nw-w-chip-hot': g.pred_rain_in > 0.01 }" v-if="g.pred_rain_in > 0">{{ g.pred_rain_in }}" rain</span>
+                  <span class="nw-w-chip nw-w-chip-hot" v-if="g.pred_snow_in > 0">{{ g.pred_snow_in }}" snow</span>
+                  <span class="nw-w-chip">{{ Math.round(g.pred_temp_f) }}&deg;F</span>
+                </div>
+                <span v-else class="nw-dim">Pending forecast</span>
+                <div v-if="forecastInfo(g)" style="margin-top: 4px;">
+                  <a
+                    :href="forecastInfo(g).url"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="nw-forecast-link"
+                    :title="`View ${forecastInfo(g).modelName} forecast on Windy for ${g.venue_name || g.home_team}`"
+                  >
+                    {{ forecastInfo(g).label }} &#8599;
+                  </a>
+                </div>
+              </td>
+              <td class="nw-num">
+                <span v-if="g.mean_line !== null">{{ g.mean_line.toFixed(1) }}</span>
+                <span v-else class="nw-dim">&mdash;</span>
+                <div class="nw-dim" style="font-size: 0.72rem;" v-if="g.num_books">{{ g.num_books }} MI books</div>
+              </td>
+              <td class="nw-num">{{ g.hours_to_kickoff }}h</td>
+              <td class="nw-num" :class="g.in_4d_window ? predClass(g.pred_dev_4d, true) : 'nw-dim'">
+                {{ g.pred_dev_4d !== null ? formatSigned(g.pred_dev_4d) : '—' }}
+              </td>
+              <td class="nw-num" :class="g.in_2d_window ? predClass(g.pred_dev_2d, false) : 'nw-dim'">
+                {{ g.pred_dev_2d !== null ? formatSigned(g.pred_dev_2d) : '—' }}
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </div>

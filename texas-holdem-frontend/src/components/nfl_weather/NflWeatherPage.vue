@@ -139,7 +139,7 @@ function setTab(tab) {
 
 const rorParams = ref({ bankroll: 5000, unit: 100 })
 const currentFilters = ref({ status: 'all', strategy: 'all', source: 'all', search: '' })
-const pageLimit = 100
+const pageLimit = 20
 
 async function fetchStats() {
   const q = new URLSearchParams({

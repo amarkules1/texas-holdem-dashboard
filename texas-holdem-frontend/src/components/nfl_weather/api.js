@@ -76,7 +76,7 @@ export function getForecastLink(lat, lon, hoursToKickoff = null) {
   const latStr = latNum.toFixed(3)
   const lonStr = lonNum.toFixed(3)
   const inConus = latNum >= 24 && latNum <= 50 && lonNum >= -125 && lonNum <= -66
-  const useHrrr = inConus && hoursToKickoff !== null && hoursToKickoff !== undefined && Number(hoursToKickoff) <= 48
+  const useHrrr = inConus && hoursToKickoff !== null && hoursToKickoff !== undefined && Number(hoursToKickoff) <= 42
   const model = useHrrr ? 'hrrrConus' : 'gfs'
   const label = useHrrr ? 'Windy (HRRR)' : 'Windy (GFS)'
   return {

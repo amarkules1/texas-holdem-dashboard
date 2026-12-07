@@ -314,6 +314,7 @@ def fetch_open_meteo_batched(games_list: list[dict]) -> dict[int, dict]:
         "https://api.open-meteo.com/v1/forecast"
         f"?latitude={lats}&longitude={lons}"
         "&hourly=temperature_2m,rain,snowfall,wind_speed_10m"
+        "&models=best_match,gfs_global"
         "&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch"
         "&timezone=UTC&forecast_days=14&past_days=5"
     )
@@ -322,14 +323,12 @@ def fetch_open_meteo_batched(games_list: list[dict]) -> dict[int, dict]:
     payload = r.json()
     responses = payload if isinstance(payload, list) else [payload]
 
-    hourly_by_idx = {}
-    for idx, resp in enumerate(responses):
-        h = resp.get("hourly") or {}
+    def _parse_model_tmap(h: dict, suffix: str) -> dict:
         times = h.get("time") or []
-        temps = h.get("temperature_2m") or []
-        winds = h.get("wind_speed_10m") or []
-        rains = h.get("rain") or []
-        snows = h.get("snowfall") or []
+        temps = h.get(f"temperature_2m{suffix}") or []
+        winds = h.get(f"wind_speed_10m{suffix}") or []
+        rains = h.get(f"rain{suffix}") or []
+        snows = h.get(f"snowfall{suffix}") or []
         tmap = {}
         for i, ts_str in enumerate(times):
             dt = parse_iso_utc(ts_str + ":00Z" if len(ts_str) == 16 else ts_str)
@@ -340,29 +339,33 @@ def fetch_open_meteo_batched(games_list: list[dict]) -> dict[int, dict]:
                     rains[i] if i < len(rains) else None,
                     snows[i] if i < len(snows) else None,
                 )
-        hourly_by_idx[idx] = tmap
+        return tmap
 
-    def sample_hour(tmap: dict, target_ts: int):
-        rounded = int(round(target_ts / 3600.0) * 3600)
-        return tmap.get(rounded)
+    hourly_by_idx = {}
+    for idx, resp in enumerate(responses):
+        h = resp.get("hourly") or {}
+        hourly_by_idx[idx] = {
+            "best_match": _parse_model_tmap(h, "_best_match"),
+            "gfs_global": _parse_model_tmap(h, "_gfs_global"),
+        }
 
-    out = {}
-    for g in eligible:
-        key = (round(float(g["venue_lat"]), 4), round(float(g["venue_lon"]), 4))
-        tmap = hourly_by_idx.get(coord_to_idx[key]) or {}
-        ko_ts = int(g["kickoff_ts"])
-        s_ko = sample_hour(tmap, ko_ts)
-        s_ht = sample_hour(tmap, ko_ts + 5400)
-        s_end = sample_hour(tmap, ko_ts + 10800)
+    def _sample_game_weather(tmap: dict, ko_ts: int) -> dict | None:
+        def sample_hour(target_ts: int):
+            rounded = int(round(target_ts / 3600.0) * 3600)
+            return tmap.get(rounded)
+
+        s_ko = sample_hour(ko_ts)
+        s_ht = sample_hour(ko_ts + 5400)
+        s_end = sample_hour(ko_ts + 10800)
         samples = [s for s in (s_ko, s_ht, s_end) if s is not None]
         if not samples:
-            continue
+            return None
 
         def avg_idx(k):
             vals = [float(s[k]) for s in samples if s[k] is not None]
             return round(sum(vals) / len(vals), 4) if vals else None
 
-        out[g["game_id"]] = {
+        return {
             "kickoff_temp_f": float(s_ko[0]) if s_ko and s_ko[0] is not None else None,
             "halftime_temp_f": float(s_ht[0]) if s_ht and s_ht[0] is not None else None,
             "end_temp_f": float(s_end[0]) if s_end and s_end[0] is not None else None,
@@ -371,6 +374,16 @@ def fetch_open_meteo_batched(games_list: list[dict]) -> dict[int, dict]:
             "mean_rain_in": avg_idx(2),
             "mean_snow_in": avg_idx(3),
         }
+
+    out = {}
+    for g in eligible:
+        key = (round(float(g["venue_lat"]), 4), round(float(g["venue_lon"]), 4))
+        model_maps = hourly_by_idx.get(coord_to_idx[key]) or {}
+        ko_ts = int(g["kickoff_ts"])
+        bm = _sample_game_weather(model_maps.get("best_match") or {}, ko_ts)
+        gfs = _sample_game_weather(model_maps.get("gfs_global") or {}, ko_ts)
+        if bm or gfs:
+            out[g["game_id"]] = {"best_match": bm, "gfs_global": gfs}
 
     return out
 
@@ -551,9 +564,18 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
                         )
                         odds_saved += 1
 
-                wdata = weather_by_gid.get(g["game_id"])
-                if wdata:
+                wentry = weather_by_gid.get(g["game_id"])
+                if wentry:
                     for h in horizons_to_save:
+                        # Lock 4d/2d trigger snapshots strictly to NOAA GFS (`gfs_global`)
+                        # to match historical training data and avoid HRRR/GFS blend edge cases
+                        # near the 46h grace-window floor. Keep `best_match` for `latest`/`actual`.
+                        if h in ("4d", "2d"):
+                            wdata = wentry.get("gfs_global") or wentry.get("best_match")
+                        else:
+                            wdata = wentry.get("best_match") or wentry.get("gfs_global")
+                        if not wdata:
+                            continue
                         cur.execute(
                             f"""
                             INSERT INTO {sc}.weather_snapshots (

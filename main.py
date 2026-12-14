@@ -18,7 +18,7 @@ from game_tracking.game_tracker import GameTracker
 from game_tracking.player_round_stats_repository import PlayerRoundStatsRepository
 from betting_odds.odds_functions import get_bet_summary, get_bet_summary_multi
 from nfl_weather.db import init_db as init_nfl_weather_db
-from nfl_weather.routes import nfl_weather_bp
+from nfl_weather.routes import nfl_weather_bp, nfl_weather_limiter
 
 # create console logger and file logger
 
@@ -47,6 +47,7 @@ game_tracker = GameTracker(player_round_stats_repo=player_round_stats_repo)
 
 init_nfl_weather_db()
 app.register_blueprint(nfl_weather_bp)
+nfl_weather_limiter.init_app(app)
 try:
     from holdem_ai.predictor import HoldemPredictor
     HOLDEM_AI_MODEL_PATH = os.path.join(os.path.dirname(__file__), "holdem_ai", "saved_models", "holdem_policy_net.npz")

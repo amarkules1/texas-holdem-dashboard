@@ -7,6 +7,7 @@ NFL Weather tables inside the dedicated `nfl_weather` schema.
 from contextlib import contextmanager
 import os
 import re
+import secrets
 
 from dotenv import load_dotenv
 import psycopg2
@@ -172,13 +173,16 @@ CREATE TABLE IF NOT EXISTS {schema}.model_runs (
 );
 
 CREATE TABLE IF NOT EXISTS {schema}.email_subscribers (
-    id          SERIAL PRIMARY KEY,
-    email       TEXT NOT NULL UNIQUE,
-    name        TEXT DEFAULT '',
-    notify_4d   INTEGER NOT NULL DEFAULT 1,
-    notify_2d   INTEGER NOT NULL DEFAULT 1,
-    active      INTEGER NOT NULL DEFAULT 1,
-    created_at  TEXT NOT NULL
+    id                SERIAL PRIMARY KEY,
+    email             TEXT NOT NULL UNIQUE,
+    name              TEXT DEFAULT '',
+    notify_4d         INTEGER NOT NULL DEFAULT 1,
+    notify_2d         INTEGER NOT NULL DEFAULT 1,
+    active            INTEGER NOT NULL DEFAULT 1,
+    unsubscribed      INTEGER NOT NULL DEFAULT 0,
+    unsubscribed_at   TEXT,
+    unsubscribe_token TEXT UNIQUE,
+    created_at        TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS {schema}.email_logs (
@@ -212,3 +216,22 @@ def init_db(conn_string: str | None = None) -> None:
     ddl = _schema_ddl(schema)
     with db_session(conn_string) as (_, cur):
         cur.execute(ddl)
+        # Idempotent migrations for existing deployments
+        cur.execute(f"ALTER TABLE {schema}.email_subscribers ADD COLUMN IF NOT EXISTS unsubscribed INTEGER NOT NULL DEFAULT 0")
+        cur.execute(f"ALTER TABLE {schema}.email_subscribers ADD COLUMN IF NOT EXISTS unsubscribed_at TEXT")
+        cur.execute(f"ALTER TABLE {schema}.email_subscribers ADD COLUMN IF NOT EXISTS unsubscribe_token TEXT")
+        cur.execute(
+            f"""
+            CREATE UNIQUE INDEX IF NOT EXISTS idx_nfl_email_sub_unsub_token
+            ON {schema}.email_subscribers(unsubscribe_token)
+            WHERE unsubscribe_token IS NOT NULL
+            """
+        )
+        # Backfill unsubscribe tokens for any existing subscribers
+        cur.execute(f"SELECT id FROM {schema}.email_subscribers WHERE unsubscribe_token IS NULL OR unsubscribe_token = ''")
+        missing = cur.fetchall()
+        for row in missing:
+            cur.execute(
+                f"UPDATE {schema}.email_subscribers SET unsubscribe_token = %s WHERE id = %s",
+                (secrets.token_urlsafe(32), row["id"]),
+            )

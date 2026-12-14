@@ -17,8 +17,64 @@
             &middot; Last scrape: <strong>{{ formatShortIso(stats.last_scrape.finished_at || stats.last_scrape.started_at) }}</strong>
           </span>
         </div>
+        <button class="nw-btn nw-btn-primary" @click="toggleSubscribePanel">
+          {{ showSubscribe ? 'Hide Alert Signup' : 'Get Email Alerts' }}
+        </button>
       </div>
     </header>
+
+    <!-- Public Email Alert Signup Panel -->
+    <section v-if="showSubscribe" class="nw-card nw-subscribe-card">
+      <div class="nw-card-header" style="margin-bottom: 10px;">
+        <div>
+          <div class="nw-card-title">Subscribe to Bet Trigger Email Alerts</div>
+          <div class="nw-card-subtitle">
+            Receive one condensed email whenever new 4d or 2d plays trigger. Unsubscribe anytime with a single click from any email.
+          </div>
+        </div>
+      </div>
+
+      <form @submit.prevent="submitPublicSubscribe" class="nw-sub-form">
+        <input
+          class="nw-input"
+          type="email"
+          v-model="subForm.email"
+          placeholder="you@example.com"
+          required
+          style="min-width: 230px; flex: 1;"
+        />
+        <input
+          class="nw-input"
+          type="text"
+          v-model="subForm.name"
+          placeholder="Name (optional)"
+          maxlength="100"
+          style="min-width: 150px;"
+        />
+        <label class="nw-chk-label">
+          <input type="checkbox" v-model="subForm.notify_4d" />
+          4d Unders (96h)
+        </label>
+        <label class="nw-chk-label">
+          <input type="checkbox" v-model="subForm.notify_2d" />
+          2d O/U (48h)
+        </label>
+        <button class="nw-btn nw-btn-primary" type="submit" :disabled="subLoading">
+          <span v-if="subLoading" class="nw-spinner"></span>
+          {{ subLoading ? 'Subscribing...' : 'Subscribe' }}
+        </button>
+      </form>
+
+      <div
+        v-if="subFeedback"
+        class="nw-toast"
+        :class="subFeedback.ok ? 'nw-toast-ok' : 'nw-toast-err'"
+        style="margin-top: 12px; margin-bottom: 0;"
+      >
+        <span>{{ subFeedback.text }}</span>
+        <button class="nw-btn" style="padding: 4px 10px; font-size: 0.75rem;" @click="subFeedback = null">Dismiss</button>
+      </div>
+    </section>
 
     <!-- Toast Notification -->
     <div v-if="toast" class="nw-toast" :class="toast.ok ? 'nw-toast-ok' : 'nw-toast-err'">
@@ -90,7 +146,7 @@
 
 <script setup>
 /* global defineProps */
-import { onMounted, ref, watch } from 'vue'
+import { onMounted, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import './nflWeather.css'
 import { NFL_WEATHER_API, formatLocalDateTime } from './api'
@@ -117,6 +173,59 @@ const stats = ref(null)
 const bets = ref([])
 const betsTotal = ref(0)
 const betsLoading = ref(false)
+
+const showSubscribe = ref(false)
+const subLoading = ref(false)
+const subFeedback = ref(null)
+const subForm = reactive({
+  email: '',
+  name: '',
+  notify_4d: true,
+  notify_2d: true,
+})
+
+function toggleSubscribePanel() {
+  showSubscribe.value = !showSubscribe.value
+  if (!showSubscribe.value) {
+    subFeedback.value = null
+  }
+}
+
+async function submitPublicSubscribe() {
+  subLoading.value = true
+  subFeedback.value = null
+  try {
+    const res = await fetch(`${NFL_WEATHER_API}/subscribe`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: subForm.email,
+        name: subForm.name,
+        notify_4d: subForm.notify_4d,
+        notify_2d: subForm.notify_2d,
+      }),
+    })
+    const data = await res.json().catch(() => ({}))
+    if (!res.ok) {
+      subFeedback.value = {
+        ok: false,
+        text: data.message || (res.status === 429
+          ? 'Too many subscribe requests. Please wait a minute and try again.'
+          : `Subscription failed (${res.status}).`),
+      }
+      return
+    }
+    subFeedback.value = { ok: true, text: data.message || 'Subscribed to email alerts!' }
+    subForm.email = ''
+    subForm.name = ''
+    subForm.notify_4d = true
+    subForm.notify_2d = true
+  } catch (err) {
+    subFeedback.value = { ok: false, text: `Request failed: ${err.message}` }
+  } finally {
+    subLoading.value = false
+  }
+}
 
 watch(
   () => route.path,
@@ -203,3 +312,27 @@ function formatShortIso(iso) {
 
 onMounted(loadAll)
 </script>
+
+<style scoped>
+.nw-subscribe-card {
+  border-color: rgba(56, 189, 248, 0.35);
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.06), var(--nw-bg-card));
+}
+
+.nw-sub-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.nw-chk-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--nw-text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+</style>

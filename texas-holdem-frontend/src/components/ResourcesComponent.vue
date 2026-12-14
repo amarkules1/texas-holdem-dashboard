@@ -23,10 +23,6 @@ export default {
                     description: "A python library for simulating a deck of cards, playing games of texas hold em, and providing hand performance statistics."
                 },
                 {
-                    title: "YouTube Channel", url: "https://www.youtube.com/@alexmarkules7316",
-                    description: "My YouTube channel where I post videos of my work related to this project and poker analysis."
-                },
-                {
                     title: "GitHub", url: "https://github.com/amarkules1",
                     description: "My GitHub which includes this project and a few other poker related ropositories (among others)."
                 },

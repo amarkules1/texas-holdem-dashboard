@@ -6,6 +6,14 @@
                 <p class="lead">Select a tool to get started</p>
             </div>
         </div>
+        <div class="row justify-content-center mb-4">
+            <div class="col-lg-10">
+                <div class="disclaimer-banner" role="note" aria-label="Disclaimer">
+                    <span class="disclaimer-label">Disclaimer:</span>
+                    All models and tools on this site are for entertainment purposes only. Gambling is inherently risky—use any information seen here at your own risk.
+                </div>
+            </div>
+        </div>
         <div class="row justify-content-center">
             <div class="col-md-4 mb-4" v-for="tool in tools" :key="tool.path">
                 <div class="card h-100 bg-dark text-white border-secondary tool-card" @click="$router.push(tool.path)">
@@ -73,6 +81,23 @@ export default {
 </script>
 
 <style scoped>
+.disclaimer-banner {
+    background: rgba(251, 191, 36, 0.08);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    border-radius: 10px;
+    padding: 12px 18px;
+    color: #e2e8f0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.disclaimer-label {
+    color: #fbbf24;
+    font-weight: 600;
+    margin-right: 6px;
+}
+
 .tool-card {
     cursor: pointer;
     transition: transform 0.2s;

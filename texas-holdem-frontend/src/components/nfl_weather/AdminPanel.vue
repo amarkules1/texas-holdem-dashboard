@@ -156,11 +156,15 @@
                 <td>
                   <button
                     class="nw-badge toggle-badge"
-                    :class="s.active ? 'nw-badge-won' : 'nw-badge-push'"
+                    :class="s.unsubscribed ? 'nw-badge-lost' : s.active ? 'nw-badge-won' : 'nw-badge-push'"
+                    :title="s.unsubscribed && s.unsubscribed_at ? `Unsubscribed ${formatLocalDateTime(s.unsubscribed_at)} (click to re-activate)` : 'Click to toggle active status'"
                     @click="toggleField(s, 'active')"
                   >
-                    {{ s.active ? 'ACTIVE' : 'PAUSED' }}
+                    {{ s.unsubscribed ? 'UNSUBSCRIBED' : s.active ? 'ACTIVE' : 'PAUSED' }}
                   </button>
+                  <div v-if="s.unsubscribed && s.unsubscribed_at" class="nw-dim" style="font-size: 0.7rem; margin-top: 2px;">
+                    {{ formatLocalDateTime(s.unsubscribed_at) }}
+                  </div>
                 </td>
                 <td>
                   <button
@@ -331,7 +335,7 @@ const newSub = reactive({
   notify_2d: true,
 })
 
-const activeEmailCount = computed(() => subscribers.value.filter((s) => s.active).length)
+const activeEmailCount = computed(() => subscribers.value.filter((s) => s.active && !s.unsubscribed).length)
 
 const scrapeEndpointUrl = computed(() => {
   if (NFL_WEATHER_API.startsWith('http')) {

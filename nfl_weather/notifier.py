@@ -8,7 +8,9 @@ notify_4d / notify_2d flags) and logs every send attempt to PostgreSQL `nfl_weat
 import datetime
 import html
 import os
+import secrets
 import time
+from urllib.parse import quote, urlsplit
 
 import requests
 
@@ -59,7 +61,26 @@ def _strategy_label(strat: str) -> str:
     return "4d 0.5 Under" if strat == "4d_under_0.5" else "2d 0.5 O/U"
 
 
-def build_digest_email(bets: list[dict], app_url: str, is_test: bool = False) -> tuple[str, str, str]:
+def get_base_origin(app_url: str) -> str:
+    parsed = urlsplit(app_url)
+    if parsed.scheme and parsed.netloc:
+        return f"{parsed.scheme}://{parsed.netloc}"
+    return app_url.rstrip("/")
+
+
+def build_unsubscribe_url(token: str | None, app_url: str) -> str | None:
+    if not token:
+        return None
+    origin = get_base_origin(app_url)
+    return f"{origin}/api/nfl-weather/unsubscribe?token={quote(str(token), safe='')}"
+
+
+def build_digest_email(
+    bets: list[dict],
+    app_url: str,
+    is_test: bool = False,
+    unsubscribe_url: str | None = None,
+) -> tuple[str, str, str]:
     """
     Returns (subject, html_body, text_body) condensing 1..N triggered bets into a single email.
     """
@@ -90,6 +111,8 @@ def build_digest_email(bets: list[dict], app_url: str, is_test: bool = False) ->
             f"   Weather:  {_fmt_weather(b)}\n"
         )
     text_lines.append(f"Dashboard: {app_url}")
+    if unsubscribe_url:
+        text_lines.append(f"Unsubscribe: {unsubscribe_url}")
     text_body = "\n".join(text_lines)
 
     rows_html = []
@@ -139,6 +162,11 @@ def build_digest_email(bets: list[dict], app_url: str, is_test: bool = False) ->
         if is_test else ""
     )
 
+    unsub_footer_html = (
+        f' &middot; <a href="{html.escape(unsubscribe_url)}" style="color:#94a3b8;text-decoration:underline;">Unsubscribe</a>'
+        if unsubscribe_url else ""
+    )
+
     html_body = f"""<!DOCTYPE html>
 <html>
 <body style="margin:0;padding:20px;background:#0b1120;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#e2e8f0;">
@@ -169,7 +197,7 @@ def build_digest_email(bets: list[dict], app_url: str, is_test: bool = False) ->
       </a>
     </div>
     <p style="margin:16px 0 0;color:#64748b;font-size:11px;">
-      Sent automatically by NFL Weather O/U Edge. Manage alert preferences in the Admin panel.
+      Sent automatically by NFL Weather O/U Edge.{unsub_footer_html}
     </p>
   </div>
 </body>
@@ -178,21 +206,35 @@ def build_digest_email(bets: list[dict], app_url: str, is_test: bool = False) ->
     return subject, html_body, text_body
 
 
-def _send_via_resend(api_key: str, from_email: str, to_email: str, subject: str, html_body: str, text_body: str) -> tuple[bool, str | None, str | None]:
+def _send_via_resend(
+    api_key: str,
+    from_email: str,
+    to_email: str,
+    subject: str,
+    html_body: str,
+    text_body: str,
+    unsubscribe_url: str | None = None,
+) -> tuple[bool, str | None, str | None]:
     try:
+        payload = {
+            "from": from_email,
+            "to": [to_email],
+            "subject": subject,
+            "html": html_body,
+            "text": text_body,
+        }
+        if unsubscribe_url:
+            payload["headers"] = {
+                "List-Unsubscribe": f"<{unsubscribe_url}>",
+                "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+            }
         r = requests.post(
             RESEND_API_URL,
             headers={
                 "Authorization": f"Bearer {api_key}",
                 "Content-Type": "application/json",
             },
-            json={
-                "from": from_email,
-                "to": [to_email],
-                "subject": subject,
-                "html": html_body,
-                "text": text_body,
-            },
+            json=payload,
             timeout=15,
         )
         data = {}
@@ -234,9 +276,22 @@ def send_bet_trigger_alerts(new_bets: list[dict], conn_string: str | None = None
     sc = get_db_schema()
     with db_session(conn_string) as (_, cur):
         cur.execute(
-            f"SELECT email, name, notify_4d, notify_2d FROM {sc}.email_subscribers WHERE active = 1 ORDER BY id ASC"
+            f"""
+            SELECT id, email, name, notify_4d, notify_2d, unsubscribe_token
+            FROM {sc}.email_subscribers
+            WHERE active = 1 AND COALESCE(unsubscribed, 0) = 0
+            ORDER BY id ASC
+            """
         )
         subs = [dict(r) for r in cur.fetchall()]
+        for sub in subs:
+            if not sub.get("unsubscribe_token"):
+                tok = secrets.token_urlsafe(32)
+                cur.execute(
+                    f"UPDATE {sc}.email_subscribers SET unsubscribe_token = %s WHERE id = %s",
+                    (tok, sub["id"]),
+                )
+                sub["unsubscribe_token"] = tok
 
     if not subs:
         return {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "no_active_subscribers"}
@@ -253,9 +308,13 @@ def send_bet_trigger_alerts(new_bets: list[dict], conn_string: str | None = None
         if not matching:
             continue
 
-        subject, html_body, text_body = build_digest_email(matching, cfg["app_url"], is_test=False)
+        unsub_url = build_unsubscribe_url(sub.get("unsubscribe_token"), cfg["app_url"])
+        subject, html_body, text_body = build_digest_email(
+            matching, cfg["app_url"], is_test=False, unsubscribe_url=unsub_url
+        )
         ok, provider_id, err = _send_via_resend(
-            cfg["api_key"], cfg["from_email"], sub["email"], subject, html_body, text_body
+            cfg["api_key"], cfg["from_email"], sub["email"], subject, html_body, text_body,
+            unsubscribe_url=unsub_url,
         )
         attempted += 1
         if ok:
@@ -288,14 +347,44 @@ def send_test_email(target_email: str | None = None, conn_string: str | None = N
         raise RuntimeError("RESEND_API_KEY is not set. Add it to .env and restart the server.")
 
     sc = get_db_schema()
-    recipients = []
+    recipients_info = []
     if target_email and target_email.strip():
-        recipients = [target_email.strip().lower()]
+        clean_email = target_email.strip().lower()
+        with db_session(conn_string) as (_, cur):
+            cur.execute(
+                f"SELECT id, email, unsubscribe_token FROM {sc}.email_subscribers WHERE email = %s",
+                (clean_email,),
+            )
+            row = cur.fetchone()
+            tok = row["unsubscribe_token"] if row else None
+            if row and not tok:
+                tok = secrets.token_urlsafe(32)
+                cur.execute(
+                    f"UPDATE {sc}.email_subscribers SET unsubscribe_token = %s WHERE id = %s",
+                    (tok, row["id"]),
+                )
+        recipients_info = [{"email": clean_email, "unsubscribe_token": tok}]
     else:
         with db_session(conn_string) as (_, cur):
-            cur.execute(f"SELECT email FROM {sc}.email_subscribers WHERE active = 1 ORDER BY id ASC")
-            recipients = [r["email"] for r in cur.fetchall()]
-    if not recipients:
+            cur.execute(
+                f"""
+                SELECT id, email, unsubscribe_token
+                FROM {sc}.email_subscribers
+                WHERE active = 1 AND COALESCE(unsubscribed, 0) = 0
+                ORDER BY id ASC
+                """
+            )
+            rows = [dict(r) for r in cur.fetchall()]
+            for r in rows:
+                if not r.get("unsubscribe_token"):
+                    tok = secrets.token_urlsafe(32)
+                    cur.execute(
+                        f"UPDATE {sc}.email_subscribers SET unsubscribe_token = %s WHERE id = %s",
+                        (tok, r["id"]),
+                    )
+                    r["unsubscribe_token"] = tok
+            recipients_info = rows
+    if not recipients_info:
         raise RuntimeError("No recipient specified and no active subscribers on the email list.")
 
     sample_bets = [
@@ -335,12 +424,17 @@ def send_test_email(target_email: str | None = None, conn_string: str | None = N
         },
     ]
 
-    subject, html_body, text_body = build_digest_email(sample_bets, cfg["app_url"], is_test=True)
     sent = failed = 0
     errors = []
-    for idx, rcpt in enumerate(recipients):
+    for idx, rcpt_info in enumerate(recipients_info):
+        rcpt = rcpt_info["email"]
+        unsub_url = build_unsubscribe_url(rcpt_info.get("unsubscribe_token"), cfg["app_url"])
+        subject, html_body, text_body = build_digest_email(
+            sample_bets, cfg["app_url"], is_test=True, unsubscribe_url=unsub_url
+        )
         ok, provider_id, err = _send_via_resend(
-            cfg["api_key"], cfg["from_email"], rcpt, subject, html_body, text_body
+            cfg["api_key"], cfg["from_email"], rcpt, subject, html_body, text_body,
+            unsubscribe_url=unsub_url,
         )
         if ok:
             sent += 1
@@ -349,7 +443,12 @@ def send_test_email(target_email: str | None = None, conn_string: str | None = N
             errors.append(f"{rcpt}: {err}")
         with db_session(conn_string) as (_, cur):
             _log_email_attempt(cur, rcpt, subject, len(sample_bets), ok, provider_id, err, schema=sc)
-        if idx < len(recipients) - 1:
+        if idx < len(recipients_info) - 1:
             time.sleep(0.6)
 
-    return {"sent": sent, "failed": failed, "recipients": recipients, "errors": errors}
+    return {
+        "sent": sent,
+        "failed": failed,
+        "recipients": [r["email"] for r in recipients_info],
+        "errors": errors,
+    }

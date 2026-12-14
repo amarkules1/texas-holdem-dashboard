@@ -112,13 +112,16 @@ CREATE TABLE IF NOT EXISTS nfl_weather.model_runs (
 );
 
 CREATE TABLE IF NOT EXISTS nfl_weather.email_subscribers (
-    id          SERIAL PRIMARY KEY,
-    email       TEXT NOT NULL UNIQUE,
-    name        TEXT DEFAULT '',
-    notify_4d   INTEGER NOT NULL DEFAULT 1,
-    notify_2d   INTEGER NOT NULL DEFAULT 1,
-    active      INTEGER NOT NULL DEFAULT 1,
-    created_at  TEXT NOT NULL
+    id                SERIAL PRIMARY KEY,
+    email             TEXT NOT NULL UNIQUE,
+    name              TEXT DEFAULT '',
+    notify_4d         INTEGER NOT NULL DEFAULT 1,
+    notify_2d         INTEGER NOT NULL DEFAULT 1,
+    active            INTEGER NOT NULL DEFAULT 1,
+    unsubscribed      INTEGER NOT NULL DEFAULT 0,
+    unsubscribed_at   TEXT,
+    unsubscribe_token TEXT UNIQUE,
+    created_at        TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS nfl_weather.email_logs (

@@ -1,0 +1,2048 @@
+[2026-12-20 06:49:28 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:28 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:29 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:30 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:31 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [178] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [187] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [196] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:49:32 +0000] [202] [WARNING] Invalid request from ip=18.97.5.117: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 06:59:29 +0000] [196] [WARNING] Invalid request from ip=43.134.91.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 07:00:41 +0000] [202] [WARNING] Invalid request from ip=43.157.38.228: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 07:10:53 +0000] [202] [WARNING] Invalid request from ip=45.55.93.114: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 07:10:53 +0000] [187] [WARNING] Invalid request from ip=45.55.93.114: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 07:10:53 +0000] [187] [WARNING] Invalid request from ip=45.55.93.114: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 07:10:53 +0000] [202] [WARNING] Invalid request from ip=45.55.93.114: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-20 07:21:57 +0000] [187] [WARNING] Invalid request from ip=138.246.253.46: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-20 07:53:57 +0000] [187] [WARNING] Invalid request from ip=113.233.204.31: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 07:54:10 +0000] [196] [WARNING] Invalid request from ip=113.233.204.31: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 07:54:11 +0000] [187] [WARNING] Invalid request from ip=113.233.204.31: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 07:54:15 +0000] [202] [WARNING] Invalid request from ip=113.233.204.31: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-20 08:19:04 +0000] [196] [WARNING] Invalid request from ip=45.138.12.43: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 08:36:21 +0000] [178] [WARNING] Invalid request from ip=134.122.83.245: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 09:04:03 +0000] [187] [WARNING] Invalid request from ip=45.74.28.160: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 09:21:27 +0000] [196] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 09:21:27 +0000] [187] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 09:21:27 +0000] [202] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 09:21:28 +0000] [187] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 09:21:28 +0000] [196] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 09:21:28 +0000] [202] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 09:38:23 +0000] [187] [WARNING] Invalid request from ip=40.39.136.173: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 09:38:23 +0000] [202] [WARNING] Invalid request from ip=40.39.136.173: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 09:38:23 +0000] [178] [WARNING] Invalid request from ip=40.39.136.173: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 10:00:08 +0000] [196] [WARNING] Invalid request from ip=160.119.76.42: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 10:32:01 +0000] [187] [WARNING] Invalid request from ip=172.17.0.1: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 10:57:41 +0000] [202] [WARNING] Invalid request from ip=192.241.244.230: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-20 10:57:41 +0000] [187] [WARNING] Invalid request from ip=192.241.244.230: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-20 10:57:41 +0000] [178] [WARNING] Invalid request from ip=192.241.244.230: [SSL: BAD_EXTENSION] bad extension (_ssl.c:2578)
+[2026-12-20 10:59:16 +0000] [187] [WARNING] Invalid request from ip=65.49.1.80: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 10:59:49 +0000] [187] [WARNING] Invalid request from ip=65.49.1.80: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 11:01:05 +0000] [202] [WARNING] Invalid request from ip=65.49.1.81: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 11:01:05 +0000] [196] [WARNING] Invalid request from ip=65.49.1.80: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 11:01:05 +0000] [187] [WARNING] Invalid request from ip=65.49.1.90: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 11:01:05 +0000] [196] [WARNING] Invalid request from ip=65.49.1.93: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-20 11:05:25 +0000] [187] [WARNING] Invalid request from ip=51.158.173.147: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-20 11:58:12 +0000] [196] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-20 11:58:12 +0000] [178] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-20 11:58:12 +0000] [202] [WARNING] Invalid request from ip=172.17.0.1: [SSL: BAD_EXTENSION] bad extension (_ssl.c:2578)
+[2026-12-20 12:50:27 +0000] [196] [WARNING] Invalid request from ip=172.236.228.115: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-20 13:07:55 +0000] [196] [WARNING] Invalid request from ip=185.12.59.118: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 13:24:48 +0000] [178] [WARNING] Invalid request from ip=165.101.231.130: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 14:10:28 +0000] [202] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 14:10:28 +0000] [196] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 14:30:42 +0000] [178] [WARNING] Invalid request from ip=43.166.237.57: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 14:33:58 +0000] [202] [WARNING] Invalid request from ip=43.128.149.102: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 14:37:05 +0000] [187] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 14:37:05 +0000] [196] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 14:37:05 +0000] [202] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 14:37:05 +0000] [202] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 14:37:05 +0000] [187] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 14:37:05 +0000] [196] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 14:47:41 +0000] [196] [WARNING] Invalid request from ip=172.236.228.224: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-20 15:39:57 +0000] [178] [WARNING] Invalid request from ip=193.36.95.199: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 15:51:15 +0000] [196] [WARNING] Invalid request from ip=45.74.28.160: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 16:15:33 +0000] [202] [WARNING] Invalid request from ip=216.180.246.42: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 16:15:33 +0000] [196] [WARNING] Invalid request from ip=216.180.246.42: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 16:15:34 +0000] [202] [WARNING] Invalid request from ip=216.180.246.42: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 16:15:34 +0000] [196] [WARNING] Invalid request from ip=216.180.246.42: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-20 16:16:10 +0000] [178] [WARNING] Invalid request from ip=16.176.125.169: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 16:16:10 +0000] [202] [WARNING] Invalid request from ip=16.176.125.169: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 16:16:10 +0000] [202] [WARNING] Invalid request from ip=16.176.125.169: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 16:16:10 +0000] [178] [WARNING] Invalid request from ip=16.176.125.169: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 16:16:10 +0000] [196] [WARNING] Invalid request from ip=16.176.125.169: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 16:51:06 +0000] [187] [WARNING] Invalid request from ip=44.227.2.46: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 16:51:06 +0000] [202] [WARNING] Invalid request from ip=44.227.2.46: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 16:51:06 +0000] [178] [WARNING] Invalid request from ip=44.227.2.46: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 16:51:06 +0000] [196] [WARNING] Invalid request from ip=44.227.2.46: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 16:51:06 +0000] [178] [WARNING] Invalid request from ip=44.227.2.46: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 17:09:32 +0000] [187] [WARNING] Invalid request from ip=51.8.96.89: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 17:09:32 +0000] [178] [WARNING] Invalid request from ip=51.8.96.89: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 17:49:19 +0000] [202] [WARNING] Invalid request from ip=172.17.0.1: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 18:26:50 +0000] [196] [WARNING] Invalid request from ip=44.233.21.113: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 18:26:50 +0000] [202] [WARNING] Invalid request from ip=44.233.21.113: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 18:26:50 +0000] [187] [WARNING] Invalid request from ip=44.233.21.113: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 18:26:50 +0000] [196] [WARNING] Invalid request from ip=44.233.21.113: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 18:26:50 +0000] [202] [WARNING] Invalid request from ip=44.233.21.113: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 18:47:24 +0000] [187] [WARNING] Invalid request from ip=172.104.11.51: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-20 19:09:41 +0000] [202] [WARNING] Invalid request from ip=40.80.204.134: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 19:26:40 +0000] [202] [WARNING] Invalid request from ip=3.227.192.235: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 19:26:40 +0000] [196] [WARNING] Invalid request from ip=3.227.192.235: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 19:26:40 +0000] [187] [WARNING] Invalid request from ip=3.227.192.235: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 19:26:40 +0000] [187] [WARNING] Invalid request from ip=3.227.192.235: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 19:26:40 +0000] [196] [WARNING] Invalid request from ip=3.227.192.235: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 19:52:59 +0000] [178] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 19:52:59 +0000] [196] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 19:52:59 +0000] [202] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 19:52:59 +0000] [202] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-20 19:52:59 +0000] [196] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 19:52:59 +0000] [178] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-20 20:10:38 +0000] [187] [WARNING] Invalid request from ip=40.119.27.159: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 20:36:06 +0000] [178] [WARNING] Invalid request from ip=57.180.86.74: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 20:36:06 +0000] [196] [WARNING] Invalid request from ip=57.180.86.74: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 20:36:06 +0000] [187] [WARNING] Invalid request from ip=57.180.86.74: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 20:36:06 +0000] [178] [WARNING] Invalid request from ip=57.180.86.74: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 20:36:06 +0000] [187] [WARNING] Invalid request from ip=57.180.86.74: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 22:18:06 +0000] [178] [WARNING] Invalid request from ip=18.116.101.220: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 22:53:32 +0000] [178] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 22:53:34 +0000] [202] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 22:53:47 +0000] [178] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 22:53:49 +0000] [202] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 22:53:53 +0000] [196] [WARNING] Invalid request from ip=172.17.0.1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 22:53:54 +0000] [187] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-20 23:14:00 +0000] [202] [WARNING] Invalid request from ip=45.74.28.205: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-20 23:37:48 +0000] [187] [WARNING] Invalid request from ip=216.226.76.135: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 23:38:15 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:178)
+[2026-12-20 23:38:15 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:196)
+[2026-12-20 23:38:15 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:202)
+[2026-12-20 23:38:15 +0000] [202] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:38:15 +0000] [196] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:38:15 +0000] [178] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:38:16 +0000] [1] [ERROR] Worker (pid:202) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:38:16 +0000] [205] [INFO] Booting worker with pid: 205
+[2026-12-20 23:38:16 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-20 23:38:16 +0000] [1] [ERROR] Worker (pid:178) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:38:16 +0000] [1] [ERROR] Worker (pid:196) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:38:16 +0000] [207] [INFO] Booting worker with pid: 207
+[2026-12-20 23:38:16 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-20 23:38:16 +0000] [209] [INFO] Booting worker with pid: 209
+[2026-12-20 23:38:16 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:38:20,165 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-20 23:38:20,318 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-20 23:38:20,326 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:38:20 +0000] [207] [WARNING] Invalid request from ip=216.226.78.123: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 23:38:20 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:187)
+[2026-12-20 23:38:20 +0000] [187] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:38:21 +0000] [1] [ERROR] Worker (pid:187) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:38:21 +0000] [214] [INFO] Booting worker with pid: 214
+[2026-12-20 23:38:21 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:38:22,901 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:38:50 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:205)
+[2026-12-20 23:38:50 +0000] [205] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:38:51 +0000] [1] [ERROR] Worker (pid:205) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:38:51 +0000] [217] [INFO] Booting worker with pid: 217
+[2026-12-20 23:38:51 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:38:53,103 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:38:54 +0000] [217] [WARNING] Invalid request from ip=216.226.77.129: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-20 23:38:56 +0000] [217] [WARNING] Invalid request from ip=216.226.77.119: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-20 23:38:59 +0000] [217] [WARNING] Invalid request from ip=216.226.77.123: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 23:38:59 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:207)
+[2026-12-20 23:38:59 +0000] [207] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:39:00 +0000] [1] [ERROR] Worker (pid:207) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:39:00 +0000] [220] [INFO] Booting worker with pid: 220
+[2026-12-20 23:39:00 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:39:02,069 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:39:06 +0000] [220] [WARNING] Invalid request from ip=216.226.77.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 23:39:07 +0000] [217] [WARNING] Invalid request from ip=216.226.77.128: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 23:39:12 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:214)
+[2026-12-20 23:39:12 +0000] [214] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:39:13 +0000] [1] [ERROR] Worker (pid:214) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:39:13 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-20 23:39:13 +0000] [223] [INFO] Booting worker with pid: 223
+2026-12-20 23:39:15,163 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:39:21 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:209)
+[2026-12-20 23:39:21 +0000] [209] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:39:22 +0000] [1] [ERROR] Worker (pid:209) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:39:22 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-20 23:39:22 +0000] [226] [INFO] Booting worker with pid: 226
+2026-12-20 23:39:24,214 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:39:43 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:217)
+[2026-12-20 23:39:43 +0000] [217] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:39:44 +0000] [1] [ERROR] Worker (pid:217) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:39:44 +0000] [229] [INFO] Booting worker with pid: 229
+[2026-12-20 23:39:44 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:39:45,369 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:39:49 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:220)
+[2026-12-20 23:39:49 +0000] [220] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:39:50 +0000] [1] [ERROR] Worker (pid:220) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:39:50 +0000] [232] [INFO] Booting worker with pid: 232
+[2026-12-20 23:39:50 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:39:51,451 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:40:00 +0000] [226] [WARNING] Invalid request from ip=216.226.76.135: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 23:40:25 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:223)
+[2026-12-20 23:40:25 +0000] [223] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:40:26 +0000] [1] [ERROR] Worker (pid:223) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:40:26 +0000] [235] [INFO] Booting worker with pid: 235
+[2026-12-20 23:40:26 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:40:27,609 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:45:23 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:226)
+[2026-12-20 23:45:23 +0000] [226] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-20 23:45:24 +0000] [1] [ERROR] Worker (pid:226) was sent SIGKILL! Perhaps out of memory?
+[2026-12-20 23:45:24 +0000] [238] [INFO] Booting worker with pid: 238
+[2026-12-20 23:45:24 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-20 23:45:25,747 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-20 23:48:35 +0000] [229] [WARNING] Invalid request from ip=100.51.195.110: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-20 23:48:35 +0000] [235] [WARNING] Invalid request from ip=100.51.195.110: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-20 23:48:35 +0000] [238] [WARNING] Invalid request from ip=100.51.195.110: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-20 23:48:35 +0000] [229] [WARNING] Invalid request from ip=100.51.195.110: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-20 23:48:35 +0000] [238] [WARNING] Invalid request from ip=100.51.195.110: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 00:25:38 +0000] [235] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 00:25:38 +0000] [238] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 00:40:25 +0000] [229] [WARNING] Invalid request from ip=18.140.44.23: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 00:40:25 +0000] [235] [WARNING] Invalid request from ip=18.140.44.23: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 00:40:25 +0000] [232] [WARNING] Invalid request from ip=18.140.44.23: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 00:40:25 +0000] [238] [WARNING] Invalid request from ip=18.140.44.23: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 00:40:25 +0000] [235] [WARNING] Invalid request from ip=18.140.44.23: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 01:01:46 +0000] [232] [WARNING] Invalid request from ip=43.167.245.18: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 01:03:40 +0000] [238] [WARNING] Invalid request from ip=161.120.188.93: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 01:08:39 +0000] [238] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 01:08:39 +0000] [232] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 01:08:39 +0000] [235] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 01:08:39 +0000] [232] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 01:08:39 +0000] [235] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 01:08:39 +0000] [238] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 01:27:09 +0000] [229] [WARNING] Invalid request from ip=178.62.206.181: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 01:27:09 +0000] [235] [WARNING] Invalid request from ip=178.62.206.181: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 01:27:10 +0000] [235] [WARNING] Invalid request from ip=178.62.206.181: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 01:27:10 +0000] [238] [WARNING] Invalid request from ip=178.62.206.181: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 02:38:29 +0000] [235] [WARNING] Invalid request from ip=195.154.104.212: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-21 02:42:30 +0000] [229] [WARNING] Invalid request from ip=205.210.31.197: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 02:45:54 +0000] [238] [WARNING] Invalid request from ip=51.158.205.47: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 02:46:05 +0000] [229] [WARNING] Invalid request from ip=212.102.40.218: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 02:46:05 +0000] [238] [WARNING] Invalid request from ip=212.102.40.218: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 02:46:06 +0000] [232] [WARNING] Invalid request from ip=212.102.40.218: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 02:46:06 +0000] [238] [WARNING] Invalid request from ip=212.102.40.218: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 03:33:23 +0000] [235] [WARNING] Invalid request from ip=66.132.186.206: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 03:33:25 +0000] [229] [WARNING] Invalid request from ip=66.132.186.206: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 03:33:26 +0000] [232] [WARNING] Invalid request from ip=66.132.186.206: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 03:33:27 +0000] [238] [WARNING] Invalid request from ip=66.132.186.206: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-21 04:30:43 +0000] [235] [WARNING] Invalid request from ip=52.180.147.14: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 04:30:43 +0000] [229] [WARNING] Invalid request from ip=52.180.147.14: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 04:30:43 +0000] [232] [WARNING] Invalid request from ip=52.180.147.14: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 04:30:43 +0000] [229] [WARNING] Invalid request from ip=52.180.147.14: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 05:29:35 +0000] [229] [WARNING] Invalid request from ip=45.74.28.180: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 05:55:54 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:235)
+[2026-12-21 05:55:54 +0000] [235] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-21 05:55:55 +0000] [1] [ERROR] Worker (pid:235) was sent SIGKILL! Perhaps out of memory?
+[2026-12-21 05:55:55 +0000] [241] [INFO] Booting worker with pid: 241
+[2026-12-21 05:55:55 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-21 05:55:57,377 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-21 06:07:31 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:232)
+[2026-12-21 06:07:31 +0000] [232] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-21 06:07:32 +0000] [1] [ERROR] Worker (pid:232) was sent SIGKILL! Perhaps out of memory?
+[2026-12-21 06:07:32 +0000] [244] [INFO] Booting worker with pid: 244
+[2026-12-21 06:07:32 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-21 06:07:34,014 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-21 06:07:34 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:238)
+[2026-12-21 06:07:34 +0000] [238] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-21 06:07:35 +0000] [1] [ERROR] Worker (pid:238) was sent SIGKILL! Perhaps out of memory?
+[2026-12-21 06:07:35 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-21 06:07:35 +0000] [247] [INFO] Booting worker with pid: 247
+2026-12-21 06:07:37,084 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-21 06:25:34 +0000] [247] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 06:25:34 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 06:25:34 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 06:25:34 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 06:25:34 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 06:25:34 +0000] [247] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 07:24:27 +0000] [241] [WARNING] Invalid request from ip=203.75.213.2: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 07:24:28 +0000] [244] [WARNING] Invalid request from ip=203.75.213.2: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 07:24:29 +0000] [247] [WARNING] Invalid request from ip=203.75.213.2: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 07:24:29 +0000] [244] [WARNING] Invalid request from ip=203.75.213.2: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 08:00:21 +0000] [241] [WARNING] Invalid request from ip=66.240.205.34: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 08:47:35 +0000] [244] [WARNING] Invalid request from ip=172.236.228.220: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-21 08:50:15 +0000] [241] [WARNING] Invalid request from ip=104.198.189.133: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:14:37 +0000] [229] [WARNING] Invalid request from ip=185.12.59.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:14:43 +0000] [247] [WARNING] Invalid request from ip=185.12.59.118: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 09:14:45 +0000] [241] [WARNING] Invalid request from ip=185.12.59.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:14:45 +0000] [247] [WARNING] Invalid request from ip=185.12.59.118: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 09:29:04 +0000] [244] [WARNING] Invalid request from ip=94.102.49.190: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:29:05 +0000] [229] [WARNING] Invalid request from ip=94.102.49.190: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 09:29:06 +0000] [247] [WARNING] Invalid request from ip=94.102.49.190: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:29:06 +0000] [229] [WARNING] Invalid request from ip=94.102.49.190: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 09:29:06 +0000] [241] [WARNING] Invalid request from ip=94.102.49.190: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 09:29:06 +0000] [244] [WARNING] Invalid request from ip=94.102.49.190: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 09:29:06 +0000] [247] [WARNING] Invalid request from ip=94.102.49.190: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 09:29:07 +0000] [229] [WARNING] Invalid request from ip=94.102.49.190: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 09:29:08 +0000] [244] [WARNING] Invalid request from ip=94.102.49.190: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-21 09:29:08 +0000] [229] [WARNING] Invalid request from ip=94.102.49.190: Invalid HTTP request line: 'bare LF as line terminator'
+[2026-12-21 09:29:08 +0000] [247] [WARNING] Invalid request from ip=94.102.49.190: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 09:29:11 +0000] [241] [WARNING] Invalid request from ip=94.102.49.190: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:29:11 +0000] [244] [WARNING] Invalid request from ip=94.102.49.190: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 09:51:28 +0000] [241] [WARNING] Invalid request from ip=43.135.182.95: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 09:54:19 +0000] [244] [WARNING] Invalid request from ip=43.133.206.198: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 10:15:46 +0000] [244] [WARNING] Invalid request from ip=16.176.125.201: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 10:15:46 +0000] [229] [WARNING] Invalid request from ip=16.176.125.201: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 10:15:46 +0000] [247] [WARNING] Invalid request from ip=16.176.125.201: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 10:15:47 +0000] [229] [WARNING] Invalid request from ip=16.176.125.201: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 10:15:47 +0000] [247] [WARNING] Invalid request from ip=16.176.125.201: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 10:43:31 +0000] [244] [WARNING] Invalid request from ip=199.165.159.41: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 10:44:13 +0000] [229] [WARNING] Invalid request from ip=199.165.159.41: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 10:46:05 +0000] [241] [WARNING] Invalid request from ip=199.165.159.46: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 10:46:05 +0000] [229] [WARNING] Invalid request from ip=199.165.159.46: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 10:46:05 +0000] [247] [WARNING] Invalid request from ip=199.165.159.47: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 10:46:05 +0000] [229] [WARNING] Invalid request from ip=199.165.159.45: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 10:50:46 +0000] [229] [WARNING] Invalid request from ip=172.104.13.149: [SSL: NO_SUITABLE_SIGNATURE_ALGORITHM] no suitable signature algorithm (_ssl.c:2578)
+[2026-12-21 11:29:23 +0000] [244] [WARNING] Invalid request from ip=146.190.166.168: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 11:39:03 +0000] [244] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 11:39:03 +0000] [229] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 11:42:02 +0000] [247] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 11:42:02 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 11:42:02 +0000] [244] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 11:42:03 +0000] [247] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 11:42:03 +0000] [244] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 11:42:03 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 12:50:21 +0000] [247] [WARNING] Invalid request from ip=160.119.76.42: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 13:07:53 +0000] [244] [WARNING] Invalid request from ip=185.12.59.118: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 13:25:23 +0000] [229] [WARNING] Invalid request from ip=185.100.87.136: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 13:25:23 +0000] [244] [WARNING] Invalid request from ip=185.100.87.136: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 13:31:12 +0000] [244] [WARNING] Invalid request from ip=13.127.185.146: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 13:31:12 +0000] [241] [WARNING] Invalid request from ip=13.127.185.146: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 13:31:12 +0000] [247] [WARNING] Invalid request from ip=13.127.185.146: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 13:31:12 +0000] [244] [WARNING] Invalid request from ip=13.127.185.146: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 13:31:12 +0000] [229] [WARNING] Invalid request from ip=13.127.185.146: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 13:41:08 +0000] [241] [WARNING] Invalid request from ip=45.9.168.192: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 13:45:05 +0000] [241] [WARNING] Invalid request from ip=45.74.28.170: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 13:59:16 +0000] [244] [WARNING] Invalid request from ip=15.156.234.60: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 13:59:16 +0000] [247] [WARNING] Invalid request from ip=15.156.234.60: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 13:59:16 +0000] [229] [WARNING] Invalid request from ip=15.156.234.60: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 13:59:16 +0000] [244] [WARNING] Invalid request from ip=15.156.234.60: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 13:59:16 +0000] [247] [WARNING] Invalid request from ip=15.156.234.60: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 15:11:56 +0000] [244] [WARNING] Invalid request from ip=51.8.96.89: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 16:03:27 +0000] [241] [WARNING] Invalid request from ip=217.195.207.36: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:07:19 +0000] [241] [WARNING] Invalid request from ip=146.190.166.168: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:07:19 +0000] [247] [WARNING] Invalid request from ip=146.190.166.168: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:36:51 +0000] [247] [WARNING] Invalid request from ip=137.184.215.170: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-21 16:36:51 +0000] [229] [WARNING] Invalid request from ip=137.184.215.170: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-21 16:36:51 +0000] [241] [WARNING] Invalid request from ip=137.184.215.170: [SSL: BAD_EXTENSION] bad extension (_ssl.c:2578)
+[2026-12-21 16:49:24 +0000] [244] [WARNING] Invalid request from ip=43.166.247.155: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:53:48 +0000] [241] [WARNING] Invalid request from ip=43.157.180.116: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:56:29 +0000] [244] [WARNING] Invalid request from ip=93.123.109.152: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:56:38 +0000] [244] [WARNING] Invalid request from ip=93.123.109.152: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:58:29 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 16:58:29 +0000] [244] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 16:58:29 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:58:30 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 16:58:30 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 16:58:30 +0000] [244] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 16:58:33 +0000] [244] [WARNING] Invalid request from ip=40.124.83.103: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 17:08:12 +0000] [241] [WARNING] Invalid request from ip=138.68.104.198: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 17:08:21 +0000] [229] [WARNING] Invalid request from ip=165.22.80.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:21 +0000] [241] [WARNING] Invalid request from ip=209.38.232.66: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:21 +0000] [244] [WARNING] Invalid request from ip=165.22.80.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:22 +0000] [241] [WARNING] Invalid request from ip=165.22.80.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:22 +0000] [247] [WARNING] Invalid request from ip=165.22.80.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:22 +0000] [241] [WARNING] Invalid request from ip=165.22.80.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:22 +0000] [229] [WARNING] Invalid request from ip=165.22.80.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 17:08:23 +0000] [247] [WARNING] Invalid request from ip=134.209.235.243: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 17:08:24 +0000] [229] [WARNING] Invalid request from ip=134.209.235.243: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 17:08:24 +0000] [244] [WARNING] Invalid request from ip=134.209.235.243: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 17:08:24 +0000] [229] [WARNING] Invalid request from ip=134.209.235.243: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 17:10:49 +0000] [241] [WARNING] Invalid request from ip=3.76.72.143: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 17:10:49 +0000] [244] [WARNING] Invalid request from ip=3.76.72.143: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 17:10:49 +0000] [229] [WARNING] Invalid request from ip=3.76.72.143: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 17:10:49 +0000] [241] [WARNING] Invalid request from ip=3.76.72.143: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 17:10:49 +0000] [244] [WARNING] Invalid request from ip=3.76.72.143: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 17:26:55 +0000] [229] [WARNING] Invalid request from ip=45.140.222.179: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 17:26:56 +0000] [244] [WARNING] Invalid request from ip=45.140.222.179: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 17:26:56 +0000] [247] [WARNING] Invalid request from ip=45.140.222.179: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 17:26:57 +0000] [244] [WARNING] Invalid request from ip=45.140.222.179: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 18:21:59 +0000] [229] [WARNING] Invalid request from ip=172.212.203.91: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 18:21:59 +0000] [244] [WARNING] Invalid request from ip=172.212.203.91: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 18:29:42 +0000] [241] [WARNING] Invalid request from ip=209.38.232.66: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 18:29:42 +0000] [247] [WARNING] Invalid request from ip=209.38.232.66: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 18:29:42 +0000] [229] [WARNING] Invalid request from ip=209.38.232.66: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 18:30:37 +0000] [229] [WARNING] Invalid request from ip=85.217.149.67: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 18:30:37 +0000] [247] [WARNING] Invalid request from ip=85.217.149.67: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 18:30:37 +0000] [244] [WARNING] Invalid request from ip=85.217.149.67: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 18:30:37 +0000] [244] [WARNING] Invalid request from ip=85.217.149.67: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 18:30:37 +0000] [247] [WARNING] Invalid request from ip=85.217.149.67: [SSL: NO_SUITABLE_SIGNATURE_ALGORITHM] no suitable signature algorithm (_ssl.c:2578)
+[2026-12-21 18:30:38 +0000] [247] [WARNING] Invalid request from ip=85.217.149.67: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-21 19:29:56 +0000] [247] [WARNING] Invalid request from ip=80.94.92.66: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-21 19:37:56 +0000] [247] [WARNING] Invalid request from ip=45.74.28.197: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 19:55:42 +0000] [247] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-21 19:55:42 +0000] [244] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSL3_EXT_INVALID_MAX_FRAGMENT_LENGTH] ssl3 ext invalid max fragment length (_ssl.c:2578)
+[2026-12-21 19:55:42 +0000] [229] [WARNING] Invalid request from ip=172.17.0.1: [SSL: BAD_EXTENSION] bad extension (_ssl.c:2578)
+[2026-12-21 20:46:45 +0000] [241] [WARNING] Invalid request from ip=172.236.228.220: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-21 21:09:15 +0000] [244] [WARNING] Invalid request from ip=151.243.11.156: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 21:48:30 +0000] [229] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 21:48:30 +0000] [241] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 22:06:42 +0000] [247] [WARNING] Invalid request from ip=18.116.101.220: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 22:06:43 +0000] [229] [WARNING] Invalid request from ip=18.116.101.220: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 22:07:03 +0000] [244] [WARNING] Invalid request from ip=18.116.101.220: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 22:14:19 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 22:14:19 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 22:14:19 +0000] [247] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 22:14:19 +0000] [247] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-21 22:14:19 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-21 22:14:19 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 22:58:18 +0000] [247] [WARNING] Invalid request from ip=86.54.31.32: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 22:58:18 +0000] [241] [WARNING] Invalid request from ip=86.54.31.32: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 22:58:19 +0000] [229] [WARNING] Invalid request from ip=86.54.31.32: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 22:58:19 +0000] [241] [WARNING] Invalid request from ip=86.54.31.32: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 22:58:20 +0000] [244] [WARNING] Invalid request from ip=86.54.31.32: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-21 22:58:20 +0000] [229] [WARNING] Invalid request from ip=86.54.31.32: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 22:58:20 +0000] [247] [WARNING] Invalid request from ip=86.54.31.32: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 22:58:22 +0000] [241] [WARNING] Invalid request from ip=86.54.31.32: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 22:58:23 +0000] [247] [WARNING] Invalid request from ip=86.54.31.32: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-21 22:58:23 +0000] [241] [WARNING] Invalid request from ip=86.54.31.32: Invalid HTTP request line: 'bare LF as line terminator'
+[2026-12-21 22:58:24 +0000] [244] [WARNING] Invalid request from ip=86.54.31.32: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 22:58:26 +0000] [229] [WARNING] Invalid request from ip=86.54.31.32: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 22:58:26 +0000] [247] [WARNING] Invalid request from ip=86.54.31.32: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 23:17:21 +0000] [247] [WARNING] Invalid request from ip=209.99.185.98: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 23:17:24 +0000] [244] [WARNING] Invalid request from ip=209.99.185.98: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 23:17:28 +0000] [241] [WARNING] Invalid request from ip=209.99.185.98: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-21 23:17:29 +0000] [244] [WARNING] Invalid request from ip=209.99.185.98: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-21 23:18:44 +0000] [244] [WARNING] Invalid request from ip=179.124.16.90: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 23:47:11 +0000] [229] [WARNING] Invalid request from ip=172.17.0.1: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-21 23:47:25 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:244)
+[2026-12-21 23:47:25 +0000] [244] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-21 23:47:26 +0000] [1] [ERROR] Worker (pid:244) was sent SIGKILL! Perhaps out of memory?
+[2026-12-21 23:47:26 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-21 23:47:26 +0000] [250] [INFO] Booting worker with pid: 250
+2026-12-21 23:47:28,243 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-21 23:47:40 +0000] [241] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 23:47:45 +0000] [247] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-21 23:47:48 +0000] [241] [WARNING] Invalid request from ip=172.17.0.1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-21 23:47:53 +0000] [229] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-22 00:26:06 +0000] [250] [WARNING] Invalid request from ip=13.127.185.146: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 00:26:06 +0000] [247] [WARNING] Invalid request from ip=13.127.185.146: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 00:26:07 +0000] [250] [WARNING] Invalid request from ip=13.127.185.146: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 00:26:07 +0000] [247] [WARNING] Invalid request from ip=13.127.185.146: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 00:26:07 +0000] [241] [WARNING] Invalid request from ip=13.127.185.146: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 00:29:12 +0000] [229] [WARNING] Invalid request from ip=44.227.45.219: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 00:29:12 +0000] [241] [WARNING] Invalid request from ip=44.227.45.219: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 00:29:12 +0000] [247] [WARNING] Invalid request from ip=44.227.45.219: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 00:29:12 +0000] [229] [WARNING] Invalid request from ip=44.227.45.219: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 00:29:12 +0000] [250] [WARNING] Invalid request from ip=44.227.45.219: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 01:43:49 +0000] [229] [WARNING] Invalid request from ip=54.204.58.226: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 01:43:49 +0000] [250] [WARNING] Invalid request from ip=54.204.58.226: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 01:43:49 +0000] [241] [WARNING] Invalid request from ip=54.204.58.226: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 01:43:49 +0000] [247] [WARNING] Invalid request from ip=54.204.58.226: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 01:43:49 +0000] [250] [WARNING] Invalid request from ip=54.204.58.226: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 02:00:53 +0000] [229] [WARNING] Invalid request from ip=169.228.66.212: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-22 02:19:29 +0000] [229] [WARNING] Invalid request from ip=43.130.74.193: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 02:21:35 +0000] [229] [WARNING] Invalid request from ip=43.134.91.35: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 02:32:55 +0000] [250] [WARNING] Invalid request from ip=216.25.90.54: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 03:30:50 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 03:30:50 +0000] [250] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 03:30:50 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 03:30:51 +0000] [250] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 03:30:51 +0000] [229] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 03:30:51 +0000] [241] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 03:36:27 +0000] [241] [WARNING] Invalid request from ip=45.74.28.178: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 03:38:39 +0000] [229] [WARNING] Invalid request from ip=18.140.44.23: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 03:38:39 +0000] [241] [WARNING] Invalid request from ip=18.140.44.23: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 03:38:39 +0000] [247] [WARNING] Invalid request from ip=18.140.44.23: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 03:38:39 +0000] [241] [WARNING] Invalid request from ip=18.140.44.23: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 03:38:39 +0000] [250] [WARNING] Invalid request from ip=18.140.44.23: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 03:47:26 +0000] [247] [WARNING] Invalid request from ip=169.228.66.212: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-22 03:50:12 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:229)
+[2026-12-22 03:50:12 +0000] [229] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 03:50:13 +0000] [1] [ERROR] Worker (pid:229) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 03:50:13 +0000] [253] [INFO] Booting worker with pid: 253
+[2026-12-22 03:50:13 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 03:50:14,271 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 03:50:46 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:253)
+[2026-12-22 03:50:46 +0000] [253] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 03:50:47 +0000] [1] [ERROR] Worker (pid:253) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 03:50:47 +0000] [256] [INFO] Booting worker with pid: 256
+[2026-12-22 03:50:47 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 03:50:48,285 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 03:52:46 +0000] [241] [WARNING] Invalid request from ip=66.132.195.174: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 03:52:50 +0000] [256] [WARNING] Invalid request from ip=66.132.195.174: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 03:52:54 +0000] [250] [WARNING] Invalid request from ip=66.132.195.174: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 03:52:56 +0000] [241] [WARNING] Invalid request from ip=66.132.195.174: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-22 04:14:56 +0000] [250] [WARNING] Invalid request from ip=18.135.40.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 04:14:56 +0000] [241] [WARNING] Invalid request from ip=18.135.40.118: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 04:14:56 +0000] [256] [WARNING] Invalid request from ip=18.135.40.118: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 04:14:56 +0000] [241] [WARNING] Invalid request from ip=18.135.40.118: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 04:14:56 +0000] [247] [WARNING] Invalid request from ip=18.135.40.118: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 04:23:47 +0000] [247] [WARNING] Invalid request from ip=87.236.176.205: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 04:24:20 +0000] [256] [WARNING] Invalid request from ip=185.247.137.200: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 04:24:54 +0000] [241] [WARNING] Invalid request from ip=195.96.139.185: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 04:25:27 +0000] [250] [WARNING] Invalid request from ip=185.247.137.65: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 04:26:00 +0000] [250] [WARNING] Invalid request from ip=87.236.176.206: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 04:26:33 +0000] [256] [WARNING] Invalid request from ip=195.96.139.72: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 04:28:13 +0000] [247] [WARNING] Invalid request from ip=185.247.137.69: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 04:28:46 +0000] [250] [WARNING] Invalid request from ip=195.96.139.52: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 04:51:18 +0000] [250] [WARNING] Invalid request from ip=167.71.227.36: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 04:51:19 +0000] [256] [WARNING] Invalid request from ip=167.71.227.36: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 04:51:20 +0000] [241] [WARNING] Invalid request from ip=167.71.227.36: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 04:51:20 +0000] [256] [WARNING] Invalid request from ip=167.71.227.36: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 05:26:36 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:241)
+[2026-12-22 05:26:36 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:247)
+[2026-12-22 05:26:36 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:250)
+[2026-12-22 05:26:36 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:256)
+[2026-12-22 05:26:36 +0000] [250] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 05:26:36 +0000] [256] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 05:26:36 +0000] [241] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 05:26:36 +0000] [247] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 05:26:37 +0000] [1] [ERROR] Worker (pid:250) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 05:26:37 +0000] [1] [ERROR] Worker (pid:256) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 05:26:37 +0000] [259] [INFO] Booting worker with pid: 259
+[2026-12-22 05:26:37 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 05:26:37 +0000] [261] [INFO] Booting worker with pid: 261
+[2026-12-22 05:26:37 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 05:26:37 +0000] [1] [ERROR] Worker (pid:241) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 05:26:37 +0000] [1] [ERROR] Worker (pid:247) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 05:26:37 +0000] [263] [INFO] Booting worker with pid: 263
+[2026-12-22 05:26:37 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 05:26:37 +0000] [265] [INFO] Booting worker with pid: 265
+[2026-12-22 05:26:37 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 05:26:43,828 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-22 05:26:43,972 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-22 05:26:44,046 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-22 05:26:44,095 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 05:54:07 +0000] [265] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c:2578)
+[2026-12-22 05:56:39 +0000] [265] [WARNING] Invalid request from ip=64.23.237.86: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 06:00:04 +0000] [263] [WARNING] Invalid request from ip=20.51.247.133: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 06:00:04 +0000] [261] [WARNING] Invalid request from ip=20.51.247.133: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 06:00:04 +0000] [263] [WARNING] Invalid request from ip=20.51.247.133: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 06:00:04 +0000] [261] [WARNING] Invalid request from ip=20.51.247.133: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 06:34:58 +0000] [263] [WARNING] Invalid request from ip=45.156.87.44: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 06:37:32 +0000] [259] [WARNING] Invalid request from ip=66.132.172.202: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 06:37:34 +0000] [263] [WARNING] Invalid request from ip=66.132.172.202: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 06:37:36 +0000] [265] [WARNING] Invalid request from ip=66.132.172.202: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 06:37:39 +0000] [261] [WARNING] Invalid request from ip=66.132.172.202: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-22 06:39:01 +0000] [259] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 06:39:03 +0000] [265] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 06:39:05 +0000] [261] [WARNING] Invalid request from ip=172.17.0.1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 06:39:07 +0000] [263] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-22 06:46:40 +0000] [261] [WARNING] Invalid request from ip=172.236.228.39: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-22 06:53:15 +0000] [265] [WARNING] Invalid request from ip=143.198.165.117: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 06:53:15 +0000] [263] [WARNING] Invalid request from ip=143.198.165.117: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 06:53:15 +0000] [263] [WARNING] Invalid request from ip=143.198.165.117: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 06:53:16 +0000] [265] [WARNING] Invalid request from ip=143.198.165.117: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 07:03:55 +0000] [263] [WARNING] Invalid request from ip=51.210.112.19: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-22 07:03:56 +0000] [265] [WARNING] Invalid request from ip=51.210.112.19: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-22 07:03:56 +0000] [261] [WARNING] Invalid request from ip=51.210.112.19: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-22 07:03:57 +0000] [259] [WARNING] Invalid request from ip=51.210.112.19: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-22 07:03:58 +0000] [265] [WARNING] Invalid request from ip=51.210.112.19: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-22 07:41:23 +0000] [261] [WARNING] Invalid request from ip=212.102.40.218: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 07:41:23 +0000] [265] [WARNING] Invalid request from ip=212.102.40.218: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 07:41:23 +0000] [259] [WARNING] Invalid request from ip=212.102.40.218: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 07:41:23 +0000] [265] [WARNING] Invalid request from ip=212.102.40.218: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 08:16:36 +0000] [263] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 08:16:36 +0000] [259] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 08:19:51 +0000] [259] [WARNING] Invalid request from ip=3.227.192.235: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 08:19:51 +0000] [263] [WARNING] Invalid request from ip=3.227.192.235: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 08:19:51 +0000] [261] [WARNING] Invalid request from ip=3.227.192.235: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 08:19:51 +0000] [259] [WARNING] Invalid request from ip=3.227.192.235: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 08:25:08 +0000] [265] [WARNING] Invalid request from ip=184.105.247.196: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 08:25:40 +0000] [265] [WARNING] Invalid request from ip=184.105.247.196: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 08:27:46 +0000] [259] [WARNING] Invalid request from ip=206.189.44.147: [SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:2578)
+[2026-12-22 08:27:59 +0000] [263] [WARNING] Invalid request from ip=184.105.247.196: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 08:28:00 +0000] [259] [WARNING] Invalid request from ip=184.105.247.196: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 08:28:00 +0000] [261] [WARNING] Invalid request from ip=184.105.247.196: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 08:28:00 +0000] [259] [WARNING] Invalid request from ip=184.105.247.196: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 08:47:59 +0000] [259] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 08:47:59 +0000] [263] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 08:47:59 +0000] [265] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 08:47:59 +0000] [263] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 08:47:59 +0000] [259] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 08:47:59 +0000] [265] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 09:26:16 +0000] [263] [WARNING] Invalid request from ip=45.74.28.167: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 09:36:54 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:263)
+[2026-12-22 09:36:54 +0000] [263] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 09:36:55 +0000] [1] [ERROR] Worker (pid:263) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 09:36:55 +0000] [271] [INFO] Booting worker with pid: 271
+[2026-12-22 09:36:55 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 09:36:58,063 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 09:42:09 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:265)
+[2026-12-22 09:42:09 +0000] [265] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 09:42:10 +0000] [1] [ERROR] Worker (pid:265) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 09:42:10 +0000] [274] [INFO] Booting worker with pid: 274
+[2026-12-22 09:42:10 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 09:42:11,420 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 09:42:23 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:271)
+[2026-12-22 09:42:23 +0000] [271] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 09:42:24 +0000] [1] [ERROR] Worker (pid:271) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 09:42:24 +0000] [277] [INFO] Booting worker with pid: 277
+[2026-12-22 09:42:24 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 09:42:25,512 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 10:01:24 +0000] [259] [WARNING] Invalid request from ip=43.157.191.20: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 10:04:55 +0000] [274] [WARNING] Invalid request from ip=161.120.184.235: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 10:21:55 +0000] [259] [WARNING] Invalid request from ip=20.169.57.234: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 10:21:55 +0000] [274] [WARNING] Invalid request from ip=20.169.57.234: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 11:26:11 +0000] [259] [WARNING] Invalid request from ip=18.135.247.138: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 11:26:11 +0000] [274] [WARNING] Invalid request from ip=18.135.247.138: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 11:26:11 +0000] [261] [WARNING] Invalid request from ip=18.135.247.138: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 11:26:11 +0000] [277] [WARNING] Invalid request from ip=18.135.247.138: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 11:26:11 +0000] [274] [WARNING] Invalid request from ip=18.135.247.138: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 12:21:26 +0000] [277] [WARNING] Invalid request from ip=121.127.254.106: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 12:33:11 +0000] [277] [WARNING] Invalid request from ip=216.226.76.135: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 12:33:14 +0000] [259] [WARNING] Invalid request from ip=216.226.76.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 12:33:40 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:261)
+[2026-12-22 12:33:40 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:274)
+[2026-12-22 12:33:40 +0000] [274] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:33:40 +0000] [261] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:33:41 +0000] [1] [ERROR] Worker (pid:274) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:33:41 +0000] [280] [INFO] Booting worker with pid: 280
+[2026-12-22 12:33:41 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 12:33:42 +0000] [1] [ERROR] Worker (pid:261) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:33:42 +0000] [282] [INFO] Booting worker with pid: 282
+[2026-12-22 12:33:42 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 12:33:44,586 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-22 12:33:44,634 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:34:09 +0000] [282] [WARNING] Invalid request from ip=216.226.78.119: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 12:34:35 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:259)
+[2026-12-22 12:34:35 +0000] [259] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:34:36 +0000] [1] [ERROR] Worker (pid:259) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:34:36 +0000] [286] [INFO] Booting worker with pid: 286
+[2026-12-22 12:34:36 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 12:34:37 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:277)
+[2026-12-22 12:34:37 +0000] [277] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+2026-12-22 12:34:37,384 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:34:38 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:280)
+[2026-12-22 12:34:38 +0000] [280] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:34:38 +0000] [1] [ERROR] Worker (pid:277) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:34:38 +0000] [289] [INFO] Booting worker with pid: 289
+[2026-12-22 12:34:38 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 12:34:38 +0000] [1] [ERROR] Worker (pid:280) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:34:38 +0000] [291] [INFO] Booting worker with pid: 291
+[2026-12-22 12:34:38 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 12:34:40,758 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-22 12:34:40,857 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:34:42 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:282)
+[2026-12-22 12:34:42 +0000] [282] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:34:43 +0000] [1] [ERROR] Worker (pid:282) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:34:43 +0000] [295] [INFO] Booting worker with pid: 295
+[2026-12-22 12:34:43 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 12:34:44,659 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:35:10 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:286)
+[2026-12-22 12:35:10 +0000] [286] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:35:11 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:289)
+[2026-12-22 12:35:11 +0000] [289] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:35:11 +0000] [1] [ERROR] Worker (pid:286) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:35:11 +0000] [298] [INFO] Booting worker with pid: 298
+[2026-12-22 12:35:11 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 12:35:11 +0000] [1] [ERROR] Worker (pid:289) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:35:11 +0000] [300] [INFO] Booting worker with pid: 300
+[2026-12-22 12:35:11 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 12:35:13 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:291)
+[2026-12-22 12:35:13 +0000] [291] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+2026-12-22 12:35:14,095 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+2026-12-22 12:35:14,111 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:35:14 +0000] [300] [WARNING] Invalid request from ip=216.226.77.138: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 12:35:14 +0000] [1] [ERROR] Worker (pid:291) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:35:14 +0000] [304] [INFO] Booting worker with pid: 304
+[2026-12-22 12:35:14 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-22 12:35:15 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:295)
+[2026-12-22 12:35:15 +0000] [295] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+2026-12-22 12:35:15,802 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:35:15 +0000] [304] [WARNING] Invalid request from ip=216.226.77.139: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 12:35:16 +0000] [300] [WARNING] Invalid request from ip=216.226.77.125: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 12:35:16 +0000] [1] [ERROR] Worker (pid:295) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:35:16 +0000] [307] [INFO] Booting worker with pid: 307
+[2026-12-22 12:35:16 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 12:35:17,777 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:35:17 +0000] [307] [WARNING] Invalid request from ip=216.226.77.133: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 12:35:44 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:298)
+[2026-12-22 12:35:44 +0000] [298] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:35:45 +0000] [1] [ERROR] Worker (pid:298) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:35:45 +0000] [310] [INFO] Booting worker with pid: 310
+[2026-12-22 12:35:45 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 12:35:46,949 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 12:38:52 +0000] [304] [WARNING] Invalid request from ip=216.226.77.133: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 12:38:58 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:300)
+[2026-12-22 12:38:58 +0000] [300] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-22 12:38:59 +0000] [1] [ERROR] Worker (pid:300) was sent SIGKILL! Perhaps out of memory?
+[2026-12-22 12:38:59 +0000] [313] [INFO] Booting worker with pid: 313
+[2026-12-22 12:38:59 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-22 12:39:01,020 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-22 13:09:23 +0000] [304] [WARNING] Invalid request from ip=185.12.59.118: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 14:05:48 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 14:05:48 +0000] [307] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 14:05:48 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 14:05:48 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 14:05:48 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 14:05:48 +0000] [307] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 14:26:41 +0000] [304] [WARNING] Invalid request from ip=44.226.211.167: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 14:26:41 +0000] [310] [WARNING] Invalid request from ip=44.226.211.167: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 14:26:41 +0000] [313] [WARNING] Invalid request from ip=44.226.211.167: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 14:26:41 +0000] [313] [WARNING] Invalid request from ip=44.226.211.167: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 14:26:41 +0000] [304] [WARNING] Invalid request from ip=44.226.211.167: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 14:52:00 +0000] [313] [WARNING] Invalid request from ip=20.168.116.207: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 15:19:31 +0000] [307] [WARNING] Invalid request from ip=165.101.231.130: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 15:53:20 +0000] [304] [WARNING] Invalid request from ip=104.152.52.149: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 15:53:20 +0000] [307] [WARNING] Invalid request from ip=104.152.52.149: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 15:53:20 +0000] [304] [WARNING] Invalid request from ip=104.152.52.149: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 15:53:20 +0000] [310] [WARNING] Invalid request from ip=104.152.52.149: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 15:55:21 +0000] [304] [WARNING] Invalid request from ip=5.102.169.101: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-22 16:10:44 +0000] [313] [WARNING] Invalid request from ip=164.92.255.178: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 16:10:44 +0000] [304] [WARNING] Invalid request from ip=164.92.255.178: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 16:10:44 +0000] [307] [WARNING] Invalid request from ip=164.92.255.178: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 16:47:22 +0000] [313] [WARNING] Invalid request from ip=165.154.37.52: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 16:47:22 +0000] [307] [WARNING] Invalid request from ip=165.154.37.52: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 16:47:22 +0000] [304] [WARNING] Invalid request from ip=165.154.37.52: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 16:47:22 +0000] [307] [WARNING] Invalid request from ip=165.154.37.52: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 16:54:16 +0000] [310] [WARNING] Invalid request from ip=43.134.3.111: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 16:58:45 +0000] [313] [WARNING] Invalid request from ip=43.166.7.113: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 17:07:03 +0000] [310] [WARNING] Invalid request from ip=45.74.28.192: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 17:20:23 +0000] [310] [WARNING] Invalid request from ip=40.124.180.50: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 18:24:34 +0000] [307] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 18:24:34 +0000] [310] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 18:46:20 +0000] [307] [WARNING] Invalid request from ip=45.33.80.243: [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:2578)
+[2026-12-22 19:20:47 +0000] [310] [WARNING] Invalid request from ip=2.57.121.120: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 19:22:20 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 19:22:20 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 19:22:20 +0000] [307] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 19:22:21 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 19:22:21 +0000] [307] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 19:22:21 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-22 19:38:09 +0000] [310] [WARNING] Invalid request from ip=216.180.246.43: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 19:38:09 +0000] [307] [WARNING] Invalid request from ip=216.180.246.43: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 19:38:10 +0000] [304] [WARNING] Invalid request from ip=216.180.246.43: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 19:38:10 +0000] [307] [WARNING] Invalid request from ip=216.180.246.43: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-22 19:41:26 +0000] [313] [WARNING] Invalid request from ip=15.157.135.226: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 19:41:26 +0000] [304] [WARNING] Invalid request from ip=15.157.135.226: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 19:41:26 +0000] [310] [WARNING] Invalid request from ip=15.157.135.226: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 19:41:26 +0000] [307] [WARNING] Invalid request from ip=15.157.135.226: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 19:41:26 +0000] [310] [WARNING] Invalid request from ip=15.157.135.226: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 19:41:41 +0000] [307] [WARNING] Invalid request from ip=20.168.117.95: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-22 19:41:41 +0000] [304] [WARNING] Invalid request from ip=20.168.117.95: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-22 19:44:00 +0000] [304] [WARNING] Invalid request from ip=44.247.181.228: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 19:44:00 +0000] [307] [WARNING] Invalid request from ip=44.247.181.228: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 19:44:00 +0000] [304] [WARNING] Invalid request from ip=44.247.181.228: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 19:44:00 +0000] [307] [WARNING] Invalid request from ip=44.247.181.228: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 19:44:00 +0000] [310] [WARNING] Invalid request from ip=44.247.181.228: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 19:48:19 +0000] [304] [WARNING] Invalid request from ip=172.104.13.149: [SSL: NO_SUITABLE_SIGNATURE_ALGORITHM] no suitable signature algorithm (_ssl.c:2578)
+[2026-12-22 20:05:59 +0000] [313] [WARNING] Invalid request from ip=152.89.168.220: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 20:26:31 +0000] [304] [WARNING] Invalid request from ip=184.32.16.105: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 20:26:31 +0000] [307] [WARNING] Invalid request from ip=184.32.16.105: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 20:26:31 +0000] [304] [WARNING] Invalid request from ip=184.32.16.105: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 20:26:31 +0000] [307] [WARNING] Invalid request from ip=184.32.16.105: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 20:26:31 +0000] [313] [WARNING] Invalid request from ip=184.32.16.105: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-22 22:55:26 +0000] [304] [WARNING] Invalid request from ip=16.176.125.201: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 22:55:26 +0000] [310] [WARNING] Invalid request from ip=16.176.125.201: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-22 22:55:26 +0000] [307] [WARNING] Invalid request from ip=16.176.125.201: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-22 22:55:27 +0000] [304] [WARNING] Invalid request from ip=16.176.125.201: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-22 22:55:27 +0000] [307] [WARNING] Invalid request from ip=16.176.125.201: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 00:16:11 +0000] [304] [WARNING] Invalid request from ip=172.17.0.1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 00:16:44 +0000] [310] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 00:17:17 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 00:17:50 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 00:18:23 +0000] [310] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 00:18:56 +0000] [304] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 00:20:36 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 00:21:09 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 00:39:49 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 00:39:49 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 00:39:49 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 00:39:49 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 00:39:49 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 00:39:49 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 00:50:52 +0000] [307] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 00:50:54 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 00:50:56 +0000] [310] [WARNING] Invalid request from ip=172.17.0.1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 00:50:58 +0000] [304] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-23 01:11:44 +0000] [307] [WARNING] Invalid request from ip=45.74.28.172: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 01:56:16 +0000] [310] [WARNING] Invalid request from ip=43.130.16.140: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 02:43:58 +0000] [307] [WARNING] Invalid request from ip=161.120.161.123: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 03:11:36 +0000] [313] [WARNING] Invalid request from ip=20.106.211.39: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 03:11:36 +0000] [310] [WARNING] Invalid request from ip=20.106.211.39: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 03:11:36 +0000] [304] [WARNING] Invalid request from ip=20.106.211.39: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 03:11:37 +0000] [307] [WARNING] Invalid request from ip=20.106.211.39: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 03:33:59 +0000] [304] [WARNING] Invalid request from ip=216.25.90.50: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 03:58:36 +0000] [304] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-23 03:58:38 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:2578)
+[2026-12-23 04:27:19 +0000] [307] [WARNING] Invalid request from ip=172.17.0.1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 04:27:28 +0000] [313] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 04:27:47 +0000] [304] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 04:27:48 +0000] [307] [WARNING] Invalid request from ip=172.17.0.1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 04:27:59 +0000] [307] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 04:28:00 +0000] [304] [WARNING] Invalid request from ip=172.17.0.1: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 04:46:17 +0000] [313] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 04:46:17 +0000] [310] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 04:47:46 +0000] [310] [WARNING] Invalid request from ip=66.132.172.200: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 04:47:52 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:307)
+[2026-12-23 04:47:52 +0000] [307] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-23 04:47:54 +0000] [1] [ERROR] Worker (pid:307) was sent SIGKILL! Perhaps out of memory?
+[2026-12-23 04:47:54 +0000] [316] [INFO] Booting worker with pid: 316
+[2026-12-23 04:47:54 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-23 04:47:55,971 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-23 04:50:15 +0000] [313] [WARNING] Invalid request from ip=66.132.195.224: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 04:50:52 +0000] [304] [WARNING] Invalid request from ip=66.132.195.224: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 04:50:54 +0000] [316] [WARNING] Invalid request from ip=66.132.195.224: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 04:50:57 +0000] [313] [WARNING] Invalid request from ip=66.132.195.224: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 04:50:59 +0000] [310] [WARNING] Invalid request from ip=66.132.195.224: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-23 05:14:32 +0000] [304] [WARNING] Invalid request from ip=63.125.91.58: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c:2578)
+[2026-12-23 05:14:32 +0000] [316] [WARNING] Invalid request from ip=63.125.91.58: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c:2578)
+[2026-12-23 05:14:33 +0000] [310] [WARNING] Invalid request from ip=63.125.91.58: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c:2578)
+[2026-12-23 05:14:34 +0000] [304] [WARNING] Invalid request from ip=63.125.91.58: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c:2578)
+[2026-12-23 05:57:09 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 05:57:09 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 05:57:09 +0000] [316] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 05:57:09 +0000] [316] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 05:57:09 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 05:57:09 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 08:04:36 +0000] [310] [WARNING] Invalid request from ip=172.17.0.1: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-23 08:05:13 +0000] [316] [WARNING] Invalid request from ip=45.74.28.186: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 08:13:20 +0000] [316] [WARNING] Invalid request from ip=199.165.159.201: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 08:13:57 +0000] [316] [WARNING] Invalid request from ip=199.165.159.201: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 08:15:13 +0000] [316] [WARNING] Invalid request from ip=199.165.159.204: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 08:15:14 +0000] [310] [WARNING] Invalid request from ip=199.165.159.202: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 08:15:14 +0000] [304] [WARNING] Invalid request from ip=199.165.159.203: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 08:15:14 +0000] [310] [WARNING] Invalid request from ip=199.165.159.206: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 08:59:39 +0000] [310] [WARNING] Invalid request from ip=172.17.0.1: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c:2578)
+[2026-12-23 09:11:23 +0000] [304] [WARNING] Invalid request from ip=185.12.59.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 09:11:25 +0000] [316] [WARNING] Invalid request from ip=185.12.59.118: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 09:11:33 +0000] [313] [WARNING] Invalid request from ip=185.12.59.118: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 09:11:33 +0000] [316] [WARNING] Invalid request from ip=185.12.59.118: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 09:27:11 +0000] [304] [WARNING] Invalid request from ip=13.193.13.26: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-23 09:27:11 +0000] [310] [WARNING] Invalid request from ip=13.193.13.26: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 09:27:11 +0000] [313] [WARNING] Invalid request from ip=13.193.13.26: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 09:27:11 +0000] [310] [WARNING] Invalid request from ip=13.193.13.26: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 09:56:12 +0000] [304] [WARNING] Invalid request from ip=161.120.174.126: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 09:57:37 +0000] [310] [WARNING] Invalid request from ip=43.130.78.203: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 10:05:35 +0000] [316] [WARNING] Invalid request from ip=104.248.37.165: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 11:15:42 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 11:15:42 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 11:15:42 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 11:15:43 +0000] [304] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 11:15:43 +0000] [313] [WARNING] Invalid request from ip=95.214.53.196: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 11:15:43 +0000] [310] [WARNING] Invalid request from ip=95.214.53.196: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 12:07:32 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:316)
+[2026-12-23 12:07:32 +0000] [316] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-23 12:07:33 +0000] [1] [ERROR] Worker (pid:316) was sent SIGKILL! Perhaps out of memory?
+[2026-12-23 12:07:33 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+[2026-12-23 12:07:33 +0000] [319] [INFO] Booting worker with pid: 319
+2026-12-23 12:07:35,052 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-23 12:23:49 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:310)
+[2026-12-23 12:23:49 +0000] [310] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-23 12:23:50 +0000] [1] [ERROR] Worker (pid:310) was sent SIGKILL! Perhaps out of memory?
+[2026-12-23 12:23:50 +0000] [322] [INFO] Booting worker with pid: 322
+[2026-12-23 12:23:50 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-23 12:23:51,381 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-23 12:23:55 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:304)
+[2026-12-23 12:23:55 +0000] [304] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-23 12:23:56 +0000] [1] [ERROR] Worker (pid:304) was sent SIGKILL! Perhaps out of memory?
+[2026-12-23 12:23:56 +0000] [325] [INFO] Booting worker with pid: 325
+[2026-12-23 12:23:56 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-23 12:23:57,606 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-23 12:33:48 +0000] [325] [WARNING] Invalid request from ip=66.93.176.158: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 12:34:28 +0000] [325] [WARNING] Invalid request from ip=66.93.176.195: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 12:58:51 +0000] [325] [WARNING] Invalid request from ip=46.151.178.14: [SSL: BAD_EXTENSION] bad extension (_ssl.c:2578)
+[2026-12-23 13:00:15 +0000] [1] [CRITICAL] WORKER TIMEOUT (pid:322)
+[2026-12-23 13:00:15 +0000] [322] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/sync.py", line 140, in handle
+    req = next(parser)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/parser.py", line 119, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 525, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 324, in __init__
+    unused = self.parse(self.unreader)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 537, in parse
+    self.read_into(unreader, buf, stop=True)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/message.py", line 701, in read_into
+    data = unreader.read()
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 62, in read
+    return self.chunk(read_ahead)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/http/unreader.py", line 100, in chunk
+    return self.sock.recv(size)
+  File "/usr/local/lib/python3.10/ssl.py", line 1292, in recv
+    return self.read(buflen)
+  File "/usr/local/lib/python3.10/ssl.py", line 1165, in read
+    return self._sslobj.read(len)
+  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/base.py", line 200, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-12-23 13:00:16 +0000] [1] [ERROR] Worker (pid:322) was sent SIGKILL! Perhaps out of memory?
+[2026-12-23 13:00:16 +0000] [328] [INFO] Booting worker with pid: 328
+[2026-12-23 13:00:16 +0000] [1] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+2026-12-23 13:00:18,202 - main - INFO - Successfully loaded HoldemPredictor for Texas Hold'em AI
+[2026-12-23 13:06:04 +0000] [319] [WARNING] Invalid request from ip=185.12.59.118: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 14:17:07 +0000] [313] [WARNING] Invalid request from ip=85.217.149.41: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 14:17:08 +0000] [319] [WARNING] Invalid request from ip=85.217.149.41: [SSL: NO_SUITABLE_SIGNATURE_ALGORITHM] no suitable signature algorithm (_ssl.c:2578)
+[2026-12-23 14:17:08 +0000] [319] [WARNING] Invalid request from ip=85.217.149.41: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 14:17:09 +0000] [328] [WARNING] Invalid request from ip=85.217.149.41: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 14:17:09 +0000] [325] [WARNING] Invalid request from ip=85.217.149.41: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 14:17:09 +0000] [328] [WARNING] Invalid request from ip=85.217.149.41: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:2578)
+[2026-12-23 14:51:41 +0000] [328] [WARNING] Invalid request from ip=20.29.43.164: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 14:52:48 +0000] [319] [WARNING] Invalid request from ip=151.243.11.108: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 15:05:01 +0000] [319] [WARNING] Invalid request from ip=35.81.39.40: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 15:05:01 +0000] [328] [WARNING] Invalid request from ip=35.81.39.40: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 15:05:01 +0000] [328] [WARNING] Invalid request from ip=35.81.39.40: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 15:05:01 +0000] [328] [WARNING] Invalid request from ip=35.81.39.40: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-23 15:05:01 +0000] [325] [WARNING] Invalid request from ip=35.81.39.40: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 15:06:51 +0000] [325] [WARNING] Invalid request from ip=149.56.31.99: [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:2578)
+[2026-12-23 15:06:51 +0000] [328] [WARNING] Invalid request from ip=149.56.31.99: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:2578)
+[2026-12-23 15:15:06 +0000] [325] [WARNING] Invalid request from ip=152.32.134.89: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 15:15:19 +0000] [325] [WARNING] Invalid request from ip=152.32.134.89: Invalid HTTP request line: 'bare LF as line terminator'
+[2026-12-23 15:15:22 +0000] [313] [WARNING] Invalid request from ip=152.32.134.89: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 15:15:24 +0000] [325] [WARNING] Invalid request from ip=152.32.134.89: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 15:15:25 +0000] [319] [WARNING] Invalid request from ip=152.32.134.89: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 15:15:26 +0000] [325] [WARNING] Invalid request from ip=152.32.134.89: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)
+[2026-12-23 15:24:15 +0000] [328] [WARNING] Invalid request from ip=45.74.28.184: [SSL: HTTP_REQUEST] http request (_ssl.c:2578)
+[2026-12-23 15:35:52 +0000] [319] [WARNING] Invalid request from ip=44.246.78.181: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 15:35:52 +0000] [313] [WARNING] Invalid request from ip=44.246.78.181: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 15:35:52 +0000] [328] [WARNING] Invalid request from ip=44.246.78.181: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:2578)
+[2026-12-23 15:35:52 +0000] [319] [WARNING] Invalid request from ip=44.246.78.181: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 15:35:52 +0000] [325] [WARNING] Invalid request from ip=44.246.78.181: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:2578)
+[2026-12-23 15:38:46 +0000] [328] [WARNING] Invalid request from ip=45.140.222.180: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 15:38:47 +0000] [325] [WARNING] Invalid request from ip=45.140.222.180: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:2578)
+[2026-12-23 15:38:47 +0000] [319] [WARNING] Invalid request from ip=45.140.222.180: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:2578)
+[2026-12-23 15:38:48 +0000] [325] [WARNING] Invalid request from ip=45.140.222.180: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:2578)

@@ -22,6 +22,7 @@ COPY main.py .
 COPY holdem_ai holdem_ai
 COPY betting_odds betting_odds
 COPY game_tracking game_tracking
+COPY nfl_weather nfl_weather
 COPY schema schema
 COPY data data
 
@@ -32,4 +33,4 @@ COPY texas-holdem-frontend/dist texas-holdem-frontend/dist
 EXPOSE 443
 
 # Command to run the application
-CMD ["python3", "-m", "gunicorn", "-w", "4", "-b", "0.0.0.0:443","--certfile", "./fullchain.pem","--keyfile", "./privkey.pem", "main:app"]
+CMD ["python3", "-m", "gunicorn", "-w", "4", "--worker-class", "gthread", "--threads", "4", "--timeout", "120", "-b", "0.0.0.0:443", "--certfile", "./fullchain.pem", "--keyfile", "./privkey.pem", "main:app"]

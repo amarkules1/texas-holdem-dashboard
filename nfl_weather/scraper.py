@@ -9,6 +9,7 @@ Hourly production scraper backed by PostgreSQL (`nfl_weather` schema):
 4. Stores snapshots into PostgreSQL and triggers OLS refit, bet grading/creation,
    and Resend email alerts.
 """
+from concurrent.futures import ThreadPoolExecutor
 import datetime
 import json
 import re
@@ -87,10 +88,114 @@ def _fetch_sbr_totals_page(week_param: str | None = None) -> tuple[str | None, l
     return week_label, rows
 
 
-def scrape_sbr_upcoming_and_recent() -> tuple[list[dict], list[str]]:
+def _parse_sbr_status(
+    status_text: str | None,
+    raw_status: str | None,
+    ko_dt: datetime.datetime | None = None,
+) -> str:
+    st = str(status_text or "").strip().lower()
+    rs = str(raw_status or "").strip()
+    if "final" in st or st in ("f/ot", "completed") or rs == "3":
+        return "final"
+    if st in ("", "scheduled", "pre-game", "tbd") or rs in ("1", "6", "") or st.endswith(" et"):
+        return "scheduled"
+    if ko_dt is not None and ko_dt > datetime.datetime.now(datetime.timezone.utc):
+        return "scheduled"
+    return "in_progress"
+
+
+def _extract_mi_total_books(odds_views: list[dict] | None) -> dict:
+    mi_books = {}
+    for ov in odds_views or []:
+        if not ov:
+            continue
+        book = str(ov.get("sportsbook") or "").strip().lower()
+        if book not in MI_SPORTSBOOKS:
+            continue
+        cl = ov.get("currentLine") or ov.get("openingLine") or {}
+        total_line = cl.get("total")
+        over_odds = cl.get("overOdds")
+        under_odds = cl.get("underOdds")
+        if total_line is None:
+            continue
+        try:
+            total_line = float(total_line)
+            over_odds = float(over_odds) if over_odds is not None and float(over_odds) != 0 else None
+            under_odds = float(under_odds) if under_odds is not None and float(under_odds) != 0 else None
+        except (TypeError, ValueError):
+            continue
+        mi_books[book] = {
+            "total_line": total_line,
+            "over_odds": over_odds,
+            "under_odds": under_odds,
+        }
+    return mi_books
+
+
+def _fetch_sbr_matchup_odds(game_ids: list[int]) -> tuple[dict[int, dict], list[str]]:
     """
-    Scrapes the current SBR NFL totals week plus previous week and next week
-    (to capture games entering the 4-day window and recently completed games).
+    Fallback fetcher for individual SBR matchup pages when SBR's weekly totals grid
+    omits a week (e.g., holiday schedules) or drops games before kickoff.
+    Fetches `/scores/nfl-football/matchup/{game_id}` concurrently to pull live
+    `totalOddsViews` for all Michigan sportsbooks.
+    """
+    if not game_ids:
+        return {}, []
+
+    results = {}
+    warnings = []
+    sess = requests.Session()
+    sess.headers.update(HEADERS)
+
+    def _fetch_one(gid: int):
+        url = f"https://www.sportsbookreview.com/scores/nfl-football/matchup/{gid}"
+        r = sess.get(url, timeout=12)
+        r.raise_for_status()
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text)
+        if not m:
+            return gid, None
+        data = json.loads(m.group(1))
+        mm = ((data.get("props", {}).get("pageProps") or {}).get("matchupModel") or {}).get("matchup") or {}
+        gv = mm.get("gameView") or {}
+        ov = mm.get("oddsViews") or {}
+        tot_views = ov.get("totalOddsViews") or ov.get("totalsOddsViews") or []
+        mi_books = _extract_mi_total_books(tot_views)
+
+        ko_dt = parse_iso_utc(gv.get("startDate"))
+        status = _parse_sbr_status(gv.get("gameStatusText"), gv.get("status"), ko_dt)
+        a_score = gv.get("awayTeamScore")
+        h_score = gv.get("homeTeamScore")
+
+        return gid, {
+            "mi_books": mi_books,
+            "status": status if gv else None,
+            "kickoff_utc": ko_dt.strftime("%Y-%m-%dT%H:%M:%SZ") if ko_dt else None,
+            "kickoff_ts": int(ko_dt.timestamp()) if ko_dt else None,
+            "game_date": ko_dt.strftime("%Y-%m-%d") if ko_dt else None,
+            "away_score": float(a_score) if status == "final" and a_score is not None else None,
+            "home_score": float(h_score) if status == "final" and h_score is not None else None,
+        }
+
+    try:
+        with ThreadPoolExecutor(max_workers=min(6, len(game_ids))) as pool:
+            futs = {pool.submit(_fetch_one, int(gid)): int(gid) for gid in game_ids}
+            for fut, gid in futs.items():
+                try:
+                    _, rec = fut.result()
+                    if rec:
+                        results[gid] = rec
+                except Exception as exc:
+                    warnings.append(f"SBR matchup {gid} fallback warning: {exc}")
+    finally:
+        sess.close()
+
+    return results, warnings
+
+
+def scrape_sbr_upcoming_and_recent(extra_weeks: list[str] | None = None) -> tuple[list[dict], list[str]]:
+    """
+    Scrapes the current SBR NFL totals week plus previous week, next week, and any
+    caller-supplied week labels (e.g. ESPN's current week if SBR jumped ahead).
     """
     warnings = []
     collected = {}  # game_id -> record
@@ -101,23 +206,31 @@ def scrape_sbr_upcoming_and_recent() -> tuple[list[dict], list[str]]:
         return [], [f"SBR current week fetch failed: {e}"]
 
     pages_to_process = [(curr_week_label, curr_rows)]
+    fetched_labels = {str(curr_week_label or "").strip().lower()}
 
+    candidates = []
     w_num, gtype = _parse_week_num(curr_week_label)
     if w_num is not None and gtype == "REG":
-        candidates = []
         if w_num > 1:
             candidates.append(f"Week{w_num - 1}")
         if w_num < 18:
             candidates.append(f"Week{w_num + 1}")
         elif w_num == 18:
             candidates.append("WildCard")
-        for cand in candidates:
-            try:
-                wl, rows = _fetch_sbr_totals_page(cand)
-                if rows:
-                    pages_to_process.append((wl or cand, rows))
-            except Exception as e:
-                warnings.append(f"SBR {cand} fetch warning: {e}")
+    for ew in extra_weeks or []:
+        if ew and ew not in candidates:
+            candidates.append(ew)
+
+    for cand in candidates:
+        if cand.strip().lower() in fetched_labels:
+            continue
+        fetched_labels.add(cand.strip().lower())
+        try:
+            wl, rows = _fetch_sbr_totals_page(cand)
+            if rows:
+                pages_to_process.append((wl or cand, rows))
+        except Exception as e:
+            warnings.append(f"SBR {cand} fetch warning: {e}")
 
     for week_label, game_rows in pages_to_process:
         wk_num, g_type = _parse_week_num(week_label)
@@ -137,42 +250,10 @@ def scrape_sbr_upcoming_and_recent() -> tuple[list[dict], list[str]]:
 
             season = ko_dt.year - 1 if ko_dt.month <= 2 else ko_dt.year
 
-            status_text = str(gv.get("gameStatusText") or "").strip().lower()
-            raw_status = str(gv.get("status") or "").strip()
             a_score = gv.get("awayTeamScore")
             h_score = gv.get("homeTeamScore")
-
-            if status_text in ("final", "final/ot", "f/ot", "completed") or raw_status == "3":
-                status = "final"
-            elif status_text in ("", "scheduled", "pre-game") or raw_status in ("1", ""):
-                status = "scheduled"
-            else:
-                status = "in_progress"
-
-            mi_books = {}
-            for ov in gr.get("oddsViews") or []:
-                if not ov:
-                    continue
-                book = str(ov.get("sportsbook") or "").strip().lower()
-                if book not in MI_SPORTSBOOKS:
-                    continue
-                cl = ov.get("currentLine") or ov.get("openingLine") or {}
-                total_line = cl.get("total")
-                over_odds = cl.get("overOdds")
-                under_odds = cl.get("underOdds")
-                if total_line is None:
-                    continue
-                try:
-                    total_line = float(total_line)
-                    over_odds = float(over_odds) if over_odds is not None and float(over_odds) != 0 else None
-                    under_odds = float(under_odds) if under_odds is not None and float(under_odds) != 0 else None
-                except (TypeError, ValueError):
-                    continue
-                mi_books[book] = {
-                    "total_line": total_line,
-                    "over_odds": over_odds,
-                    "under_odds": under_odds,
-                }
+            status = _parse_sbr_status(gv.get("gameStatusText"), gv.get("status"), ko_dt)
+            mi_books = _extract_mi_total_books(gr.get("oddsViews"))
 
             venue_info = resolve_venue(venue_name=gv.get("venueName"), home_team=home)
             collected[int(gid)] = {
@@ -195,79 +276,180 @@ def scrape_sbr_upcoming_and_recent() -> tuple[list[dict], list[str]]:
     return list(collected.values()), warnings
 
 
-def fetch_espn_scoreboard_window(days_back: int = 5, days_ahead: int = 12) -> dict:
-    """
-    Fetches ESPN NFL scoreboard events over [today - days_back, today + days_ahead]
-    keyed by (away_team, home_team) so we get authoritative final scores,
-    status, week numbers, and venue names.
-    """
-    now = datetime.datetime.now(datetime.timezone.utc)
-    start_ymd = (now - datetime.timedelta(days=days_back)).strftime("%Y%m%d")
-    end_ymd = (now + datetime.timedelta(days=days_ahead)).strftime("%Y%m%d")
-    url = (
-        f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
-        f"?dates={start_ymd}-{end_ymd}&limit=100"
-    )
-    espn_map = {}
+def _parse_espn_odds_num(val) -> float | None:
+    if val is None:
+        return None
+    s = str(val).strip()
+    if not s or s.upper() == "EVEN":
+        return 100.0 if s.upper() == "EVEN" else None
     try:
-        r = requests.get(url, headers=HEADERS, timeout=20)
+        num = float(s)
+        return num if num != 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def _extract_espn_dk_total(competition: dict) -> dict | None:
+    """
+    Extracts DraftKings total line & over/under odds from an ESPN competition's
+    `odds` block (used strictly as a last-resort fallback if SBR has zero books).
+    """
+    for od in competition.get("odds") or []:
+        prov = str((od.get("provider") or {}).get("name") or "").strip().lower()
+        if "draftkings" not in prov:
+            continue
+        tot = od.get("overUnder")
+        if tot is None:
+            continue
+        try:
+            total_line = float(tot)
+        except (TypeError, ValueError):
+            continue
+        t_block = od.get("total") or {}
+        over_odds = _parse_espn_odds_num(((t_block.get("over") or {}).get("close") or {}).get("odds"))
+        under_odds = _parse_espn_odds_num(((t_block.get("under") or {}).get("close") or {}).get("odds"))
+        if over_odds is None:
+            over_odds = _parse_espn_odds_num(((t_block.get("over") or {}).get("open") or {}).get("odds"))
+        if under_odds is None:
+            under_odds = _parse_espn_odds_num(((t_block.get("under") or {}).get("open") or {}).get("odds"))
+        return {
+            "total_line": total_line,
+            "over_odds": over_odds,
+            "under_odds": under_odds,
+        }
+    return None
+
+
+def fetch_espn_scoreboard_window(
+    days_back: int = 5,
+    days_ahead: int = 12,
+    warnings: list[str] | None = None,
+) -> dict:
+    """
+    Fetches ESPN NFL scoreboard events across the current week, previous 2 weeks,
+    and next week using `seasontype` + `week` parameters (since ESPN rejects
+    multi-day `dates=START-END` ranges with HTTP 400).
+    Keyed by (away_team, home_team) with authoritative final scores, status,
+    week numbers, venue names, and optional DraftKings fallback odds.
+    """
+    base_url = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
+    espn_map = {}
+    seen_keys = set()
+    stype_map = {1: "PRE", 2: "REG", 3: "POST"}
+
+    def _ingest_payload(data: dict):
+        for ev in data.get("events") or []:
+            comps = ev.get("competitions") or []
+            if not comps:
+                continue
+            c = comps[0]
+            ko_dt = parse_iso_utc(ev.get("date"))
+            if not ko_dt:
+                continue
+
+            away_t, home_t = "", ""
+            away_s, home_s = None, None
+            for comp in c.get("competitors") or []:
+                abbr = norm_team((comp.get("team") or {}).get("abbreviation"))
+                sc_val = comp.get("score")
+                if comp.get("homeAway") == "away":
+                    away_t, away_s = abbr, sc_val
+                elif comp.get("homeAway") == "home":
+                    home_t, home_s = abbr, sc_val
+
+            if not away_t or not home_t:
+                continue
+            ko_ts = int(ko_dt.timestamp())
+            dedup_key = (away_t, home_t, ko_ts)
+            if dedup_key in seen_keys:
+                continue
+            seen_keys.add(dedup_key)
+
+            st = ((c.get("status") or {}).get("type") or {})
+            completed = bool(st.get("completed"))
+            st_name = str(st.get("name") or "")
+            if completed:
+                status = "final"
+            elif "PROGRESS" in st_name or "HALFTIME" in st_name:
+                status = "in_progress"
+            else:
+                status = "scheduled"
+
+            try:
+                a_num = float(away_s) if completed and away_s is not None else None
+                h_num = float(home_s) if completed and home_s is not None else None
+            except (TypeError, ValueError):
+                a_num, h_num = None, None
+
+            week_num = (ev.get("week") or {}).get("number")
+            season_info = ev.get("season") or {}
+            gtype = stype_map.get(season_info.get("type"), "REG")
+            venue_name = (c.get("venue") or {}).get("fullName")
+
+            rec = {
+                "kickoff_ts": ko_ts,
+                "away_score": a_num,
+                "home_score": h_num,
+                "status": status,
+                "week": int(week_num) if week_num is not None else None,
+                "game_type": gtype,
+                "venue_name": venue_name,
+                "dk_total": _extract_espn_dk_total(c),
+            }
+            espn_map.setdefault((away_t, home_t), []).append(rec)
+
+    try:
+        r = requests.get(base_url, headers=HEADERS, timeout=20)
         if r.status_code != 200:
+            if warnings is not None:
+                warnings.append(f"ESPN default scoreboard HTTP {r.status_code}")
             return espn_map
-        data = r.json()
-    except Exception:
+        curr_data = r.json()
+        _ingest_payload(curr_data)
+    except Exception as exc:
+        if warnings is not None:
+            warnings.append(f"ESPN default scoreboard warning: {exc}")
         return espn_map
 
-    stype_map = {1: "PRE", 2: "REG", 3: "POST"}
-    for ev in data.get("events") or []:
-        comps = ev.get("competitions") or []
-        if not comps:
-            continue
-        c = comps[0]
-        ko_dt = parse_iso_utc(ev.get("date"))
-        if not ko_dt:
-            continue
+    curr_season = curr_data.get("season") or {}
+    curr_stype = curr_season.get("type")
+    curr_week = (curr_data.get("week") or {}).get("number")
 
-        away_t, home_t = "", ""
-        away_s, home_s = None, None
-        for comp in c.get("competitors") or []:
-            abbr = norm_team((comp.get("team") or {}).get("abbreviation"))
-            sc = comp.get("score")
-            if comp.get("homeAway") == "away":
-                away_t, away_s = abbr, sc
-            elif comp.get("homeAway") == "home":
-                home_t, home_s = abbr, sc
-
-        st = ((c.get("status") or {}).get("type") or {})
-        completed = bool(st.get("completed"))
-        st_name = str(st.get("name") or "")
-        if completed:
-            status = "final"
-        elif "PROGRESS" in st_name or "HALFTIME" in st_name:
-            status = "in_progress"
+    extra_queries = []
+    if curr_stype == 2 and isinstance(curr_week, int):
+        for delta in (-2, -1, 1):
+            w = curr_week + delta
+            if 1 <= w <= 18:
+                extra_queries.append((2, w))
+        if curr_week >= 18:
+            extra_queries.append((3, 1))
+    elif curr_stype == 3 and isinstance(curr_week, int):
+        if curr_week > 1:
+            extra_queries.append((3, curr_week - 1))
         else:
-            status = "scheduled"
+            extra_queries.append((2, 18))
+            extra_queries.append((2, 17))
+        if curr_week < 5:
+            extra_queries.append((3, curr_week + 1))
+    elif curr_stype == 1 and isinstance(curr_week, int):
+        if curr_week > 1:
+            extra_queries.append((1, curr_week - 1))
+        extra_queries.append((2, 1))
 
+    for st_id, wk in extra_queries:
         try:
-            a_num = float(away_s) if completed and away_s is not None else None
-            h_num = float(home_s) if completed and home_s is not None else None
-        except (TypeError, ValueError):
-            a_num, h_num = None, None
-
-        week_num = (ev.get("week") or {}).get("number")
-        season_info = ev.get("season") or {}
-        gtype = stype_map.get(season_info.get("type"), "REG")
-        venue_name = (c.get("venue") or {}).get("fullName")
-
-        rec = {
-            "kickoff_ts": int(ko_dt.timestamp()),
-            "away_score": a_num,
-            "home_score": h_num,
-            "status": status,
-            "week": int(week_num) if week_num is not None else None,
-            "game_type": gtype,
-            "venue_name": venue_name,
-        }
-        espn_map.setdefault((away_t, home_t), []).append(rec)
+            rr = requests.get(
+                f"{base_url}?seasontype={st_id}&week={wk}",
+                headers=HEADERS,
+                timeout=15,
+            )
+            if rr.status_code == 200:
+                _ingest_payload(rr.json())
+            elif warnings is not None:
+                warnings.append(f"ESPN seasontype={st_id} week={wk} HTTP {rr.status_code}")
+        except Exception as exc:
+            if warnings is not None:
+                warnings.append(f"ESPN seasontype={st_id} week={wk} warning: {exc}")
 
     return espn_map
 
@@ -410,25 +592,44 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
         run_id = cur.fetchone()["id"]
 
     try:
-        sbr_games, warnings = scrape_sbr_upcoming_and_recent()
-        espn_map = fetch_espn_scoreboard_window(days_back=6, days_ahead=14)
+        espn_warnings = []
+        espn_map = fetch_espn_scoreboard_window(days_back=14, days_ahead=14, warnings=espn_warnings)
+
+        # Also pass ESPN's active regular-season week(s) to SBR in case SBR's default landing week jumped ahead
+        espn_extra_weeks = []
+        for recs in espn_map.values():
+            for rec in recs:
+                if rec.get("game_type") == "REG" and rec.get("week") and rec.get("kickoff_ts", 0) >= now_ts - 4 * 86400:
+                    lbl = f"Week{rec['week']}"
+                    if lbl not in espn_extra_weeks:
+                        espn_extra_weeks.append(lbl)
+
+        sbr_games, warnings = scrape_sbr_upcoming_and_recent(extra_weeks=espn_extra_weeks)
+        warnings.extend(espn_warnings)
+
+        def _merge_espn_into_game(g: dict) -> dict | None:
+            em = _match_espn(g, espn_map)
+            if not em:
+                return None
+            if em["status"] == "final" and em["away_score"] is not None and em["home_score"] is not None:
+                g["status"] = "final"
+                g["away_score"] = em["away_score"]
+                g["home_score"] = em["home_score"]
+            elif em["status"] == "scheduled" and g.get("status") != "final":
+                g["status"] = "scheduled"
+            elif em["status"] == "in_progress" and g.get("status") == "scheduled":
+                g["status"] = "in_progress"
+            if em.get("week") is not None:
+                g["week"] = em["week"]
+            if em.get("game_type"):
+                g["game_type"] = em["game_type"]
+            if em.get("venue_name") and not g.get("stadium_id"):
+                vinfo = resolve_venue(venue_name=em["venue_name"], home_team=g["home_team"])
+                g.update(vinfo)
+            return em
 
         for g in sbr_games:
-            em = _match_espn(g, espn_map)
-            if em:
-                if em["status"] == "final" and em["away_score"] is not None and em["home_score"] is not None:
-                    g["status"] = "final"
-                    g["away_score"] = em["away_score"]
-                    g["home_score"] = em["home_score"]
-                elif em["status"] == "in_progress" and g["status"] == "scheduled":
-                    g["status"] = "in_progress"
-                if em.get("week") is not None:
-                    g["week"] = em["week"]
-                if em.get("game_type"):
-                    g["game_type"] = em["game_type"]
-                if em.get("venue_name") and not g.get("stadium_id"):
-                    vinfo = resolve_venue(venue_name=em["venue_name"], home_team=g["home_team"])
-                    g.update(vinfo)
+            _merge_espn_into_game(g)
 
         with db_session(conn_string) as (_, cur):
             cur.execute(
@@ -440,22 +641,62 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
                 WHERE status != 'final'
                   AND kickoff_ts BETWEEN %s AND %s
                 """,
-                (now_ts - 14 * 86400, now_ts + 14 * 86400),
+                (now_ts - 21 * 86400, now_ts + 14 * 86400),
             )
             db_pending_games = cur.fetchall()
 
         sbr_by_id = {g["game_id"]: g for g in sbr_games}
+        espn_match_by_gid = {}
         for row in db_pending_games:
-            gid = row["game_id"]
+            gid = int(row["game_id"])
             if gid not in sbr_by_id:
                 gdict = dict(row)
                 gdict["mi_books"] = {}
-                em = _match_espn(gdict, espn_map)
-                if em and em["status"] == "final" and em["away_score"] is not None:
-                    gdict["status"] = "final"
-                    gdict["away_score"] = em["away_score"]
-                    gdict["home_score"] = em["home_score"]
+                em = _merge_espn_into_game(gdict)
+                if em:
+                    espn_match_by_gid[gid] = em
+                # Keep all upcoming/in-progress DB games (so weather & matchup-page odds stay fresh
+                # even when SBR's weekly totals grid omits them) AND any recently completed finals.
+                if gdict["status"] == "final" or gdict["kickoff_ts"] >= now_ts - 6 * 3600:
                     sbr_by_id[gid] = gdict
+
+        # Fallback to individual SBR matchup pages for any upcoming game within 7 days missing MI odds
+        # (games > 7 days out often do not have published SBR matchup pages yet and return HTTP 500)
+        missing_odds_gids = [
+            gid for gid, g in sbr_by_id.items()
+            if g.get("status") != "final"
+            and not g.get("mi_books")
+            and 0 < (g["kickoff_ts"] - now_ts) <= 7 * 86400
+        ]
+        if missing_odds_gids:
+            matchup_map, matchup_warnings = _fetch_sbr_matchup_odds(missing_odds_gids)
+            warnings.extend(matchup_warnings)
+            for gid, mrec in matchup_map.items():
+                g = sbr_by_id[gid]
+                if mrec.get("mi_books"):
+                    g["mi_books"] = mrec["mi_books"]
+                if mrec.get("status") == "final" and mrec.get("away_score") is not None and mrec.get("home_score") is not None:
+                    g["status"] = "final"
+                    g["away_score"] = mrec["away_score"]
+                    g["home_score"] = mrec["home_score"]
+                if mrec.get("kickoff_ts") and mrec.get("kickoff_utc"):
+                    g["kickoff_ts"] = mrec["kickoff_ts"]
+                    g["kickoff_utc"] = mrec["kickoff_utc"]
+                    if mrec.get("game_date"):
+                        g["game_date"] = mrec["game_date"]
+
+        # Last-resort fallback: if both SBR weekly grid and SBR matchup page returned 0 books
+        # for a game within 7 days, use ESPN's DraftKings total line so a trigger window isn't blind.
+        for gid, g in sbr_by_id.items():
+            if (
+                g.get("status") != "final"
+                and not g.get("mi_books")
+                and 0 < (g["kickoff_ts"] - now_ts) <= 7 * 86400
+            ):
+                em = espn_match_by_gid.get(gid) or _match_espn(g, espn_map)
+                if em and em.get("dk_total"):
+                    g["mi_books"] = {"draftkings": em["dk_total"]}
+                    warnings.append(f"Used ESPN DraftKings fallback total for {g['away_team']}@{g['home_team']} ({gid})")
 
         all_games = list(sbr_by_id.values())
 

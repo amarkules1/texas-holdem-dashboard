@@ -14,6 +14,7 @@ import datetime
 import json
 import re
 import time
+import traceback
 
 import requests
 
@@ -584,16 +585,21 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
     sc = get_db_schema()
     started_at = utc_now_iso()
     now_ts = int(time.time())
-    with db_session(conn_string) as (_, cur):
-        cur.execute(
-            f"INSERT INTO {sc}.scrape_runs (started_at, status) VALUES (%s, 'running') RETURNING id",
-            (started_at,),
-        )
-        run_id = cur.fetchone()["id"]
+    run_id = None
 
     try:
+        with db_session(conn_string) as (_, cur):
+            cur.execute(
+                f"INSERT INTO {sc}.scrape_runs (started_at, status) VALUES (%s, 'running') RETURNING id",
+                (started_at,),
+            )
+            run_id = cur.fetchone()["id"]
+        scrape_issues = []
+
         espn_warnings = []
         espn_map = fetch_espn_scoreboard_window(days_back=14, days_ahead=14, warnings=espn_warnings)
+        for w in espn_warnings:
+            scrape_issues.append({"category": "Games (ESPN)", "detail": w})
 
         # Also pass ESPN's active regular-season week(s) to SBR in case SBR's default landing week jumped ahead
         espn_extra_weeks = []
@@ -605,6 +611,8 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
                         espn_extra_weeks.append(lbl)
 
         sbr_games, warnings = scrape_sbr_upcoming_and_recent(extra_weeks=espn_extra_weeks)
+        for w in warnings:
+            scrape_issues.append({"category": "Games / Odds (SBR)", "detail": w})
         warnings.extend(espn_warnings)
 
         def _merge_espn_into_game(g: dict) -> dict | None:
@@ -671,6 +679,8 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
         if missing_odds_gids:
             matchup_map, matchup_warnings = _fetch_sbr_matchup_odds(missing_odds_gids)
             warnings.extend(matchup_warnings)
+            for w in matchup_warnings:
+                scrape_issues.append({"category": "Odds (SBR Matchup)", "detail": w})
             for gid, mrec in matchup_map.items():
                 g = sbr_by_id[gid]
                 if mrec.get("mi_books"):
@@ -696,7 +706,9 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
                 em = espn_match_by_gid.get(gid) or _match_espn(g, espn_map)
                 if em and em.get("dk_total"):
                     g["mi_books"] = {"draftkings": em["dk_total"]}
-                    warnings.append(f"Used ESPN DraftKings fallback total for {g['away_team']}@{g['home_team']} ({gid})")
+                    msg_fb = f"Used ESPN DraftKings fallback total for {g['away_team']}@{g['home_team']} ({gid}); SBR returned 0 MI books."
+                    warnings.append(msg_fb)
+                    scrape_issues.append({"category": "Odds (Fallback)", "detail": msg_fb})
 
         all_games = list(sbr_by_id.values())
 
@@ -704,7 +716,38 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
         try:
             weather_by_gid = fetch_open_meteo_batched(all_games)
         except Exception as e:
-            warnings.append(f"Open-Meteo weather fetch warning: {e}")
+            w_err = f"Open-Meteo weather fetch warning: {e}"
+            warnings.append(w_err)
+            scrape_issues.append({"category": "Weather (Open-Meteo)", "detail": w_err})
+
+        # Silent-failure checks for upcoming outdoor games within the next 5 days (120h)
+        # so missing odds or missing weather approaching 4d/2d trigger windows always alerts admin.
+        for g in all_games:
+            if g.get("indoor_outdoor") != "Outdoors" or g.get("status") == "final":
+                continue
+            hrs_out = round((g["kickoff_ts"] - now_ts) / 3600.0, 1)
+            if not (0 < hrs_out <= 120.0):
+                continue
+            in_win = (FOUR_DAY_WINDOW[0] <= hrs_out <= FOUR_DAY_WINDOW[1]) or (
+                TWO_DAY_WINDOW[0] <= hrs_out <= TWO_DAY_WINDOW[1]
+            )
+            win_tag = " [IN TRIGGER WINDOW]" if in_win else ""
+            matchup_lbl = f"{g['away_team']}@{g['home_team']} ({g['game_id']}, {hrs_out}h out){win_tag}"
+
+            if not g.get("mi_books"):
+                msg_o = f"Missing MI sportsbook odds for outdoor game {matchup_lbl}."
+                warnings.append(msg_o)
+                scrape_issues.append({"category": "Odds (Missing)", "detail": msg_o})
+
+            wentry_chk = weather_by_gid.get(g["game_id"]) or {}
+            wdata_chk = wentry_chk.get("gfs_global") or wentry_chk.get("best_match")
+            if not wdata_chk or any(
+                wdata_chk.get(k) is None
+                for k in ("mean_temp_f", "mean_wind_mph", "mean_rain_in", "mean_snow_in")
+            ):
+                msg_w = f"Missing or incomplete Open-Meteo weather forecast for outdoor game {matchup_lbl}."
+                warnings.append(msg_w)
+                scrape_issues.append({"category": "Weather (Missing)", "detail": msg_w})
 
         games_updated = 0
         odds_saved = 0
@@ -873,6 +916,21 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
                 ),
             )
 
+        admin_alert_res = {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "no_issues"}
+        if scrape_issues:
+            from nfl_weather.notifier import send_scrape_error_alert
+            admin_alert_res = send_scrape_error_alert(
+                run_id=run_id,
+                status="warning",
+                issues=scrape_issues,
+                stats_summary={
+                    "games_updated": games_updated,
+                    "odds_rows_saved": odds_saved,
+                    "weather_rows_saved": weather_saved,
+                },
+                conn_string=conn_string,
+            )
+
         return {
             "run_id": run_id,
             "status": "success",
@@ -885,14 +943,31 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
             "bets_settled": model_res["bets_settled"],
             "new_bets": model_res["new_bets"],
             "email_alerts": email_res,
+            "admin_alert": admin_alert_res,
             "warnings": warnings,
         }
 
     except Exception as exc:
         finished_at = utc_now_iso()
-        with db_session(conn_string) as (_, cur):
-            cur.execute(
-                f"UPDATE {sc}.scrape_runs SET finished_at = %s, status = 'error', message = %s WHERE id = %s",
-                (finished_at, str(exc), run_id),
+        tb_tail = "".join(traceback.format_exception(type(exc), exc, exc.__traceback__)[-4:]).strip()
+        if run_id is not None:
+            try:
+                with db_session(conn_string) as (_, cur):
+                    cur.execute(
+                        f"UPDATE {sc}.scrape_runs SET finished_at = %s, status = 'error', message = %s WHERE id = %s",
+                        (finished_at, str(exc), run_id),
+                    )
+            except Exception:
+                pass
+        try:
+            from nfl_weather.notifier import send_scrape_error_alert
+            send_scrape_error_alert(
+                run_id=run_id,
+                status="error",
+                issues=[{"category": "Fatal Error", "detail": f"{type(exc).__name__}: {exc}\n{tb_tail}"}],
+                stats_summary={},
+                conn_string=conn_string,
             )
+        except Exception:
+            pass
         raise

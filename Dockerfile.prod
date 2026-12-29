@@ -11,7 +11,7 @@ COPY "fullchain.pem" "./fullchain.pem"
 COPY "privkey.pem" "./privkey.pem"
 
 # Install pipenv, libpq-dev, nginx, and curl (for HEALTHCHECK), then install Python dependencies
-RUN apt-get update && apt-get install -y --no-install-recommends gcc libpq-dev nginx curl && \
+RUN apt-get update && apt-get install -y gcc libpq-dev nginx curl && \
     pip install pipenv && \
     pipenv install --system --deploy && \
     apt-get purge -y --auto-remove gcc && \

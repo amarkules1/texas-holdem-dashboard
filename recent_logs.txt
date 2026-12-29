@@ -1,294 +1,609 @@
-[2026-12-27 23:42:46 +0000] [9] [WARNING] Invalid request from ip=94.102.49.190:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-27 23:42:46 +0000] [10] [WARNING] Invalid request from ip=94.102.49.190                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-27 23:42:46 +0000] [9] [WARNING] Invalid request from ip=94.102.49.190:                                                  [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:1007)
-[2026-12-27 23:42:47 +0000] [10] [WARNING] Invalid request from ip=94.102.49.190                                                 : [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-27 23:42:47 +0000] [9] [WARNING] Invalid request from ip=94.102.49.190:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-27 23:42:47 +0000] [10] [WARNING] Invalid request from ip=94.102.49.190                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-27 23:42:48 +0000] [9] [WARNING] Invalid request from ip=94.102.49.190:                                                  [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:1007)
-[2026-12-27 23:42:48 +0000] [10] [WARNING] Invalid request from ip=94.102.49.190                                                 : Invalid HTTP request line: 'bare LF as line terminator'
-[2026-12-27 23:42:49 +0000] [11] [WARNING] Invalid request from ip=94.102.49.190                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-27 23:42:52 +0000] [9] [WARNING] Invalid request from ip=94.102.49.190:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-27 23:42:52 +0000] [11] [WARNING] Invalid request from ip=94.102.49.190                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 00:09:43 +0000] [10] [WARNING] Invalid request from ip=18.135.247.13                                                 8: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 00:09:43 +0000] [8] [WARNING] Invalid request from ip=18.135.247.138                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 00:09:43 +0000] [8] [WARNING] Invalid request from ip=18.135.247.138                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 00:09:43 +0000] [10] [WARNING] Invalid request from ip=18.135.247.13                                                 8: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 00:09:43 +0000] [10] [WARNING] Invalid request from ip=18.135.247.13                                                 8: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:1007)
-[2026-12-28 00:54:00 +0000] [8] [WARNING] Invalid request from ip=161.120.184.11                                                 9: [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 00:57:03 +0000] [8] [WARNING] Invalid request from ip=43.133.69.37:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:47 +0000] [10] [WARNING] Invalid request from ip=139.59.212.22                                                 5: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 01:55:55 +0000] [9] [WARNING] Invalid request from ip=64.226.73.152:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:55 +0000] [11] [WARNING] Invalid request from ip=64.226.73.152                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:55 +0000] [9] [WARNING] Invalid request from ip=64.226.73.152:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:56 +0000] [10] [WARNING] Invalid request from ip=64.226.73.152                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:56 +0000] [9] [WARNING] Invalid request from ip=64.226.73.152:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:56 +0000] [10] [WARNING] Invalid request from ip=64.226.73.152                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 01:55:58 +0000] [9] [WARNING] Invalid request from ip=167.172.102.23                                                 7: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 01:55:58 +0000] [11] [WARNING] Invalid request from ip=167.172.102.2                                                 37: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 01:55:59 +0000] [10] [WARNING] Invalid request from ip=167.172.102.2                                                 37: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 01:55:59 +0000] [9] [WARNING] Invalid request from ip=167.172.102.23                                                 7: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 02:25:16 +0000] [8] [WARNING] Invalid request from ip=4.150.202.112:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 02:25:16 +0000] [10] [WARNING] Invalid request from ip=4.150.202.112                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 03:00:06 +0000] [8] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 03:00:14 +0000] [8] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 03:00:33 +0000] [9] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 03:00:33 +0000] [9] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 03:00:34 +0000] [11] [WARNING] Invalid request from ip=172.17.0.1: [                                                 SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 03:00:34 +0000] [9] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 03:52:30 +0000] [8] [WARNING] Invalid request from ip=31.214.168.235                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 03:59:02 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 03:59:02 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 03:59:02 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 03:59:02 +0000] [10] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 03:59:02 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 03:59:03 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 04:33:41 +0000] [9] [WARNING] Invalid request from ip=45.74.28.194:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 04:36:30 +0000] [9] [WARNING] Invalid request from ip=45.9.168.192:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 05:48:20 +0000] [8] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 05:48:24 +0000] [8] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 05:48:29 +0000] [8] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 05:48:35 +0000] [8] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:1007)
-[2026-12-28 05:55:01 +0000] [8] [WARNING] Invalid request from ip=164.92.183.179                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 06:46:34 +0000] [8] [WARNING] Invalid request from ip=45.79.181.223:                                                  [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:10                                                 07)
-[2026-12-28 07:40:14 +0000] [10] [WARNING] Invalid request from ip=212.102.40.21                                                 8: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 07:40:14 +0000] [11] [WARNING] Invalid request from ip=212.102.40.21                                                 8: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 07:40:15 +0000] [8] [WARNING] Invalid request from ip=212.102.40.218                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 07:40:15 +0000] [9] [WARNING] Invalid request from ip=212.102.40.218                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 08:12:17 +0000] [8] [WARNING] Invalid request from ip=199.165.159.89                                                 : [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 08:12:53 +0000] [8] [WARNING] Invalid request from ip=199.165.159.89                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 08:14:24 +0000] [8] [WARNING] Invalid request from ip=199.165.159.95                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 08:14:27 +0000] [8] [WARNING] Invalid request from ip=199.165.159.92                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 08:14:30 +0000] [8] [WARNING] Invalid request from ip=199.165.159.93                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 08:14:30 +0000] [9] [WARNING] Invalid request from ip=199.165.159.96                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 08:45:04 +0000] [8] [WARNING] Invalid request from ip=34.89.120.157:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 08:49:09 +0000] [9] [WARNING] Invalid request from ip=185.136.15.66:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 08:53:46 +0000] [8] [WARNING] Invalid request from ip=165.22.29.203:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 08:53:47 +0000] [9] [WARNING] Invalid request from ip=165.22.29.203:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 08:53:47 +0000] [11] [WARNING] Invalid request from ip=165.22.29.203                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 09:07:59 +0000] [9] [WARNING] Invalid request from ip=159.89.184.224                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:07:59 +0000] [9] [WARNING] Invalid request from ip=159.89.184.224                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:08:00 +0000] [10] [WARNING] Invalid request from ip=159.89.184.22                                                 4: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:08:00 +0000] [9] [WARNING] Invalid request from ip=159.89.184.224                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 09:12:58 +0000] [8] [WARNING] Invalid request from ip=185.12.59.118:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:13:02 +0000] [8] [WARNING] Invalid request from ip=185.12.59.118:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:13:55 +0000] [8] [WARNING] Invalid request from ip=150.109.119.38                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 09:16:08 +0000] [8] [WARNING] Invalid request from ip=43.167.239.66:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 09:16:57 +0000] [10] [WARNING] Invalid request from ip=149.56.31.99:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 09:16:57 +0000] [10] [WARNING] Invalid request from ip=149.56.31.99:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 09:19:33 +0000] [8] [WARNING] Invalid request from ip=13.250.241.209                                                 : [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:1007)
-[2026-12-28 09:19:33 +0000] [9] [WARNING] Invalid request from ip=13.250.241.209                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:19:33 +0000] [11] [WARNING] Invalid request from ip=13.250.241.20                                                 9: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:19:33 +0000] [9] [WARNING] Invalid request from ip=13.250.241.209                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:19:33 +0000] [9] [WARNING] Invalid request from ip=13.250.241.209                                                 : [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 09:22:58 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 09:22:58 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 09:22:58 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 09:22:58 +0000] [10] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 09:22:58 +0000] [10] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 09:22:58 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 09:53:39 +0000] [11] [WARNING] Invalid request from ip=195.96.139.23                                                 : [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 09:54:13 +0000] [9] [WARNING] Invalid request from ip=185.247.137.24                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:54:46 +0000] [9] [WARNING] Invalid request from ip=195.96.139.7:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:55:19 +0000] [8] [WARNING] Invalid request from ip=195.96.139.40:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:55:52 +0000] [9] [WARNING] Invalid request from ip=185.247.137.28                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:56:25 +0000] [8] [WARNING] Invalid request from ip=185.247.137.40                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 09:58:05 +0000] [8] [WARNING] Invalid request from ip=185.247.137.70                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 09:58:38 +0000] [8] [WARNING] Invalid request from ip=185.247.137.59                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 10:04:47 +0000] [8] [WARNING] Invalid request from ip=15.156.110.125                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 10:04:47 +0000] [10] [WARNING] Invalid request from ip=15.156.110.12                                                 5: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 10:04:47 +0000] [11] [WARNING] Invalid request from ip=15.156.110.12                                                 5: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 10:04:47 +0000] [11] [WARNING] Invalid request from ip=15.156.110.12                                                 5: [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:1007)
-[2026-12-28 10:12:57 +0000] [9] [WARNING] Invalid request from ip=45.74.28.182:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 10:46:37 +0000] [8] [WARNING] Invalid request from ip=45.79.181.104:                                                  [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:10                                                 07)
-[2026-12-28 11:11:37 +0000] [8] [WARNING] Invalid request from ip=52.204.132.161                                                 : [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:1007)
-[2026-12-28 11:11:37 +0000] [9] [WARNING] Invalid request from ip=52.204.132.161                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 11:11:37 +0000] [10] [WARNING] Invalid request from ip=52.204.132.16                                                 1: [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 11:11:37 +0000] [11] [WARNING] Invalid request from ip=52.204.132.16                                                 1: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 11:11:37 +0000] [11] [WARNING] Invalid request from ip=52.204.132.16                                                 1: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 11:19:00 +0000] [10] [WARNING] Invalid request from ip=69.164.216.75                                                 : [SSL: NO_SUITABLE_SIGNATURE_ALGORITHM] no suitable signature algorithm (_ssl.c                                                 :1007)
-[2026-12-28 11:24:29 +0000] [8] [WARNING] Invalid request from ip=13.219.193.6:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 11:24:29 +0000] [8] [WARNING] Invalid request from ip=13.219.193.6:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 11:24:29 +0000] [8] [WARNING] Invalid request from ip=13.219.193.6:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 11:24:29 +0000] [8] [WARNING] Invalid request from ip=13.219.193.6:                                                  [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 12:30:10 +0000] [10] [WARNING] Invalid request from ip=172.17.0.1: [                                                 SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 12:30:11 +0000] [10] [WARNING] Invalid request from ip=172.17.0.1: [                                                 SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 12:30:13 +0000] [9] [WARNING] Invalid request from ip=172.17.0.1: [S                                                 SL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 12:30:13 +0000] [10] [WARNING] Invalid request from ip=172.17.0.1: [                                                 SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 12:35:45 +0000] [8] [WARNING] Invalid request from ip=34.140.22.116:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 12:47:45 +0000] [8] [WARNING] Invalid request from ip=172.236.228.86                                                 : [SSL: SSLV3_ALERT_UNEXPECTED_MESSAGE] sslv3 alert unexpected message (_ssl.c:1                                                 007)
-[2026-12-28 13:07:02 +0000] [8] [WARNING] Invalid request from ip=185.12.59.118:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 13:17:54 +0000] [8] [WARNING] Invalid request from ip=66.240.205.34:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 13:48:11 +0000] [8] [WARNING] Invalid request from ip=64.23.237.86:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 14:18:18 +0000] [8] [WARNING] Invalid request from ip=20.112.236.52:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 14:47:28 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 14:47:28 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 14:47:28 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 14:47:28 +0000] [10] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 14:47:28 +0000] [10] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 14:47:28 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 14:53:01 +0000] [8] [WARNING] Invalid request from ip=45.118.132.96:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 16:45:25 +0000] [8] [WARNING] Invalid request from ip=45.118.132.96:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:08:19 +0000] [8] [WARNING] Invalid request from ip=43.135.145.73:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:12:01 +0000] [8] [WARNING] Invalid request from ip=43.153.135.208                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:15:58 +0000] [8] [WARNING] Invalid request from ip=107.173.71.85:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:20:01 +0000] [8] [WARNING] Invalid request from ip=193.46.255.157                                                 : Invalid HTTP request line: 'bare LF as line terminator'
-[2026-12-28 17:20:09 +0000] [8] [WARNING] Invalid request from ip=193.46.255.157                                                 : [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:20:31 +0000] [8] [WARNING] Invalid request from ip=193.46.255.157                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 17:20:35 +0000] [8] [WARNING] Invalid request from ip=193.46.255.157                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 17:20:40 +0000] [8] [WARNING] Invalid request from ip=193.46.255.157                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 17:20:41 +0000] [8] [WARNING] Invalid request from ip=193.46.255.157                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 17:22:00 +0000] [8] [WARNING] Invalid request from ip=5.181.187.26:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:22:21 +0000] [11] [WARNING] Invalid request from ip=5.181.187.26:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:26:25 +0000] [8] [WARNING] Invalid request from ip=138.197.16.14:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:26:25 +0000] [10] [WARNING] Invalid request from ip=91.92.40.55:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:28:32 +0000] [8] [WARNING] Invalid request from ip=91.92.40.55: [                                                 SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:28:42 +0000] [8] [WARNING] Invalid request from ip=91.92.47.162:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:30:21 +0000] [8] [WARNING] Invalid request from ip=91.92.47.162:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:33:01 +0000] [8] [WARNING] Invalid request from ip=210.176.44.217                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:38:00 +0000] [8] [WARNING] Invalid request from ip=45.9.168.192:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:48:10 +0000] [8] [WARNING] Invalid request from ip=66.240.205.34:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 17:53:23 +0000] [8] [WARNING] Invalid request from ip=40.124.123.33:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 17:53:23 +0000] [9] [WARNING] Invalid request from ip=40.124.123.33:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 18:05:42 +0000] [8] [WARNING] Invalid request from ip=151.241.100.19                                                 2: [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 18:16:07 +0000] [9] [WARNING] Invalid request from ip=45.74.28.181:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 19:22:52 +0000] [8] [WARNING] Invalid request from ip=66.132.172.135                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 19:22:53 +0000] [8] [WARNING] Invalid request from ip=66.132.172.135                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 19:22:54 +0000] [8] [WARNING] Invalid request from ip=66.132.172.135                                                 : [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 19:22:56 +0000] [8] [WARNING] Invalid request from ip=66.132.172.135                                                 : [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:1007)
-[2026-12-28 19:31:25 +0000] [8] [WARNING] Invalid request from ip=147.185.133.75                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 19:36:39 +0000] [8] [WARNING] Invalid request from ip=216.226.78.139                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 19:36:50 +0000] [8] [WARNING] Invalid request from ip=216.226.77.119                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 19:37:46 +0000] [8] [WARNING] Invalid request from ip=216.226.76.135                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 19:45:02 +0000] [11] [WARNING] Invalid request from ip=18.143.235.21                                                 6: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 19:45:02 +0000] [9] [WARNING] Invalid request from ip=18.143.235.216                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 19:45:02 +0000] [10] [WARNING] Invalid request from ip=18.143.235.21                                                 6: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 19:54:06 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 19:54:31 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 20:10:45 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 20:11:18 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 20:11:18 +0000] [8] [WARNING] Invalid request from ip=216.226.77.115                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 20:27:33 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 20:27:33 +0000] [8] [WARNING] Invalid request from ip=216.226.77.118                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 20:27:33 +0000] [8] [WARNING] Invalid request from ip=216.226.76.133                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 20:27:33 +0000] [8] [WARNING] Invalid request from ip=216.226.77.123                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 20:28:06 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 20:28:06 +0000] [8] [WARNING] Invalid request from ip=216.226.78.128                                                 : [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 20:44:25 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 20:44:45 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 21:01:04 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 21:01:04 +0000] [8] [WARNING] Invalid request from ip=149.56.31.99:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 21:01:04 +0000] [8] [WARNING] Invalid request from ip=149.56.31.99:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 21:01:04 +0000] [8] [WARNING] Invalid request from ip=18.143.235.216                                                 : [SSL: VERSION_TOO_LOW] version too low (_ssl.c:1007)
-[2026-12-28 21:01:04 +0000] [8] [WARNING] Invalid request from ip=18.143.235.216                                                 : [SSL: UNKNOWN_PROTOCOL] unknown protocol (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTPS_PROXY_REQUEST] https proxy request (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-28 21:01:05 +0000] [8] [WARNING] Invalid request from ip=169.228.66.212                                                 : [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:1007)
-[2026-12-28 21:01:06 +0000] [8] [WARNING] Invalid request from ip=40.74.209.135:                                                  [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 21:01:41 +0000] [8] [ERROR] Socket error processing request.
-Traceback (most recent call last):
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 536, in handle
-    conn.init()
-  File "/usr/local/lib/python3.10/site-packages/gunicorn/workers/gthread.py", li                                                 ne 83, in init
-    self.sock.do_handshake()
-  File "/usr/local/lib/python3.10/ssl.py", line 1375, in do_handshake
-    self._sslobj.do_handshake()
-TimeoutError: [Errno 110] Connection timed out
-[2026-12-28 21:19:00 +0000] [9] [WARNING] Invalid request from ip=4.148.240.176:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 21:19:00 +0000] [10] [WARNING] Invalid request from ip=4.148.240.176                                                 : [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 21:19:01 +0000] [9] [WARNING] Invalid request from ip=4.148.240.176:                                                  [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 21:19:01 +0000] [10] [WARNING] Invalid request from ip=4.148.240.176                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 21:22:17 +0000] [8] [WARNING] Invalid request from ip=185.242.226.12                                                 3: [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 21:23:07 +0000] [8] [WARNING] Invalid request from ip=161.77.143.176                                                 : [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c                                                 :1007)
-[2026-12-28 21:23:08 +0000] [10] [WARNING] Invalid request from ip=161.77.143.17                                                 6: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.                                                 c:1007)
-[2026-12-28 21:23:08 +0000] [11] [WARNING] Invalid request from ip=161.77.143.17                                                 6: [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.                                                 c:1007)
-[2026-12-28 21:23:09 +0000] [8] [WARNING] Invalid request from ip=161.77.143.176                                                 : [SSL: SSLV3_ALERT_CERTIFICATE_EXPIRED] sslv3 alert certificate expired (_ssl.c                                                 :1007)
-[2026-12-28 21:24:08 +0000] [9] [WARNING] Invalid request from ip=185.242.226.12                                                 3: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 21:24:08 +0000] [9] [WARNING] Invalid request from ip=185.242.226.12                                                 3: [SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1007)
-[2026-12-28 21:24:09 +0000] [11] [WARNING] Invalid request from ip=185.242.226.1                                                 23: [SSL: NO_SHARED_CIPHER] no shared cipher (_ssl.c:1007)
-[2026-12-28 21:24:09 +0000] [9] [WARNING] Invalid request from ip=185.242.226.12                                                 3: [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 21:36:00 +0000] [8] [WARNING] Invalid request from ip=3.130.168.2: [                                                 SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-28 22:41:54 +0000] [8] [WARNING] Invalid request from ip=216.226.77.129                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-28 22:41:56 +0000] [8] [WARNING] Invalid request from ip=216.226.78.129                                                 : [SSL: BAD_KEY_SHARE] bad key share (_ssl.c:1007)
-[2026-12-29 01:35:10 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-29 01:35:10 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-29 06:46:48 +0000] [11] [WARNING] Invalid request from ip=169.228.66.21                                                 2: [SSL: NO_SUITABLE_KEY_SHARE] no suitable key share (_ssl.c:1007)
-[2026-12-29 06:59:40 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-29 06:59:40 +0000] [11] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
-[2026-12-29 12:25:46 +0000] [9] [WARNING] Invalid request from ip=95.214.53.196:                                                  [SSL: HTTP_REQUEST] http request (_ssl.c:1007)
-[2026-12-29 12:25:46 +0000] [10] [WARNING] Invalid request from ip=95.214.53.196                                                 : [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1007)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+Loading .env environment variables...
+Installing dependencies from Pipfile.lock (1c0e3a)...
+Collecting asttokens==3.0.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 1))
+  Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+Collecting backports.tarfile==1.2.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 2))
+  Downloading backports.tarfile-1.2.0-py3-none-any.whl (30 kB)
+Collecting charset-normalizer==3.5.3 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 3))
+  Downloading
+charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.man
+ylinux_2_5_x86_64.whl (263 kB)
+Collecting click==8.5.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 4))
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Collecting colorama==0.4.6 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 5))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting comm==0.2.3 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 6))
+  Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+Collecting debugpy==1.8.22 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 7))
+  Downloading debugpy-1.8.22-cp310-cp310-manylinux_2_34_x86_64.whl (3.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 124.4 MB/s  0:00:00
+Collecting decorator==5.3.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 8))
+  Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+Collecting deprecated==1.3.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 9))
+  Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+Collecting docutils==0.23.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 10))
+  Downloading docutils-0.23.1-py3-none-any.whl (634 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 635.0/635.0 kB 74.0 MB/s  0:00:00
+Collecting exceptiongroup==1.3.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 11))
+  Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+Collecting executing==2.3.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 12))
+  Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+Collecting flask==2.2.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 13))
+  Downloading Flask-2.2.2-py3-none-any.whl (101 kB)
+Collecting flask-cors==6.0.5 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 14))
+  Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+Collecting flask-limiter==3.12 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 15))
+  Downloading flask_limiter-3.12-py3-none-any.whl (28 kB)
+Collecting greenlet==3.5.6 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 16))
+  Downloading
+greenlet-3.5.6-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (622
+kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 79.4 MB/s  0:00:00
+Collecting gunicorn==27.0.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 17))
+  Downloading gunicorn-27.0.1-py3-none-any.whl (263 kB)
+Collecting id==1.6.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 18))
+  Downloading id-1.6.1-py3-none-any.whl (14 kB)
+Collecting idna==3.21 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 19))
+  Downloading idna-3.21-py3-none-any.whl (69 kB)
+Collecting importlib-metadata==9.0.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 20))
+  Downloading importlib_metadata-9.0.1-py3-none-any.whl (27 kB)
+Collecting iniconfig==2.3.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 21))
+  Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting ipykernel==7.3.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 22))
+  Downloading ipykernel-7.3.0-py3-none-any.whl (120 kB)
+Collecting ipython==8.39.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 23))
+  Downloading ipython-8.39.0-py3-none-any.whl (831 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 831.8/831.8 kB 91.7 MB/s  0:00:00
+Collecting itsdangerous==2.2.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 24))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Collecting jaraco.classes==3.4.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 25))
+  Downloading jaraco.classes-3.4.0-py3-none-any.whl (6.8 kB)
+Collecting jaraco.context==6.1.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 26))
+  Downloading jaraco_context-6.1.2-py3-none-any.whl (7.9 kB)
+Collecting jaraco.functools==4.6.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 27))
+  Downloading jaraco_functools-4.6.0-py3-none-any.whl (11 kB)
+Collecting jedi==0.20.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 28))
+  Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 124.9 MB/s  0:00:00
+Collecting jinja2==3.1.6 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 29))
+  Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting jupyter-client==8.10.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 30))
+  Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+Collecting jupyter-core==5.9.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 31))
+  Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+Collecting keyring==25.7.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 32))
+  Downloading keyring-25.7.0-py3-none-any.whl (39 kB)
+Collecting limits==5.8.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 33))
+  Downloading limits-5.8.0-py3-none-any.whl (60 kB)
+Collecting markdown-it-py==4.3.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 34))
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Collecting markupsafe==3.0.4 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 35))
+  Downloading
+markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinu
+x_2_28_x86_64.whl (20 kB)
+Collecting matplotlib-inline==0.2.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 36))
+  Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+Collecting mdurl==0.1.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 37))
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Collecting more-itertools==11.1.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 38))
+  Downloading more_itertools-11.1.0-py3-none-any.whl (72 kB)
+Collecting nest-asyncio2==1.7.4 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 39))
+  Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+Collecting nh3==0.3.8 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 40))
+  Downloading nh3-0.3.8-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+(837 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 837.4/837.4 kB 104.1 MB/s  0:00:00
+Collecting numpy==1.24.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 41))
+  Downloading
+numpy-1.24.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3
+MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 108.7 MB/s  0:00:00
+Collecting ordered-set==4.1.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 42))
+  Downloading ordered_set-4.1.0-py3-none-any.whl (7.6 kB)
+Collecting pandas==1.5.3 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 43))
+  Downloading
+pandas-1.5.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.1
+MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 167.7 MB/s  0:00:00
+Collecting parso==0.8.8 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 44))
+  Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+Collecting pluggy==1.7.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 45))
+  Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting prompt-toolkit==3.0.53 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 46))
+  Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+Collecting psutil==7.2.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 47))
+  Downloading
+psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28
+_x86_64.whl (155 kB)
+Collecting psycopg2==2.9.13 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 48))
+  Downloading psycopg2-2.9.13.tar.gz (378 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pure-eval==0.2.4 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 49))
+  Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+Collecting pygments==2.21.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 50))
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 130.9 MB/s  0:00:00
+Collecting pytest==9.2.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 51))
+  Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Collecting python-dateutil==2.8.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 52))
+  Downloading python_dateutil-2.8.2-py2.py3-none-any.whl (247 kB)
+Collecting python-dotenv==1.2.4 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 53))
+  Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Collecting pytz==2026.6 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 54))
+  Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Collecting pywin32-ctypes==0.2.3 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 55))
+  Downloading pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Collecting pyzmq==27.3.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 56))
+  Downloading
+pyzmq-27.3.0-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (874
+kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 874.9/874.9 kB 100.2 MB/s  0:00:00
+Collecting readme-renderer==46.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 57))
+  Downloading readme_renderer-46.0-py3-none-any.whl (14 kB)
+Collecting requests==2.34.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 58))
+  Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Collecting requests-toolbelt==1.0.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 59))
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Collecting rfc3986==2.0.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 60))
+  Downloading rfc3986-2.0.0-py2.py3-none-any.whl (31 kB)
+Collecting rich==13.9.4 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 61))
+  Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+Collecting scipy==1.15.3 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 62))
+  Downloading
+scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7
+MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 133.2 MB/s  0:00:00
+Collecting six==1.17.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 63))
+  Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting sqlalchemy==2.0.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 64))
+  Downloading
+SQLAlchemy-2.0.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.7
+MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.7/2.7 MB 38.7 MB/s  0:00:00
+Collecting stack-data==0.6.3 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 65))
+  Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+Collecting texas-hold-em-utils==0.1.17 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 66))
+  Downloading texas_hold_em_utils-0.1.17-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 24.2 MB/s  0:00:00
+Collecting tomli==2.5.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 67))
+  Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+Collecting tornado==6.5.10 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 68))
+  Downloading
+tornado-6.5.10-cp39-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x
+86_64.whl (467 kB)
+Collecting traitlets==5.16.1 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 69))
+  Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+Collecting twine==6.2.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 70))
+  Downloading twine-6.2.0-py3-none-any.whl (42 kB)
+Collecting urllib3==2.8.0 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 71))
+  Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Collecting waitress==3.0.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 72))
+  Downloading waitress-3.0.2-py3-none-any.whl (56 kB)
+Collecting wcwidth==0.9.6 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 73))
+  Downloading
+wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 99.6 MB/s  0:00:00
+Collecting werkzeug==2.2.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 74))
+  Downloading Werkzeug-2.2.2-py3-none-any.whl (232 kB)
+Collecting wrapt==2.5.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 75))
+  Downloading
+wrapt-2.5.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x8
+6_64.whl (231 kB)
+Collecting zipp==4.1.2 (from -r
+/tmp/pipenv-q8gm5dg5-requirements/pipenv-m_e46s9m-hashed-reqs.txt (line 76))
+  Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Building wheels for collected packages: psycopg2
+  Building wheel for psycopg2 (pyproject.toml): started
+  Building wheel for psycopg2 (pyproject.toml): finished with status 'error'
+Failed to build psycopg2
+error: subprocess-exited-with-error
+
+  × Building wheel for psycopg2 (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [53 lines of output]
+      /tmp/pip-build-env-_lp89b_8/overlay/lib/python3.10/site-packages/setuptool
+s/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+              ******************************************************************
+**************
+              Please consider removing the following classifiers in favor of a
+SPDX license expression:
+
+              License :: OSI Approved :: GNU Library or Lesser General Public
+License (LGPL)
+
+              See
+https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+for details.
+              ******************************************************************
+**************
+
+      !!
+        self._finalize_license_expression()
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/_range.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/errors.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/errorcodes.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/_json.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/_ipaddress.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/pool.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/extensions.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/sql.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/tz.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/__init__.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      copying lib/extras.py -> build/lib.linux-x86_64-cpython-310/psycopg2
+      warning: build_py: byte-compiling is disabled, skipping.
+
+      running build_ext
+      building 'psycopg2._psycopg' extension
+      gcc -Wno-unused-result -Wsign-compare -DNDEBUG -g -fwrapv -O3 -Wall -fPIC
+"-DPSYCOPG_VERSION=2.9.13 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DHAVE_LO64=1
+-DPSYCOPG_DEBUG=1 -I/usr/local/include/python3.10 -I. -I/usr/include/postgresql
+-I/usr/include/postgresql/15/server -I/usr/include/libxml2 -c
+psycopg/adapter_asis.c -o
+build/temp.linux-x86_64-cpython-310/psycopg/adapter_asis.o
+-Wdeclaration-after-statement
+      In file included from
+/usr/lib/gcc/x86_64-linux-gnu/12/include/syslimits.h:7,
+                       from
+/usr/lib/gcc/x86_64-linux-gnu/12/include/limits.h:34,
+                       from /usr/local/include/python3.10/Python.h:11,
+                       from ./psycopg/psycopg.h:36,
+                       from psycopg/adapter_asis.c:28:
+      /usr/lib/gcc/x86_64-linux-gnu/12/include/limits.h:203:15: fatal error:
+limits.h: No such file or directory
+        203 | #include_next <limits.h>                /* recurse down to the
+real one */
+            |               ^~~~~~~~~~
+      compilation terminated.
+
+      It appears you are missing some prerequisite to build the package from
+source.
+
+      You may install a binary package by installing 'psycopg2-binary' from
+PyPI.
+      If you want to install psycopg2 from source, please install the packages
+      required for the build and try again.
+
+      For further information please check the 'doc/src/install.rst' file (also
+at
+      <https://www.psycopg.org/docs/install.html>).
+
+      error: Command '['gcc', '-Wno-unused-result', '-Wsign-compare',
+'-DNDEBUG', '-g', '-fwrapv', '-O3', '-Wall', '-fPIC', '-DPSYCOPG_VERSION=2.9.13
+(dt dec pq3 ext lo64)', '-DPSYCOPG_DEBUG=1', '-DHAVE_LO64=1',
+'-DPSYCOPG_DEBUG=1', '-I/usr/local/include/python3.10', '-I.',
+'-I/usr/include/postgresql', '-I/usr/include/postgresql/15/server',
+'-I/usr/include/libxml2', '-c', 'psycopg/adapter_asis.c', '-o',
+'build/temp.linux-x86_64-cpython-310/psycopg/adapter_asis.o',
+'-Wdeclaration-after-statement']' returned non-zero exit status 1.
+
+
+  note: This error originates from a subprocess, and is likely not a problem
+with pip.
+  ERROR: Failed building wheel for psycopg2
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> psycopg2
+ERROR: Couldn't install package(s): asttokens==3.0.2; python_version >= '3.8'
+--hash=sha256:3ecdbd8f2cc195f53ccada3a613538bb5f9ef6f6869129f13e03c30a677b8fe2
+--hash=sha256:9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933,
+backports.tarfile==1.2.0; python_version >= '3.8'
+--hash=sha256:77e284d754527b01fb1e6fa8a1afe577858ebe4e9dad8919e34c862cb399bc34
+--hash=sha256:d75e02c268746e1b8144c278978b6e98e85de6ad16f8e4b0844a154557eca991,
+charset-normalizer==3.5.3; python_version >= '3.7'
+--hash=sha256:00edb7682962c596f774bfa126e6b6f885b7af2319f448d327591c284a482de8
+--hash=sha256:01b35bec964b92b89bdf94adf931d2e80a15f1c7b93bf850b4430cca23f7a2a2
+--hash=sha256:020cabbb90926b2d8b022a5e057ab349f28844b61f34117323fc08c2971915e3
+--hash=sha256:02b1abf64742b2d0782172cd2542616e462c201c829c23aff833390babe2967f
+--hash=sha256:06d07272f70d9880fba32d4876e966ae4dc9961134bc989066a0901509dfd8cf
+--hash=sha256:0810592b80dc5a97f8103443460264b588f31c6baa8a20abae7c683435d8117a
+--hash=sha256:085a5d1f49eaf96596d79494fcab18d9a32db6e345da15d6debfc90110b20679
+--hash=sha256:09833ba78c91f0d1fd06387c69dae9f079428b77ea05eaaf1553eecead31fb68
+--hash=sha256:0b3fc6f7dd9db4a7782e65dc98eb80b2a91a854cf54a03dd93649be2f7ca638d
+--hash=sha256:0c0fe07631dce6dae788a59c20ed927adc6feeb2d9ed440747eb367d89822a45
+--hash=sha256:0ca25f1b1167e9fb94d93d3708df0b631de241bf8440947b0cb9f8c4cb66fed0
+--hash=sha256:0ca2da4a505fae7ef95922f8d48235b2e49ff8f10f4edcc0481e5f6526ba3841
+--hash=sha256:0cf4cb8d75090a8da3bd30c0963b2c6c6114e791c6fc060c3cef8971497b1f04
+--hash=sha256:106b9d0438e2ff0a0e8ebd869273fcb3640af28323bba8651c714c57efb38e51
+--hash=sha256:11ad35a0b856ad8bbd0c9e900c069461a4661694714aa17b6e6e2e8621e1c373
+--hash=sha256:139aeb8ca63946dc79364c37f2c9cfe5c1b7f3882f2c47484d0e54bf14b921b0
+--hash=sha256:1714ff1ba001da5241a585fbd17a7742a61ad34efb4be8404aca5679f51e53ea
+--hash=sha256:183aee7e84789391e547ec1609f8269332b9b123d21e97f7ef79eaa474c47e08
+--hash=sha256:1a34385837db59d5de814c9f1e0f4157b571f9ce0eabdaeace410aa93bf5df62
+--hash=sha256:1b2704f4651539eab50ba104a975b96c3cd5246011aa0755d2dd71ac12546644
+--hash=sha256:2246873913d7db43ed5a3d98ace398b989b2ae20b77c8d761a7bef5fdb9bed42
+--hash=sha256:249bf0b6f43985c33c83adbbab0ca71246ec24c82d960fa00c4ddb2cfed25db9
+--hash=sha256:256b434b2860ef9da1cb6a5fd4ebb5d600936668e50e2035858948b96b068ecd
+--hash=sha256:26c6ad87bb79628954b52f8f7b9e18ab5cd9667546712ded9689fb7677e630d6
+--hash=sha256:277b72183b96879887f0c3aa0bdac1fee08a6c7e67bad53145c4fd416d99dfd3
+--hash=sha256:28ba8e6361e0f319641707484994096ceb77e05c29eaad2919756218c0c89001
+--hash=sha256:28d954a437bfa5fcdfe7ad8902cf4347a8486f34a86c5f39003bc1288eb67d72
+--hash=sha256:2978c799237eb66619d8951d2ab7efd317414cb6682160e05614ce1c8b5c905f
+--hash=sha256:29ac44f5878142128ffe4fa7e041ddc4cc5fafe43983245b9a141908c40b515d
+--hash=sha256:2a6f937e0b70133d1f826d0a253331b6fe1a4c874808cc12e16f2fb8177042f4
+--hash=sha256:2b7797a5b0cb197f118fd13b41c14c5a3c38dd625a87c1da58a3066cf53254fd
+--hash=sha256:2c4e0050b732ee3dca3676a5f5cf7fbd0c131761c194f1bb1d24c055fad071cf
+--hash=sha256:2e7fbd98443f28a5ed8004f0b058edcc4720a3d344adf007c0b7f1adbff2f59f
+--hash=sha256:2f2d973d3c79fbd1066d63d1bafb2ade66934c0840ed149f6fac13c3fdf80793
+--hash=sha256:323d5cf6df3ea724afcc3bfb07c73be06d2e8200a8b6b37979a300ae1e7836d0
+--hash=sha256:326a7a0e3715c3ac24c21e7a3b831d6799cc795bff260aa49c23b69025852f99
+--hash=sha256:34054580168b04e90e6c7c0f6c80173fa2d4f72c4db91c9095598454f96d6389
+--hash=sha256:366f5efe95a6149ecbcebf779c2594a6a4ff6fc116402826c72ed0eccd6aabe9
+--hash=sha256:390ef7c7e018c0abb8c0ec2d28ee137567ff50c3706facf6d115cac832ac993b
+--hash=sha256:39229c222445415db07a0be4dff8ad1addc3126644d7aa72d73f1575b637d69e
+--hash=sha256:396fdf2d4367674531a7c8d54ecabbc8e5131e3a1a06270285eb99f3140143df
+--hash=sha256:39e019884c8f857393df954d35f42bf99c5ab85af226fe74d1410188c6fec31f
+--hash=sha256:3ce4e4587e451ebc7d9899a7a1f539ea30a3c712d7bc8e0d256923c697fd5dcc
+--hash=sha256:3e8da696ef1935a019c10ec16555a062183ddf6d5901e296edeca4b2a8f84e1d
+--hash=sha256:40b2ba91f0851aa864994b3c7022e4d96d09026717e6a72e44410d6fb3a74a13
+--hash=sha256:45aa4ccf5a6caba138dd0f8bf36fa3e26654585d534881b62ce5e4fea2487772
+--hash=sha256:4831fb33e98e92140fa17d4d673a9f49f9c0ddd056115b722858793e4b86b0c5
+--hash=sha256:48f7c7f537246bb3af2b3139f44716a30b21e78c2fd1cff0f3e392fbd55d8044
+--hash=sha256:499e4bbeb1e79b14756311a1d12cb88112f244423e152d80981d9bcaff3279fa
+--hash=sha256:4a991dbd7aec868fe10802b02bddbf898173a47ba236f2d6afb4ab1f98243534
+--hash=sha256:4ff5e27478681ef1b13b036baaf9beaf9b4c6990e903c752ad3b8764692c6d6c
+--hash=sha256:56405211fa124c393eea14b3aeacf5b90de72b1f69b0a60c9bc40b01dfe71a42
+--hash=sha256:581d6e7df9b58d34147e21efde42a480b5087fe54f31e42550c26321566ba1e4
+--hash=sha256:5970d148182b6b7c22b8290a81f02fb521c4e7aee6747743b3e645db58d5001a
+--hash=sha256:5f86753952f7de3abc7ce871f8239ce4e0d32a91c84d22f3a667e669907c3897
+--hash=sha256:6118055f4ad0d94e016eadbb86caed9caf2c9033631ed70964ba631c1336984f
+--hash=sha256:61e32fdbf56f4cd25a1efa451c8b5fe886fc5e00143ccaacafdf21f301fad059
+--hash=sha256:61f3258f700412c68fde407e7c749ed6930e795ea8f5ead9a40afddefbec12c4
+--hash=sha256:6423accb6ecd1456bf824bbac98ba919398523a69ee5f1680dd1da88769de866
+--hash=sha256:643724071b01cc0369026e259850791212cc187c6031d0e930abcd253f128e0c
+--hash=sha256:656b9744bac4493561d28b56d7d646afd7a8471254ef7004d849aa8368020037
+--hash=sha256:6651fecdac146ecfa52700e02a5fa3b3677bddf5fced4983b43e904244de3f6a
+--hash=sha256:67bb767a8de7a2b1164c74fdbe5cdc32b9c15d7142efd9a6dc77ff63da94e846
+--hash=sha256:6b702d36c565f6c650f4b479488f475b2982132ab8d0840d42b1442462c21056
+--hash=sha256:6bfbbb9414dd0f5b81c259deb7e50b4b44e65e05879eee482351bdabed49d7f4
+--hash=sha256:6c80b4e83e2fbddd25fe27804cdfc45ef71bb387522caa575af42118d72dc970
+--hash=sha256:6c8abe7d59bbc891e5080b8b142c36db93154f840c4baf7c83ad6273a1a15397
+--hash=sha256:6dde7edd9ba5005389bc7c0ab461411f281dbacb2b06e52bd23592eba42bb503
+--hash=sha256:6eea31136fd924ecbb4e7c4f3df4b18230409629a22b3896f38a6754d5857794
+--hash=sha256:70f65dd0c2ed79ea2d9776096e9c7d25e398c2c03eb31877753598d201d91784
+--hash=sha256:73b4ddf1230df56c9e7017a16e3f5171b6ef0e4ff554a418a370d7ac7245bd84
+--hash=sha256:747e83d415939612284afdc99f15295382639c0d3fc69a73aeb84b380d1f4af3
+--hash=sha256:7a7e5bb8974842ad747d4a2b9fb928f84c3cdbe2c2fd7e405197fc1a1badaeaa
+--hash=sha256:7c313b46730b4a68bb31450973467313b2c496fefa42ae316b86c186cba74613
+--hash=sha256:7fd816f466883dcaac196ac77271d0292eee4a81f4db1191b95d15328f335937
+--hash=sha256:7fdd11094a0b07bce306b359fa7311c71d93466d967b3b345f2e9f03d8b2c959
+--hash=sha256:806e72ebaeef54d7faa03414be9e8409eb3dcae49fba089d62063a60c0b5a4e5
+--hash=sha256:81132eaffa984f0a399233df4cd383caad18e8cadc6c24c568cf9324732a9768
+--hash=sha256:8231365b03b702b516aad35c9515694177ac31c9dc6240326f07308a4c45c708
+--hash=sha256:826d82356907350f345cf0aa744d43a69ac7948bd60f460f997cde86928beadf
+--hash=sha256:84356c7b7ddf090e3e4692cb99fc820e6189b5f6662ca7e8589f41095cc8efca
+--hash=sha256:87d5a237d6531c654e7b9b319be9ba7e368665c466e02a03cfd4d3d77730782e
+--hash=sha256:87f7d6c595465a25d33fa3d5215a571a98c4cad00ead3ad18ebfb62adb3d3e6e
+--hash=sha256:885f202d6e4e2298bea9802ffc6d8c7dc45394199a8dd9e1492f05fe32dce311
+--hash=sha256:8b969f0309de905101bc3d2471c112e9ccbba711a7590b12d51f372b4163688a
+--hash=sha256:8baddc6349faf49edae4d1322f12b681b9e86acacd01874457c997437ef4ccaa
+--hash=sha256:8c4dfcd3269f13dff7f29f9c332d54a4a21f17be818b49e769e111befd4d39e6
+--hash=sha256:90b1ff6cb9c7a204a3b79b1b0ed6ac8a1d8fed3b6dc69e50ae5de0f358ee81d4
+--hash=sha256:92bf85ecec3ad6374ae50d870bd1deb34de12bc1158b5fd09036d4c435c6f58c
+--hash=sha256:92ddc32b6a1508ea145f4f7995e00666db454b8fd3e2cae6c2ecbde4f4d44616
+--hash=sha256:948fb3649416a70bcdbb267d79c7048e8aa16e989ab9da09f416e67cdd3d6b8c
+--hash=sha256:94b595e64bc2927f679774de50df340b7828dc1c07c99149ba7c2d0828dd8bf3
+--hash=sha256:94c9d5d91c16554f6397b823d9e47181ba100d830ab16b5d720adc229e17b2e2
+--hash=sha256:9510da88bdebc903be7844f31523ac8d7b3f63e167db54b6045104a2354afa6a
+--hash=sha256:96387278c3b17bc1170f80693398d0babac7b41df128ced8e27588a7155d95b2
+--hash=sha256:96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132
+--hash=sha256:9902e80096a94cf70fb72d12ae40e3b187b40e96fa722873d4d62afcd0333c46
+--hash=sha256:9a6b95b1737f9b5942c35676c52db0c302d60fa806efde3fc2d9f54247ecf4be
+--hash=sha256:9b887e8a7103ae2171dccbab00a4bb2bf1560f5c10c28227e5513bc90a608cad
+--hash=sha256:9c1bd8321a840729a6b2620774cf4000fafe66c54cac9064972a10c4f607794b
+--hash=sha256:9eba4613d45b49196af04a5cbadfc5e9379ba94aac85184b72cb1107ad31af0d
+--hash=sha256:a094178c51530c9ebd1775e72d160af0eac4be244fb06ff1b6f182128c71903c
+--hash=sha256:a09ca76391f6e17b12d55c1068b4b5f8f6c9b44b432d936075372fa12782292d
+--hash=sha256:a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff
+--hash=sha256:a312fedd182357f2c22f066d17dcd7413b6a205ee3d063d36950e94e3019d3de
+--hash=sha256:a36bba41dc7fd263417688c4daf95a1091f93e1f6957c0f71ad7798907c5a10c
+--hash=sha256:a3f4044dd5d2f7b958be6b9903cb432e6a0fd944d673707ca5cab68137d0592c
+--hash=sha256:a43831574e14423103d69fb1357e76e4f2347041c98e8357ab88ef21812e80d9
+--hash=sha256:a491d4afb361aba32d55d7df7ccde766a3aa9a34c002d2c32c2743bf6e77c13c
+--hash=sha256:a5a7e0326566759f9a7bc44f4b9a179cc40a297e09e759b0bc7c848c06347527
+--hash=sha256:a6eba94fc00d899f8d268712772c8dcafc40215aa9b51701a397afc9426e012b
+--hash=sha256:a8f92cc9080bff47555c79b88e7fb8655438ce3bcf29c5f01ed2ed5efdf174a4
+--hash=sha256:aa2476abf8669be493689634bdb79f468a6fe57b005a5126db7e9f61d1954fe2
+--hash=sha256:aa8be1f24fbc03a07cfe002b70ba0716effc6b3011fd9e5560ca399d3d0605ad
+--hash=sha256:aa9390d89822dd06f9920ae3038819cb121643a72f4753b2eee1a79b2f1215f8
+--hash=sha256:acaa0e100f39287dc5d13de96e33ba0786f1cdfb5b4ca28918913ab0eec3af72
+--hash=sha256:ad1becd776f5a41a4d91cb9ee51778f4fd687ef15e4919779e00a33c6cff6948
+--hash=sha256:af217012cfdaf6ea5dc0c538aac29b7bd030eb865056cc60f1d973b982b7917b
+--hash=sha256:b013417037c931583578639cab2523d5a2efc35a584c192d07f4c909b133f6b0
+--hash=sha256:b0aa6b81bc632af7cac7b270c933298cb5ee858506dcf344e0da006667e0c351
+--hash=sha256:b30e5496e453ac971bb17f5e096b84fbaae16d09e2613f6148ff528c08a54a0c
+--hash=sha256:b66a0e045cf859d7418f26a554509b65f21ebb6d90a95152460781939e8264f4
+--hash=sha256:b6dad86d938104f9d43404029e5fc8392f82762d171933be4f192a6008bffa53
+--hash=sha256:b6ea5bf7e3c39f6e56957d82274ac7cfab469590085883fdbc86e754cde76b11
+--hash=sha256:b8fc4fe56992b089d6177021fe6db641321bb2bc2fc7a1abf815c29a80ca2137
+--hash=sha256:ba26e4d073a4f7f2594676f2ff20ab80a7f03332b81c3f9964e9e53bf2305329
+--hash=sha256:bed05639ae1bc23df7996a4fd13ea5064ddf60dc7dabd754f8badf060daec63f
+--hash=sha256:c08e06fc69750827d7ccebba63ebc97a85e479cd5c9dbdb80f5e08a77b774fdb
+--hash=sha256:c39a4fe28a16e8fa667c55c154f62c6c3cd9ca2491cca9f16330dd7360d05b76
+--hash=sha256:c437ed8775d201d37206f37d233f547506e3aef60b9711584c65444c686b4905
+--hash=sha256:c43d9737c3b85ccd16b1862b1e7aa5c4bf30a6033068403713c0a2bba5bda979
+--hash=sha256:c9d1f467d121b33b06865c94ed5ed8388a9ef76f5e1acc1c8a854ac653493f5d
+--hash=sha256:caefc441edff6070a9f9749ca880a22731a1715d9e74b24304a546eec44bfc16
+--hash=sha256:cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a
+--hash=sha256:cb4c25a9d3410262216b5c7447e51bfd2de0efae0a7640772dc6d2a8741590de
+--hash=sha256:cbd09b22b340f846671e79e8d832167fac60c1884be4c71fd667211486a3b58e
+--hash=sha256:cd5422fd4f8a7859846c9289e310dd95c0d1890c31819667942753e510f88f69
+--hash=sha256:d12571adb9ceeb9ba0640db46433430062f5f1dec89e39713a2a5a8ce3016c37
+--hash=sha256:d1b7a3fe4cf679eb3870b91b86b8ce12cacd5cf4d74bc114864a5cd65319ddac
+--hash=sha256:d313494077f849d8199f36166947785da1eeb36335fda15fde2e8f801ef271b6
+--hash=sha256:d3c9d5284d64f4c1015d95b751577b260fd6d14e3f8edf21710f4436e7ac4c49
+--hash=sha256:d4e7ecaa25f0dae672ac783c2e5aa9054a62e011749d64ff47b887af360a3e82
+--hash=sha256:d57f1b6affc3581fbf0bc6d783cc60e7c9957adfd9c7b89f8a9f3573ad1cd49a
+--hash=sha256:d8f85e019c9f08ec134648a378ddd3f6f073c1e4b5ce9bdacd9a9e7b60749cd2
+--hash=sha256:d93403a13c8f6f2d027185d90ab695e81d95e3ebd000f0078e201a1c3159d4d1
+--hash=sha256:da606e3015dbd4b9a31c0468898a0c4c998846197ddfda78308821dc8c9e9be3
+--hash=sha256:db2eedef732424346f98d0aba5c6ad688b648bc79847f4cc70dfca830130b1e6
+--hash=sha256:dbdd407104ebf2360464ce02c7933c6ffac58bd5b64cdf6ef7dc0e787e782aaf
+--hash=sha256:ddea089587432e3df6771a4a405ef249cc9727f7becb1de3f00ab571b2432002
+--hash=sha256:dfbde696fb427301ec40cd82b8eec0b528e44c6af8239f33ede2b2552d9a085a
+--hash=sha256:e1cdbde56f9fa6d426b78941c381e2ba160c1214809baa47e02c1d0d8881d598
+--hash=sha256:e282983b8def5ada758fa1f18bf9060bb8ce6cdd73be32f62a2de59820d3286d
+--hash=sha256:e34f591669498a03cd70993b0a79b9f0ef40c4e6f8232466bac33c42f0c15742
+--hash=sha256:e405cce4170de1fe520d9a92de9d7ececc23dfcf6888c62ab608a21be50838eb
+--hash=sha256:e4a0f2adf29a69dd8fe58e42bb191f3c87067b05fcc63279983e8c9ce5092abd
+--hash=sha256:e4f85c34f9be32ec5568a0668fb8bc029d3e729285fb8fccc38695e185379a9b
+--hash=sha256:e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6
+--hash=sha256:e86a27ab632d2e888c22b79263864eaff8b7dea9e87328a9bb0ea04eff24786f
+--hash=sha256:ea880ae1a692ae694c11bca7be74864614ff1a58bdfff4605f36d1956b4b1588
+--hash=sha256:ee9de080e8d6221bbe4ba2667367b1cee0f47a53f60ffc5e431b698cd2f2b214
+--hash=sha256:ef8b925f2b331a1f17d6fb32625e09fd571cf41844f578379f934dab0067cf0d
+--hash=sha256:f06e257ee0cc85a7e4ec44f171ae2595fd901c34212f3c9e7ab8fd8621401e99
+--hash=sha256:f1214052966421a88ed526ba93e4463b39346862fa4721be5306434b33dae795
+--hash=sha256:f160f03e15bd1e3c35db9bfc20c42ff83155d37f9b0c79806cb10051ca725f13
+--hash=sha256:f1b357340e4cd29011683bd81226175611ad835fec22e5b7df83b96701571226
+--hash=sha256:f39290a0c2e3f4196563189bb45e6ef5d5badf50864e1bfaafa9003f0595573f
+--hash=sha256:f5a5c311e5de6954c36230a37863b5ca58ce232589bd637ad2881c4056897b12
+--hash=sha256:f7a841170fde40b0e1345884bee09ceca7db49a9291fa340089bec66a366c243
+--hash=sha256:f7fb9a3275f1a1528e542a0f5a3d2c89fcaf68e797fc5c6530434cbd92a852c4
+--hash=sha256:fc540d1618c5638fcf5aea97060cf011467918b010bf682a84ecc0c9474e6cd0
+--hash=sha256:fcb17f1d40c38912a2cdb56ea47aadac3527cd0b06fe24f3a0c4896febbea063
+--hash=sha256:fd0341b9dea133d187d7c5a2cd7e21ae6449a7b68ea8c2454f9cf77def11ec1b,
+click==8.5.1; python_version >= '3.10'
+--hash=sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37
+--hash=sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4,
+colorama==0.4.6; python_version >= '2.7' and python_version not in '3.0, 3.1,
+3.2, 3.3, 3.4, 3.5, 3.6'
+--hash=sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44
+--hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6,
+comm==0.2.3; python_version >= '3.8'
+--hash=sha256:2dc8048c10962d55d7ad693be1e7045d891b7ce8d999c97963a5e3e99c055971
+--hash=sha256:c615d91d75f7f04f095b30d1c1711babd43bdc6419c1be9886a85f2f4e489417,
+debugpy==1.8.22; python_version >= '3.10'
+--hash=sha256:0c1104233340196e5cbf5514e7dfdbb98968e730cfd7fdd6f3d72a082be838a9
+--hash=sha256:12bc7f368182b517cf26c76a2393fff65354e365fa1552b6241e66edff17997b
+--hash=sha256:192b73e8d53bbd60225220c0943627bf249ac93d0ea3090e23c45f3e0ceb6a35
+--hash=sha256:1bd0c6df3c68c0a3f71db8baa3780a953abb65537ec4b3bc6b935ad5b3b3d45c
+--hash=sha256:1e76339d5510bc17e9181dba9577508afcb21aad5728f1a55ef74d7d97d255f3
+--hash=sha256:225d063f81708c2546999e7edfac0198b2d5c2f144797dc64858f867948633e0
+--hash=sha256:371a4ba4a5975eb958393903f3254cf983da7b1c7c178b3f987ee427f42515e3
+--hash=sha256:3b7c328cb47b4e2f2b40801936daf8150f88dcb4ffef5080ff119270f0d23626
+--hash=sha256:4ad076f4f66cb8acb79e4384d48b1ea60a0b1957aa0b1112d4887ea3a4df60e0
+--hash=sha256:56b877b37ed73f0bf53ba7afc394816ff1eb5d701bae24a24ed9e1ea6f7ce34f
+--hash=sha256:66e4ac3d6e7026e83e7d93d7ee2f51dd4a4e8dff673578d424e60796893e5b2c
+--hash=sha256:745e1800ec2961e5660c1a317c0a20e28c0fef4de36c04f17a21c33f2b37a92a
+--hash=sha256:7bf29e0d8ce80b100d37fb333e1b193b790d962739f3067796c2b03ffdc9afee
+--hash=sha256:8a697acec45dbc70d17fb5d9f4f61989fc294d273c69de487fd10cb35fdd75eb
+--hash=sha256:92fc425308a08f601f3c69afb4719767f9b898276f44b97e6942a713c4c32740
+--hash=sha256:a9e9d3550e15ca479c59333e90845029190531f0cacfedab3b815a57bd913947
+--hash=sha256:a9eca6ab09a61534e923064400081e016f7e1d8430cc6e8b7a9cecd2f59e2b07
+--hash=sha256:b17a4896520f1c6da09ce76ec8215df0b85b0b6f3617526a4c65c2315340875a
+--hash=sha256:b7dbde1fb822d100802d505b2aed6d0813b1a0a2015d495cb8798b2215d5d1e5
+--hash=sha256:ba810a66b437e3c43ca0ce0892404f010338286263ca8e5108442d76a9485337
+--hash=sha256:c1ffb9953708b648ecf6acd2e5ad2c002bf68785ed618197dd4463a2a7226f39
+--hash=sha256:c21dd7e1ec22556bb41dc3bf6b86c603e440ec889c4acb27d7206354b2106c54
+--hash=sha256:cba7b99573ee41f9510c6deeff1cdd0c333748b9dd63d5016413dd57ba9a4593
+--hash=sha256:d593a330297332ec435f3965c448b6d500e03f33675cf2063178bc76377a788e
+--hash=sha256:e489c7268e1c7b41e13b438d9c533d2a7af73fb59bf8cd30fead8286c1c39c4e
+--hash=sha256:e6744ac1850c73c2ba7b29a126cf9ab74efd1831190720e8fee17ef5389c8f5d
+--hash=sha256:f49b1d6cecf326b63c06d7f517e4a6642777f758c58cb799e7bc5a6dd74721c2
+--hash=sha256:fa47099176d1d612bef69e9f74658a5687a9f05bd80fb5710f99959bace85735
+--hash=sha256:feea785c7bbeb8cfd5b01a63f9061c899dc468c8be81671141a29305774fa294
+--hash=sha256:ffeeaf4dfe1534375902040df32a4c48f721fd35a4d4d337ac72a44d4176075b,
+decorator==5.3.2; python_version >= '3.8'
+--hash=sha256:d3fb2a434ac31e231d14175ecbda823d83f26b7e45270cd7cd4d0350264b79e2
+--hash=sha256:d9883f1b8259e3bfc42565d0bc6fdc760012008552aa449f75efd2d48319b82b,
+deprecated==1.3.1; python_version >= '2.7' and python_version not in '3.0, 3.1,
+3.2, 3.3'
+--hash=sha256:597bfef186b6f60181535a29fbe44865ce137a5079f295b479886c82729d5f3f
+--hash=sha256:b1b50e0ff0c1fddaa5708a2c6b0a6588bb09b892825ab2b214ac9ea9d92a5223,
+docutils==0.23.1; python_version >= '3.9'
+--hash=sha256:08633ce67a7bf227823a363043f0b0e7b6d731e473276349f3a44f5cba39b0e4
+--hash=sha256:8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622,
+...
+Package installation failed...
+The command '/bin/sh -c apt-get update && apt-get install -y --no-install-recommends gcc libpq-dev nginx curl &&     pip install pipenv &&     pipenv install --system --deploy &&     apt-get purge -y --auto-remove gcc &&     rm -rf /var/lib/apt/lists/* &&     rm -f /etc/nginx/sites-enabled/default' returned a non-zero code: 1

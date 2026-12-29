@@ -33,12 +33,10 @@ logger.addHandler(handler2)
 
 
 app = Flask(__name__, static_folder='texas-holdem-frontend/dist', static_url_path='')
+app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16 MB upload cap
 CORS(app)
 
 load_dotenv()
-db_conn_string = os.getenv("DATABASE_CONN_STRING")
-db_conn = psycopg2.connect(db_conn_string)
-
 _ = load_dotenv(find_dotenv())
 
 preflop_stats_repo = PreflopStatsRepository()

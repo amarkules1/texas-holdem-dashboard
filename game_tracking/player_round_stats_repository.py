@@ -16,7 +16,11 @@ class PlayerRoundStatsRepository:
         else:
             _ = load_dotenv()
         con_str = os.getenv("DATABASE_CONN_STRING")
-        self.db_engine = sqlalchemy.create_engine(con_str)
+        self.db_engine = sqlalchemy.create_engine(
+            con_str,
+            pool_pre_ping=True,
+            pool_recycle=1800,
+        )
         with self.db_engine.connect() as conn:
             if con_str.startswith('postgresql'):
                 conn.commit()
@@ -61,7 +65,8 @@ class PlayerRoundStatsRepository:
         return self.session.execute(stmt).scalars(PlayerRoundStatsTable).all()
 
     def get_player_summaries(self):
-        return pd.read_sql("""select username, 
+        with self.db_engine.connect() as conn:
+            return pd.read_sql(text("""select username, 
                     count(*) as game_count, 
                     COALESCE(sum(CASE WHEN folded_before_flop THEN 1 ELSE 0 END),0) as preflop_fold_count,
                     COALESCE(sum(CASE WHEN folded_before_turn THEN 1 ELSE 0 END),0) as preturn_fold_count,
@@ -75,4 +80,4 @@ class PlayerRoundStatsRepository:
                     COALESCE(sum(amount_paid_in/big_blind), 0) as total_paid_in_bb,
                     COALESCE(sum(amount_won/big_blind), 0) as total_won_bb,
                     max("timestamp") as last_timestamp
-                from player_round_stats prs group by username order by last_timestamp desc""", self.db_engine.raw_connection())
+                from player_round_stats prs group by username order by last_timestamp desc"""), conn)

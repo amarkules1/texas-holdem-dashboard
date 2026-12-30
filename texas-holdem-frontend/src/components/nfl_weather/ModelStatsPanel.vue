@@ -14,7 +14,7 @@
       </div>
 
       <div class="nw-kpi-card">
-        <div class="nw-kpi-label">Combined Actual P&amp;L ($100/bet)</div>
+        <div class="nw-kpi-label">Combined {{ isV1 ? 'V1' : 'V2' }} P&amp;L ($100/bet)</div>
         <div class="nw-kpi-value" :class="performance.combined.pnl >= 0 ? 'nw-pos' : 'nw-neg'">
           {{ formatUsd(performance.combined.pnl, true) }}
         </div>
@@ -26,24 +26,24 @@
       </div>
 
       <div class="nw-kpi-card" v-if="models && models['4d']">
-        <div class="nw-kpi-label">4d 0.5 Unders Model</div>
-        <div class="nw-kpi-value nw-pos">
-          {{ formatUsd(performance.by_strategy['4d_under_0.5'].pnl, true) }}
+        <div class="nw-kpi-label">{{ isV1 ? 'V1 4d 0.5 Unders Model' : 'V2 4d Unders Model' }}</div>
+        <div class="nw-kpi-value" :class="strat4dPerf.pnl >= 0 ? 'nw-pos' : 'nw-neg'">
+          {{ formatUsd(strat4dPerf.pnl, true) }}
         </div>
         <div class="nw-kpi-sub">
           R&sup2; = {{ (models['4d'].r2 * 100).toFixed(2) }}% (p={{ models['4d'].f_pval.toFixed(4) }}) &middot;
-          {{ performance.by_strategy['4d_under_0.5'].roi_pct >= 0 ? '+' : '' }}{{ performance.by_strategy['4d_under_0.5'].roi_pct.toFixed(1) }}% ROI
+          {{ strat4dPerf.roi_pct >= 0 ? '+' : '' }}{{ strat4dPerf.roi_pct.toFixed(1) }}% ROI
         </div>
       </div>
 
       <div class="nw-kpi-card" v-if="models && models['2d']">
-        <div class="nw-kpi-label">2d 0.5 Both (O/U) Model</div>
-        <div class="nw-kpi-value nw-pos">
-          {{ formatUsd(performance.by_strategy['2d_both_0.5'].pnl, true) }}
+        <div class="nw-kpi-label">{{ isV1 ? 'V1 2d 0.5 Both (O/U) Model' : 'V2 2d Unders Model' }}</div>
+        <div class="nw-kpi-value" :class="strat2dPerf.pnl >= 0 ? 'nw-pos' : 'nw-neg'">
+          {{ formatUsd(strat2dPerf.pnl, true) }}
         </div>
         <div class="nw-kpi-sub">
           R&sup2; = {{ (models['2d'].r2 * 100).toFixed(2) }}% (p={{ models['2d'].f_pval.toFixed(4) }}) &middot;
-          {{ performance.by_strategy['2d_both_0.5'].roi_pct >= 0 ? '+' : '' }}{{ performance.by_strategy['2d_both_0.5'].roi_pct.toFixed(1) }}% ROI
+          {{ strat2dPerf.roi_pct >= 0 ? '+' : '' }}{{ strat2dPerf.roi_pct.toFixed(1) }}% ROI
         </div>
       </div>
 
@@ -53,26 +53,32 @@
           {{ headlineRor.ror_hard_5yr.toFixed(2) }}%
         </div>
         <div class="nw-kpi-sub">
-          50%-edge stress: {{ headlineRor.ror_half_edge_5yr.toFixed(2) }}% &middot;
-          Inf RoR: {{ headlineRor.ror_infinite.toFixed(2) }}%
+          <span v-if="headlineRor.ror_uncertain_5yr !== undefined">
+            EV-uncertain: {{ headlineRor.ror_uncertain_5yr.toFixed(2) }}% &middot;
+          </span>
+          50%-edge: {{ headlineRor.ror_half_edge_5yr.toFixed(2) }}%
         </div>
       </div>
     </section>
 
-    <!-- Live OLS Regression Fit for 4d & 2d Models -->
+    <!-- Live Regression Fit for 4d & 2d Models -->
     <div class="nw-grid-2">
       <div v-for="hKey in ['4d', '2d']" :key="hKey" class="nw-card">
         <div class="nw-card-header">
           <div>
             <div class="nw-card-title">
-              {{ hKey === '4d' ? '4-Day Out (-96h) OLS Model' : '2-Day Out (-48h) OLS Model' }}
+              {{ hKey === '4d' ? '4-Day Out (-96h)' : '2-Day Out (-48h)' }} {{ isV1 ? 'V1 Legacy OLS Model' : 'V2 Weather Model' }}
             </div>
-            <div class="nw-card-subtitle">
-              Target: <code>Actual Total &minus; Mean MI O/U</code> &middot; Linear weather (no Temp&sup2;) &middot; Outdoor games only
+            <div class="nw-card-subtitle" v-if="!isV1">
+              Target: <code>Actual Total &minus; Clean Median MI O/U</code> &middot; Non-positive Wind &amp; Rain (&beta; &le; 0) &middot; Reg/Post Outdoor
+            </div>
+            <div class="nw-card-subtitle" v-else>
+              Target: <code>Actual Total &minus; Mean MI O/U</code> &middot; 5-var OLS (incl. Preseason) &middot; Outdoor games
             </div>
           </div>
           <span class="nw-badge" :class="hKey === '4d' ? 'nw-badge-4d' : 'nw-badge-2d'">
-            {{ hKey === '4d' ? 'Unders Only (&le; -0.5)' : 'Overs & Unders (&plusmn;0.5)' }}
+            <template v-if="!isV1">Unders Only (&le; -0.5 &amp; EV &ge; +0.5%)</template>
+            <template v-else>{{ hKey === '4d' ? 'Unders Only (&le; -0.5)' : 'Overs & Unders (&plusmn;0.5)' }}</template>
           </span>
         </div>
 
@@ -137,7 +143,9 @@
     <div class="nw-card" v-if="equityCurve.length > 1">
       <div class="nw-card-header">
         <div>
-          <div class="nw-card-title">Cumulative Bet Performance (Actual Recorded MI Sportsbook Odds, $100 Flat Bets)</div>
+          <div class="nw-card-title">
+            Cumulative {{ isV1 ? 'V1 Legacy' : 'V2 Model' }} Bet Performance (Actual Recorded MI Sportsbook Odds, $100 Flat Bets)
+          </div>
           <div class="nw-card-subtitle">
             Chronological P&amp;L across {{ performance.combined.bets.toLocaleString() }} settled bets
             ({{ performance.live_only.bets }} live production + {{ performance.historical_cv.bets }} LOSO-CV historical)
@@ -175,8 +183,8 @@
 
       <div class="nw-legend">
         <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#38bdf8"></span>Combined ({{ formatUsd(performance.combined.pnl, true) }})</span>
-        <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#22c55e"></span>4d 0.5 Unders ({{ formatUsd(performance.by_strategy['4d_under_0.5'].pnl, true) }})</span>
-        <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#a78bfa"></span>2d 0.5 Both ({{ formatUsd(performance.by_strategy['2d_both_0.5'].pnl, true) }})</span>
+        <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#22c55e"></span>{{ strat4dLabel }} ({{ formatUsd(strat4dPerf.pnl, true) }})</span>
+        <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#a78bfa"></span>{{ strat2dLabel }} ({{ formatUsd(strat2dPerf.pnl, true) }})</span>
       </div>
     </div>
 
@@ -184,7 +192,7 @@
     <div class="nw-card">
       <div class="nw-card-header">
         <div>
-          <div class="nw-card-title">Actual Bet Performance Summary</div>
+          <div class="nw-card-title">Actual {{ isV1 ? 'V1 Legacy' : 'V2 Model' }} Bet Performance Summary</div>
           <div class="nw-card-subtitle">All figures use each Michigan sportsbook's exact recorded Over/Under American odds.</div>
         </div>
       </div>
@@ -227,8 +235,10 @@
     <div class="nw-card" v-if="performance.by_season && performance.by_season.length">
       <div class="nw-card-header">
         <div>
-          <div class="nw-card-title">Year-by-Year Strategy Breakdown</div>
-          <div class="nw-card-subtitle">Annual profitability for 4d 0.5 Unders, 2d 0.5 Both, and Combined portfolio.</div>
+          <div class="nw-card-title">Year-by-Year {{ isV1 ? 'V1 Legacy' : 'V2' }} Strategy Breakdown</div>
+          <div class="nw-card-subtitle">
+            Annual profitability for {{ strat4dLabel }}, {{ strat2dLabel }}, and Combined portfolio.
+          </div>
         </div>
       </div>
 
@@ -240,9 +250,9 @@
               <th class="nw-num">4d U Bets</th>
               <th class="nw-num">4d U Win%</th>
               <th class="nw-num">4d U P&amp;L</th>
-              <th class="nw-num">2d Both Bets</th>
-              <th class="nw-num">2d Both Win%</th>
-              <th class="nw-num">2d Both P&amp;L</th>
+              <th class="nw-num">{{ isV1 ? '2d Both Bets' : '2d U Bets' }}</th>
+              <th class="nw-num">{{ isV1 ? '2d Both Win%' : '2d U Win%' }}</th>
+              <th class="nw-num">{{ isV1 ? '2d Both P&L' : '2d U P&L' }}</th>
               <th class="nw-num">Combined Bets</th>
               <th class="nw-num">Combined P&amp;L</th>
               <th class="nw-num">Combined ROI</th>
@@ -251,12 +261,12 @@
           <tbody>
             <tr v-for="s in [...performance.by_season].reverse()" :key="s.season">
               <td><strong>{{ s.season }}</strong></td>
-              <td class="nw-num">{{ s['4d_under_0.5'].bets }}</td>
-              <td class="nw-num nw-muted">{{ s['4d_under_0.5'].win_pct.toFixed(1) }}%</td>
-              <td class="nw-num" :class="s['4d_under_0.5'].pnl >= 0 ? 'nw-pos' : 'nw-neg'">{{ formatUsd(s['4d_under_0.5'].pnl, true) }}</td>
-              <td class="nw-num">{{ s['2d_both_0.5'].bets }}</td>
-              <td class="nw-num nw-muted">{{ s['2d_both_0.5'].win_pct.toFixed(1) }}%</td>
-              <td class="nw-num" :class="s['2d_both_0.5'].pnl >= 0 ? 'nw-pos' : 'nw-neg'">{{ formatUsd(s['2d_both_0.5'].pnl, true) }}</td>
+              <td class="nw-num">{{ seasonStrat(s, '4d').bets }}</td>
+              <td class="nw-num nw-muted">{{ seasonStrat(s, '4d').win_pct.toFixed(1) }}%</td>
+              <td class="nw-num" :class="seasonStrat(s, '4d').pnl >= 0 ? 'nw-pos' : 'nw-neg'">{{ formatUsd(seasonStrat(s, '4d').pnl, true) }}</td>
+              <td class="nw-num">{{ seasonStrat(s, '2d').bets }}</td>
+              <td class="nw-num nw-muted">{{ seasonStrat(s, '2d').win_pct.toFixed(1) }}%</td>
+              <td class="nw-num" :class="seasonStrat(s, '2d').pnl >= 0 ? 'nw-pos' : 'nw-neg'">{{ formatUsd(seasonStrat(s, '2d').pnl, true) }}</td>
               <td class="nw-num"><strong>{{ s.combined.bets }}</strong></td>
               <td class="nw-num" :class="s.combined.pnl >= 0 ? 'nw-pos' : 'nw-neg'">{{ formatUsd(s.combined.pnl, true) }}</td>
               <td class="nw-num" :class="s.combined.roi_pct >= 0 ? 'nw-pos' : 'nw-neg'">{{ s.combined.roi_pct >= 0 ? '+' : '' }}{{ s.combined.roi_pct.toFixed(2) }}%</td>
@@ -277,7 +287,39 @@ const props = defineProps({
   performance: { type: Object, required: true },
   ror: { type: Object, default: () => ({}) },
   watchlistCount: { type: Number, default: 0 },
+  modelVersion: { type: String, default: 'v2' },
 })
+
+const isV1 = computed(() => props.modelVersion === 'v1')
+const strat4dKey = computed(() => (isV1.value ? '4d_under_0.5' : 'v2_4d_under'))
+const strat2dKey = computed(() => (isV1.value ? '2d_both_0.5' : 'v2_2d_under'))
+const strat4dLabel = computed(() => (isV1.value ? '4d 0.5 Unders' : '4d Unders (V2)'))
+const strat2dLabel = computed(() => (isV1.value ? '2d 0.5 Both' : '2d Unders (V2)'))
+
+const emptyGroup = {
+  bets: 0, pending: 0, wins: 0, losses: 0, pushes: 0,
+  win_pct: 0, total_stake: 0, pnl: 0, roi_pct: 0,
+  avg_odds: null, avg_bets_per_week: 0, max_bets_per_week: 0,
+}
+
+const strat4dPerf = computed(() =>
+  props.performance.by_strategy?.[strat4dKey.value] ||
+  props.performance.by_strategy?.strat_4d ||
+  emptyGroup
+)
+
+const strat2dPerf = computed(() =>
+  props.performance.by_strategy?.[strat2dKey.value] ||
+  props.performance.by_strategy?.strat_2d ||
+  emptyGroup
+)
+
+function seasonStrat(s, horizon) {
+  if (horizon === '4d') {
+    return s[strat4dKey.value] || s.strat_4d || emptyGroup
+  }
+  return s[strat2dKey.value] || s.strat_2d || emptyGroup
+}
 
 const headlineRor = computed(() => {
   const rows = props.ror?.table || []
@@ -285,15 +327,26 @@ const headlineRor = computed(() => {
   return rows.find((r) => r.strategy_key === 'combined' && r.bankroll === targetB) || null
 })
 
-const summaryRows = computed(() => [
-  { label: 'Combined Portfolio (4d U + 2d Both)', data: props.performance.combined },
-  { label: '4d 0.5 Unders Only', data: props.performance.by_strategy['4d_under_0.5'] },
-  { label: '2d 0.5 Both (Overs + Unders)', data: props.performance.by_strategy['2d_both_0.5'] },
-  { label: 'All Under Bets', data: props.performance.by_side.Under },
-  { label: 'All Over Bets', data: props.performance.by_side.Over },
-  { label: 'Live Production Bets Only (Cron)', data: props.performance.live_only },
-  { label: 'Historical LOSO-CV Baseline (2019–2026)', data: props.performance.historical_cv },
-])
+const summaryRows = computed(() => {
+  if (!isV1.value) {
+    return [
+      { label: 'Combined V2 Portfolio (4d + 2d Unders)', data: props.performance.combined },
+      { label: '4d Unders (V2 — 96h)', data: strat4dPerf.value },
+      { label: '2d Unders (V2 — 48h)', data: strat2dPerf.value },
+      { label: 'Live Production V2 Bets Only (Cron)', data: props.performance.live_only },
+      { label: 'Historical LOSO-CV V2 Baseline (2019–2026)', data: props.performance.historical_cv },
+    ]
+  }
+  return [
+    { label: 'Combined V1 Portfolio (4d U + 2d Both)', data: props.performance.combined },
+    { label: '4d 0.5 Unders Only (V1)', data: strat4dPerf.value },
+    { label: '2d 0.5 Both (Overs + Unders, V1)', data: strat2dPerf.value },
+    { label: 'All V1 Under Bets', data: props.performance.by_side.Under },
+    { label: 'All V1 Over Bets', data: props.performance.by_side.Over },
+    { label: 'Live Production V1 Bets Only (Cron)', data: props.performance.live_only },
+    { label: 'Historical LOSO-CV V1 Baseline (2019–2026)', data: props.performance.historical_cv },
+  ]
+})
 
 const svgW = 920
 const svgH = 260

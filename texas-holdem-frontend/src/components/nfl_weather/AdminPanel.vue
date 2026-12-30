@@ -34,7 +34,7 @@
           <div>
             <div class="nw-card-title">Admin Controls &amp; Manual Scrape</div>
             <div class="nw-card-subtitle">
-              Trigger an immediate scrape of Michigan sportsbooks, ESPN scores, and Open-Meteo weather, refit OLS models, and evaluate any due 96h/48h games.
+              Trigger an immediate scrape of Michigan sportsbooks, ESPN scores, and Open-Meteo weather, refit V2 &amp; V1 models, and evaluate any due 96h/48h games (email alerts fire for V2 triggers only).
             </div>
           </div>
           <div style="display: flex; gap: 10px; flex-wrap: wrap;">
@@ -122,7 +122,7 @@
           </label>
           <label class="chk-label">
             <input type="checkbox" v-model="newSub.notify_2d" />
-            2d O/U
+            2d Unders
           </label>
           <button class="nw-btn nw-btn-primary" type="submit" :disabled="emailSubmitting">
             {{ emailSubmitting ? 'Adding...' : 'Add Email' }}
@@ -144,7 +144,7 @@
                 <th>Name</th>
                 <th>Status</th>
                 <th>4d Unders</th>
-                <th>2d O/U</th>
+                <th>2d Unders</th>
                 <th>Added ({{ localTzAbbr }})</th>
                 <th class="nw-num">Actions</th>
               </tr>
@@ -300,18 +300,23 @@
 </template>
 
 <script setup>
-/* global defineEmits */
-import { computed, onMounted, reactive, ref } from 'vue'
+/* global defineProps, defineEmits */
+import { computed, onMounted, reactive, ref, watch } from 'vue'
 import { NFL_WEATHER_API, formatLocalDateTime, getLocalTzAbbr } from './api'
 
 const localTzAbbr = getLocalTzAbbr()
 
-const emit = defineEmits(['scrape-complete'])
+const props = defineProps({
+  initialAuthenticated: { type: Boolean, default: false },
+  initialPassword: { type: String, default: '' },
+})
+
+const emit = defineEmits(['scrape-complete', 'auth-change'])
 
 const SESSION_KEY = 'nfl_weather_admin_pw'
 
-const authenticated = ref(false)
-const adminPassword = ref('')
+const authenticated = ref(props.initialAuthenticated)
+const adminPassword = ref(props.initialPassword)
 const passwordInput = ref('')
 const authLoading = ref(false)
 const authError = ref('')
@@ -383,6 +388,7 @@ async function login() {
     sessionStorage.setItem(SESSION_KEY, passwordInput.value)
     passwordInput.value = ''
     authenticated.value = true
+    emit('auth-change', { authenticated: true, password: adminPassword.value })
     await Promise.all([fetchSubscribers(), fetchScrapeRuns(), fetchEmailStatus()])
   } catch (err) {
     authError.value = `Verification error: ${err.message}`
@@ -398,6 +404,7 @@ function logout() {
   subscribers.value = []
   scrapeRuns.value = []
   scrapeMsg.value = null
+  emit('auth-change', { authenticated: false, password: '' })
 }
 
 async function fetchSubscribers() {
@@ -533,11 +540,14 @@ async function triggerScrape() {
       return
     }
     const emailNote = data.email_alerts?.sent
-      ? `, ${data.email_alerts.sent} alert email(s) sent`
+      ? `, ${data.email_alerts.sent} V2 alert email(s) sent`
+      : ''
+    const v1Note = data.new_bets_v1_created !== undefined
+      ? ` (+${data.new_bets_v1_created} legacy V1)`
       : ''
     scrapeMsg.value = {
       ok: true,
-      text: `Scrape #${data.run_id} finished: ${data.games_updated} games updated, ${data.odds_rows_saved} MI odds rows, ${data.weather_rows_saved} weather forecasts, ${data.new_bets_created} new bets created, ${data.bets_settled} settled${emailNote}.`,
+      text: `Scrape #${data.run_id} finished: ${data.games_updated} games updated, ${data.odds_rows_saved} MI odds rows, ${data.weather_rows_saved} weather forecasts, ${data.new_bets_created} new V2 bets${v1Note}, ${data.bets_settled} settled${emailNote}.`,
     }
     await Promise.all([fetchScrapeRuns(), fetchEmailStatus()])
     emit('scrape-complete')
@@ -548,16 +558,33 @@ async function triggerScrape() {
   }
 }
 
+watch(
+  () => [props.initialAuthenticated, props.initialPassword],
+  async ([isAuth, pw]) => {
+    if (isAuth && pw && !authenticated.value) {
+      adminPassword.value = pw
+      authenticated.value = true
+      await Promise.all([fetchSubscribers(), fetchScrapeRuns(), fetchEmailStatus()])
+    }
+  }
+)
+
 onMounted(async () => {
+  if (authenticated.value && adminPassword.value) {
+    await Promise.all([fetchSubscribers(), fetchScrapeRuns(), fetchEmailStatus()])
+    return
+  }
   const saved = sessionStorage.getItem(SESSION_KEY)
   if (saved) {
     const check = await verifyPassword(saved)
     if (check.ok) {
       adminPassword.value = saved
       authenticated.value = true
+      emit('auth-change', { authenticated: true, password: saved })
       await Promise.all([fetchSubscribers(), fetchScrapeRuns(), fetchEmailStatus()])
     } else {
       sessionStorage.removeItem(SESSION_KEY)
+      emit('auth-change', { authenticated: false, password: '' })
     }
   }
 })

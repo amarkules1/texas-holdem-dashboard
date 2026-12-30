@@ -113,7 +113,9 @@ def _extract_mi_total_books(odds_views: list[dict] | None) -> dict:
         book = str(ov.get("sportsbook") or "").strip().lower()
         if book not in MI_SPORTSBOOKS:
             continue
-        cl = ov.get("currentLine") or ov.get("openingLine") or {}
+        # Strictly use live currentLine only — never fall back to openingLine, which may be
+        # days old when a sportsbook temporarily suspends/takes down a total line.
+        cl = ov.get("currentLine") or {}
         total_line = cl.get("total")
         over_odds = cl.get("overOdds")
         under_odds = cl.get("underOdds")
@@ -309,10 +311,6 @@ def _extract_espn_dk_total(competition: dict) -> dict | None:
         t_block = od.get("total") or {}
         over_odds = _parse_espn_odds_num(((t_block.get("over") or {}).get("close") or {}).get("odds"))
         under_odds = _parse_espn_odds_num(((t_block.get("under") or {}).get("close") or {}).get("odds"))
-        if over_odds is None:
-            over_odds = _parse_espn_odds_num(((t_block.get("over") or {}).get("open") or {}).get("odds"))
-        if under_odds is None:
-            under_odds = _parse_espn_odds_num(((t_block.get("under") or {}).get("open") or {}).get("odds"))
         return {
             "total_line": total_line,
             "over_odds": over_odds,
@@ -890,11 +888,13 @@ def run_hourly_scrape(conn_string: str | None = None) -> dict:
 
         model_res = evaluate_and_update_bets_and_models(conn_string=conn_string)
 
+        # Trigger emails are strictly sent ONLY for V2 model bets going forward
+        v2_new_bets = model_res.get("new_bets_v2") or []
         email_res = {"attempted": 0, "sent": 0, "failed": 0}
-        if model_res["new_bets"]:
+        if v2_new_bets:
             try:
                 from nfl_weather.notifier import send_bet_trigger_alerts
-                email_res = send_bet_trigger_alerts(model_res["new_bets"], conn_string=conn_string)
+                email_res = send_bet_trigger_alerts(v2_new_bets, conn_string=conn_string)
                 if email_res.get("failed"):
                     warnings.append(f"Email alert partial failure: {'; '.join(email_res.get('errors') or [])}")
             except Exception as exc:

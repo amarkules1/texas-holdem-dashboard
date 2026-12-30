@@ -32,7 +32,12 @@ from flask_limiter.util import get_remote_address
 import psycopg2
 
 from nfl_weather.db import db_session, get_db_schema
-from nfl_weather.model import compute_full_stats
+from nfl_weather.model import (
+    V1_STRATEGIES,
+    V2_STRATEGIES,
+    compute_full_stats,
+    strategy_display_label,
+)
 from nfl_weather.notifier import get_resend_config, send_test_email
 from nfl_weather.scraper import run_hourly_scrape
 from nfl_weather.venues import sportsbook_display_name
@@ -165,11 +170,11 @@ def api_health():
             f"""
             SELECT
                 (SELECT COUNT(*) FROM {sc}.games) AS games,
-                (SELECT COUNT(*) FROM {sc}.games WHERE indoor_outdoor = 'Outdoors' AND status = 'final') AS completed_outdoor_games,
+                (SELECT COUNT(*) FROM {sc}.games WHERE indoor_outdoor = 'Outdoors' AND status = 'final' AND COALESCE(game_type, 'REG') != 'PRE') AS completed_outdoor_games,
                 (SELECT COUNT(*) FROM {sc}.odds_snapshots) AS odds_snapshots,
                 (SELECT COUNT(*) FROM {sc}.weather_snapshots) AS weather_snapshots,
-                (SELECT COUNT(*) FROM {sc}.bets) AS total_bets,
-                (SELECT COUNT(*) FROM {sc}.bets WHERE status = 'pending') AS pending_bets
+                (SELECT COUNT(*) FROM {sc}.bets WHERE model_version = 'v2') AS total_bets,
+                (SELECT COUNT(*) FROM {sc}.bets WHERE model_version = 'v2' AND status = 'pending') AS pending_bets
             """
         )
         counts = cur.fetchone()
@@ -178,6 +183,7 @@ def api_health():
 
     return jsonify({
         "status": "ok",
+        "model_version": "v2",
         "database": "postgresql",
         "schema": sc,
         "counts": dict(counts),
@@ -215,7 +221,7 @@ def api_public_subscribe():
     if not email or len(email) > 254 or not EMAIL_RE.match(email):
         return jsonify({"status": "error", "message": "Please enter a valid email address."}), 400
     if not notify_4d and not notify_2d:
-        return jsonify({"status": "error", "message": "Select at least one alert strategy (4d Unders or 2d O/U)."}), 400
+        return jsonify({"status": "error", "message": "Select at least one alert strategy (4d Unders or 2d Unders)."}), 400
 
     now_iso = _utc_now_iso()
     with db_session() as (_, cur):
@@ -523,13 +529,14 @@ def api_admin_emails_test():
         return jsonify({"status": "error", "message": str(exc)}), 400
 
 
-@nfl_weather_bp.route("/bets", methods=["GET"])
-def api_bets():
+def _query_bets_payload(model_version: str = "v2"):
     """
-    Returns recommended & historical bets sorted MOST RECENT FIRST:
-    pending upcoming bets appear first, followed by settled bets ordered by kickoff_ts DESC.
+    Shared query helper returning paginated bets strictly for `model_version` ('v2' or 'v1').
     """
     sc = get_db_schema()
+    mv = "v1" if str(model_version).lower() == "v1" else "v2"
+    allowed_strategies = V1_STRATEGIES if mv == "v1" else V2_STRATEGIES
+
     strategy = request.args.get("strategy", "all").strip()
     status = request.args.get("status", "all").strip()
     source = request.args.get("source", "all").strip()
@@ -538,10 +545,10 @@ def api_bets():
     limit = min(int(request.args.get("limit", 200)), 2000)
     offset = max(int(request.args.get("offset", 0)), 0)
 
-    where = ["1=1"]
-    params = []
+    where = ["b.model_version = %s"]
+    params = [mv]
 
-    if strategy in ("4d_under_0.5", "2d_both_0.5"):
+    if strategy in allowed_strategies:
         where.append("b.strategy = %s")
         params.append(strategy)
 
@@ -604,11 +611,12 @@ def api_bets():
     for r in rows:
         d = dict(r)
         d["sportsbook_name"] = sportsbook_display_name(d["sportsbook"])
-        d["strategy_label"] = "4d 0.5 Under" if d["strategy"] == "4d_under_0.5" else "2d 0.5 O/U"
+        d["strategy_label"] = strategy_display_label(d["strategy"])
         d["matchup"] = f"{d['away_team']} @ {d['home_team']}"
         bets.append(d)
 
     return jsonify({
+        "model_version": mv,
         "total": total_count,
         "limit": limit,
         "offset": offset,
@@ -616,8 +624,7 @@ def api_bets():
     })
 
 
-@nfl_weather_bp.route("/stats", methods=["GET"])
-def api_stats():
+def _parse_ror_query_args() -> tuple[float, float]:
     try:
         bankroll = float(request.args.get("bankroll", 5000))
         bankroll = max(500.0, min(bankroll, 250000.0))
@@ -630,7 +637,36 @@ def api_stats():
     except (TypeError, ValueError):
         unit_stake = 100.0
 
-    data = compute_full_stats(custom_bankroll=bankroll, unit_stake=unit_stake)
+    return bankroll, unit_stake
+
+
+@nfl_weather_bp.route("/bets", methods=["GET"])
+def api_bets():
+    """Public V2 recommended & historical bets sorted MOST RECENT FIRST."""
+    return _query_bets_payload(model_version="v2")
+
+
+@nfl_weather_bp.route("/stats", methods=["GET"])
+def api_stats():
+    """Public V2 model fit, bet performance, Risk of Ruin, and upcoming watchlist."""
+    bankroll, unit_stake = _parse_ror_query_args()
+    data = compute_full_stats(custom_bankroll=bankroll, unit_stake=unit_stake, model_version="v2")
+    return jsonify(data)
+
+
+@nfl_weather_bp.route("/admin/v1/bets", methods=["GET"])
+@require_admin
+def api_admin_v1_bets():
+    """Admin-only legacy V1 recommended & historical bets."""
+    return _query_bets_payload(model_version="v1")
+
+
+@nfl_weather_bp.route("/admin/v1/stats", methods=["GET"])
+@require_admin
+def api_admin_v1_stats():
+    """Admin-only legacy V1 model fit, bet performance, Risk of Ruin, and upcoming watchlist."""
+    bankroll, unit_stake = _parse_ror_query_args()
+    data = compute_full_stats(custom_bankroll=bankroll, unit_stake=unit_stake, model_version="v1")
     return jsonify(data)
 
 

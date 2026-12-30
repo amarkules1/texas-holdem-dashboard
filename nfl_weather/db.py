@@ -124,6 +124,7 @@ CREATE INDEX IF NOT EXISTS idx_nfl_weather_game_horizon ON {schema}.weather_snap
 CREATE TABLE IF NOT EXISTS {schema}.bets (
     id                  SERIAL PRIMARY KEY,
     game_id             BIGINT NOT NULL REFERENCES {schema}.games(game_id) ON DELETE CASCADE,
+    model_version       TEXT NOT NULL DEFAULT 'v1',
     strategy            TEXT NOT NULL,
     horizon             TEXT NOT NULL,
     side                TEXT NOT NULL,
@@ -132,6 +133,7 @@ CREATE TABLE IF NOT EXISTS {schema}.bets (
     american_odds       DOUBLE PRECISION NOT NULL,
     mean_market_line    DOUBLE PRECISION,
     predicted_deviation DOUBLE PRECISION NOT NULL,
+    ev_pct              DOUBLE PRECISION,
     pred_wind_mph       DOUBLE PRECISION,
     pred_rain_in        DOUBLE PRECISION,
     pred_snow_in        DOUBLE PRECISION,
@@ -151,11 +153,13 @@ CREATE INDEX IF NOT EXISTS idx_nfl_bets_created ON {schema}.bets(created_at DESC
 
 CREATE TABLE IF NOT EXISTS {schema}.strategy_evaluations (
     game_id             BIGINT NOT NULL REFERENCES {schema}.games(game_id) ON DELETE CASCADE,
+    model_version       TEXT NOT NULL DEFAULT 'v1',
     strategy            TEXT NOT NULL,
     horizon             TEXT NOT NULL,
     evaluated_at        TEXT NOT NULL,
     hours_to_kickoff    DOUBLE PRECISION NOT NULL,
     predicted_deviation DOUBLE PRECISION,
+    ev_pct              DOUBLE PRECISION,
     decision            TEXT NOT NULL,
     PRIMARY KEY (game_id, strategy)
 );
@@ -163,6 +167,7 @@ CREATE TABLE IF NOT EXISTS {schema}.strategy_evaluations (
 CREATE TABLE IF NOT EXISTS {schema}.model_runs (
     id                SERIAL PRIMARY KEY,
     ran_at            TEXT NOT NULL,
+    model_version     TEXT NOT NULL DEFAULT 'v1',
     horizon           TEXT NOT NULL,
     n_games           INTEGER NOT NULL,
     r2                DOUBLE PRECISION NOT NULL,
@@ -217,6 +222,17 @@ def init_db(conn_string: str | None = None) -> None:
     with db_session(conn_string) as (_, cur):
         cur.execute(ddl)
         # Idempotent migrations for existing deployments
+        cur.execute(f"ALTER TABLE {schema}.bets ADD COLUMN IF NOT EXISTS model_version TEXT NOT NULL DEFAULT 'v1'")
+        cur.execute(f"ALTER TABLE {schema}.bets ADD COLUMN IF NOT EXISTS ev_pct DOUBLE PRECISION")
+        cur.execute(f"CREATE INDEX IF NOT EXISTS idx_nfl_bets_model_version ON {schema}.bets(model_version)")
+        cur.execute(f"UPDATE {schema}.bets SET model_version = 'v2' WHERE strategy LIKE 'v2_%' AND model_version != 'v2'")
+
+        cur.execute(f"ALTER TABLE {schema}.strategy_evaluations ADD COLUMN IF NOT EXISTS model_version TEXT NOT NULL DEFAULT 'v1'")
+        cur.execute(f"ALTER TABLE {schema}.strategy_evaluations ADD COLUMN IF NOT EXISTS ev_pct DOUBLE PRECISION")
+        cur.execute(f"UPDATE {schema}.strategy_evaluations SET model_version = 'v2' WHERE strategy LIKE 'v2_%' AND model_version != 'v2'")
+
+        cur.execute(f"ALTER TABLE {schema}.model_runs ADD COLUMN IF NOT EXISTS model_version TEXT NOT NULL DEFAULT 'v1'")
+
         cur.execute(f"ALTER TABLE {schema}.email_subscribers ADD COLUMN IF NOT EXISTS unsubscribed INTEGER NOT NULL DEFAULT 0")
         cur.execute(f"ALTER TABLE {schema}.email_subscribers ADD COLUMN IF NOT EXISTS unsubscribed_at TEXT")
         cur.execute(f"ALTER TABLE {schema}.email_subscribers ADD COLUMN IF NOT EXISTS unsubscribe_token TEXT")

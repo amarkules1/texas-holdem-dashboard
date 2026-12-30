@@ -1,4 +1,15 @@
 export const NFL_WEATHER_API = `${process.env.VUE_APP_REST_ENDPOINT || ''}/api/nfl-weather`
+export const ADMIN_SESSION_KEY = 'nfl_weather_admin_pw'
+
+export async function verifyAdminPassword(pw) {
+  const res = await fetch(`${NFL_WEATHER_API}/admin/verify`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password: pw }),
+  })
+  const data = await res.json().catch(() => ({}))
+  return { ok: Boolean(res.ok && data.authenticated), message: data.message || 'Invalid password.' }
+}
 
 export function getLocalTimeZone() {
   try {

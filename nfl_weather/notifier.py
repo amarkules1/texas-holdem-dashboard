@@ -64,7 +64,13 @@ def _fmt_weather(b: dict) -> str:
 
 
 def _strategy_label(strat: str) -> str:
-    return "4d 0.5 Under" if strat == "4d_under_0.5" else "2d 0.5 O/U"
+    labels = {
+        "v2_4d_under": "4d Under (V2)",
+        "v2_2d_under": "2d Under (V2)",
+        "4d_under_0.5": "4d 0.5 Under (V1)",
+        "2d_both_0.5": "2d 0.5 O/U (V1)",
+    }
+    return labels.get(str(strat), str(strat))
 
 
 def get_base_origin(app_url: str) -> str:
@@ -110,10 +116,11 @@ def build_digest_email(
     for i, b in enumerate(bets, 1):
         strat_lbl = _strategy_label(b["strategy"])
         dev = float(b["predicted_deviation"])
+        ev_note = f" | EV: {float(b['ev_pct']):+.1f}%" if b.get("ev_pct") is not None else ""
         text_lines.append(
             f"{i}. {b['matchup']} ({b.get('venue_name') or 'Outdoor'}) — Kickoff: {b['kickoff_utc']}\n"
             f"   Play:     {b['side'].upper()} {b['line']} ({_fmt_odds(b['american_odds'])}) @ {b['sportsbook']}\n"
-            f"   Strategy: {strat_lbl} | Model Edge: {dev:+.2f} pts | Stake: ${float(b.get('stake', 100)):.0f}\n"
+            f"   Strategy: {strat_lbl} | Model Edge: {dev:+.2f} pts{ev_note} | Stake: ${float(b.get('stake', 100)):.0f}\n"
             f"   Weather:  {_fmt_weather(b)}\n"
         )
     text_lines.append(f"Dashboard: {app_url}")
@@ -133,6 +140,10 @@ def build_digest_email(
         line_str = f"{float(b['line']):.1f}"
         odds_str = html.escape(_fmt_odds(b.get("american_odds")))
         dev_str = f"{float(b['predicted_deviation']):+.2f} pts"
+        ev_sub = (
+            f"EV: {float(b['ev_pct']):+.1f}% &middot; "
+            if b.get("ev_pct") is not None else ""
+        )
         weather_str = html.escape(_fmt_weather(b))
         stake_str = f"${float(b.get('stake', 100)):.0f}"
 
@@ -156,7 +167,7 @@ def build_digest_email(
               </td>
               <td style="padding:12px 10px;border-bottom:1px solid #1e293b;text-align:right;white-space:nowrap;">
                 <div style="font-weight:700;color:#4ade80;font-size:13px;">{dev_str}</div>
-                <div style="color:#94a3b8;font-size:11px;">Stake: {stake_str}</div>
+                <div style="color:#94a3b8;font-size:11px;">{ev_sub}Stake: {stake_str}</div>
               </td>
             </tr>
             """
@@ -182,7 +193,7 @@ def build_digest_email(
       NFL Weather O/U — {len(bets)} New Bet Trigger{'s' if len(bets) != 1 else ''}
     </h2>
     <p style="margin:0 0 16px;color:#94a3b8;font-size:13px;">
-      Triggered at single-shot 96h (4d) / 48h (2d) evaluation mark using best available Michigan sportsbook line.
+      Triggered by the V2 weather model at the single-shot 96h (4d) / 48h (2d) evaluation mark using the highest-EV Michigan sportsbook line.
     </p>
     <table style="width:100%;border-collapse:collapse;background:#0f172a;border:1px solid #1e293b;border-radius:8px;overflow:hidden;">
       <thead>
@@ -269,11 +280,17 @@ def _log_email_attempt(cur, recipient: str, subject: str, bet_count: int, ok: bo
 
 def send_bet_trigger_alerts(new_bets: list[dict], conn_string: str | None = None) -> dict:
     """
-    Condenses newly triggered bets into ONE email per active subscriber matching their
+    Condenses newly triggered V2 bets into ONE email per active subscriber matching their
     strategy preferences (notify_4d / notify_2d) and sends via Resend.
+    Legacy V1 triggers are strictly excluded from email notifications.
     """
-    if not new_bets:
-        return {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "no_new_bets"}
+    v2_bets = [
+        b for b in (new_bets or [])
+        if b.get("model_version", "v2") == "v2"
+        and b.get("strategy") in ("v2_4d_under", "v2_2d_under")
+    ]
+    if not v2_bets:
+        return {"attempted": 0, "sent": 0, "failed": 0, "skipped_reason": "no_new_v2_bets"}
 
     cfg = get_resend_config()
     if not cfg["configured"]:
@@ -307,9 +324,9 @@ def send_bet_trigger_alerts(new_bets: list[dict], conn_string: str | None = None
 
     for idx, sub in enumerate(subs):
         matching = [
-            b for b in new_bets
-            if (b["strategy"] == "4d_under_0.5" and sub["notify_4d"])
-            or (b["strategy"] == "2d_both_0.5" and sub["notify_2d"])
+            b for b in v2_bets
+            if (b["strategy"] == "v2_4d_under" and sub["notify_4d"])
+            or (b["strategy"] == "v2_2d_under" and sub["notify_2d"])
         ]
         if not matching:
             continue
@@ -396,34 +413,38 @@ def send_test_email(target_email: str | None = None, conn_string: str | None = N
     sample_bets = [
         {
             "game_id": 0,
+            "model_version": "v2",
             "matchup": "CIN @ CLE",
             "venue_name": "Huntington Bank Field",
             "kickoff_utc": "2026-12-06T18:00:00Z",
-            "strategy": "2d_both_0.5",
+            "strategy": "v2_2d_under",
             "side": "Under",
             "sportsbook": "BetMGM",
             "line": 42.5,
-            "american_odds": -110,
-            "predicted_deviation": -3.37,
-            "pred_wind_mph": 21.4,
-            "pred_rain_in": 0.113,
+            "american_odds": -108,
+            "predicted_deviation": -3.77,
+            "ev_pct": 19.4,
+            "pred_wind_mph": 20.7,
+            "pred_rain_in": 0.023,
             "pred_snow_in": 0.0,
-            "pred_temp_f": 57.7,
+            "pred_temp_f": 41.0,
             "stake": 100.0,
         },
         {
             "game_id": 0,
+            "model_version": "v2",
             "matchup": "BUF @ NE",
             "venue_name": "Gillette Stadium",
             "kickoff_utc": "2026-12-06T21:25:00Z",
-            "strategy": "2d_both_0.5",
-            "side": "Over",
-            "sportsbook": "FanDuel",
+            "strategy": "v2_4d_under",
+            "side": "Under",
+            "sportsbook": "DraftKings",
             "line": 43.5,
-            "american_odds": -108,
-            "predicted_deviation": 1.07,
-            "pred_wind_mph": 4.9,
-            "pred_rain_in": 0.0,
+            "american_odds": -105,
+            "predicted_deviation": -2.41,
+            "ev_pct": 11.2,
+            "pred_wind_mph": 17.8,
+            "pred_rain_in": 0.025,
             "pred_snow_in": 0.0,
             "pred_temp_f": 37.7,
             "stake": 100.0,

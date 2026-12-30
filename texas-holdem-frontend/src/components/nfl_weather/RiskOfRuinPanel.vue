@@ -4,10 +4,10 @@
     <div class="nw-card">
       <div class="nw-card-header">
         <div>
-          <div class="nw-card-title">Risk of Ruin Calculator &amp; Stress Test</div>
+          <div class="nw-card-title">{{ isV1 ? 'V1 Legacy' : 'V2 Model' }} Risk of Ruin Calculator &amp; Stress Test</div>
           <div class="nw-card-subtitle">
-            20,000-path weekly-block bootstrap Monte Carlo (5 NFL seasons = 100 active weeks) + closed-form infinite-horizon diffusion RoR,
-            capturing intra-week game overlap and double-staked games.
+            20,000-path weekly-block bootstrap Monte Carlo (5 NFL seasons = 100 active weeks), two-stage hierarchical bootstrap
+            capturing estimation uncertainty in true EV, and 50%-edge haircut stress test.
           </div>
         </div>
         <div class="ror-controls">
@@ -29,7 +29,7 @@
           <div class="profile-title">{{ p.label }}</div>
           <div class="profile-stats">
             <div><span class="nw-muted">Unique Games:</span> <strong>{{ p.unique_games }}</strong></div>
-            <div><span class="nw-muted">Mean / Game:</span> <strong class="nw-pos">+${{ p.mean_pnl_per_game.toFixed(2) }}</strong></div>
+            <div><span class="nw-muted">Mean / Game:</span> <strong :class="p.mean_pnl_per_game >= 0 ? 'nw-pos' : 'nw-neg'">{{ formatUsd(p.mean_pnl_per_game, true) }}</strong></div>
             <div><span class="nw-muted">SD / Game:</span> <strong>${{ p.sd_pnl_per_game.toFixed(2) }}</strong></div>
             <div><span class="nw-muted">Max Wk Stake:</span> <strong>${{ p.max_weekly_stake.toLocaleString() }}</strong></div>
             <div><span class="nw-muted">Worst Week:</span> <strong class="nw-neg">{{ formatUsd(p.worst_week_pnl, true) }}</strong></div>
@@ -42,8 +42,10 @@
     <!-- Side-by-side SVG Risk of Ruin Curves -->
     <div class="nw-grid-2" v-if="ror.bankrolls && ror.bankrolls.length">
       <div class="nw-card">
-        <div class="nw-card-title">100% Observed Edge &mdash; 5-Yr Hard Ruin (%)</div>
-        <div class="nw-card-subtitle" style="margin-bottom: 10px;">Probability bankroll drops to &le; $0 over 5 NFL seasons</div>
+        <div class="nw-card-title">Uncertainty-Adjusted EV &mdash; 5-Yr Hard Ruin (%)</div>
+        <div class="nw-card-subtitle" style="margin-bottom: 10px;">
+          Two-stage hierarchical bootstrap accounting for sampling uncertainty in true edge
+        </div>
         <svg class="nw-svg-chart" :viewBox="`0 0 ${svgW} ${svgH}`">
           <g v-for="yt in [0, 10, 20, 30, 40, 50]" :key="yt">
             <line :x1="padL" :x2="svgW - padR" :y1="mapY(yt)" :y2="mapY(yt)" stroke="#1e293b" stroke-dasharray="2 4" />
@@ -53,13 +55,13 @@
           <g v-for="xt in xTicks" :key="xt.b">
             <text :x="xt.x" :y="svgH - 6" text-anchor="middle" fill="#94a3b8" font-size="10">${{ (xt.b/1000).toFixed(xt.b%1000===0?0:1) }}k</text>
           </g>
-          <polyline fill="none" stroke="#22c55e" stroke-width="2.4" :points="curvePoints('4d_under_0.5', 'ror_hard_5yr')" />
-          <polyline fill="none" stroke="#a78bfa" stroke-width="2.4" :points="curvePoints('2d_both_0.5', 'ror_hard_5yr')" />
-          <polyline fill="none" stroke="#f87171" stroke-width="2.6" :points="curvePoints('combined', 'ror_hard_5yr')" />
+          <polyline fill="none" stroke="#22c55e" stroke-width="2.4" :points="curvePoints(strat4dKey, primaryCurveField)" />
+          <polyline fill="none" stroke="#a78bfa" stroke-width="2.4" :points="curvePoints(strat2dKey, primaryCurveField)" />
+          <polyline fill="none" stroke="#f87171" stroke-width="2.6" :points="curvePoints('combined', primaryCurveField)" />
         </svg>
         <div class="nw-legend">
-          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#22c55e"></span>4d 0.5 Unders</span>
-          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#a78bfa"></span>2d 0.5 Both</span>
+          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#22c55e"></span>{{ strat4dLabel }}</span>
+          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#a78bfa"></span>{{ strat2dLabel }}</span>
           <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#f87171"></span>Combined</span>
           <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#fbbf24"></span>5% threshold</span>
         </div>
@@ -77,13 +79,13 @@
           <g v-for="xt in xTicks" :key="xt.b">
             <text :x="xt.x" :y="svgH - 6" text-anchor="middle" fill="#94a3b8" font-size="10">${{ (xt.b/1000).toFixed(xt.b%1000===0?0:1) }}k</text>
           </g>
-          <polyline fill="none" stroke="#22c55e" stroke-width="2.4" :points="curvePoints('4d_under_0.5', 'ror_half_edge_5yr')" />
-          <polyline fill="none" stroke="#a78bfa" stroke-width="2.4" :points="curvePoints('2d_both_0.5', 'ror_half_edge_5yr')" />
+          <polyline fill="none" stroke="#22c55e" stroke-width="2.4" :points="curvePoints(strat4dKey, 'ror_half_edge_5yr')" />
+          <polyline fill="none" stroke="#a78bfa" stroke-width="2.4" :points="curvePoints(strat2dKey, 'ror_half_edge_5yr')" />
           <polyline fill="none" stroke="#f87171" stroke-width="2.6" :points="curvePoints('combined', 'ror_half_edge_5yr')" />
         </svg>
         <div class="nw-legend">
-          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#22c55e"></span>4d 0.5 Unders</span>
-          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#a78bfa"></span>2d 0.5 Both</span>
+          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#22c55e"></span>{{ strat4dLabel }}</span>
+          <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#a78bfa"></span>{{ strat2dLabel }}</span>
           <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#f87171"></span>Combined</span>
           <span class="nw-legend-item"><span class="nw-legend-dot" style="background:#fbbf24"></span>5% threshold</span>
         </div>
@@ -117,7 +119,8 @@
               <th>Strategy</th>
               <th class="nw-num">Bankroll</th>
               <th class="nw-num">Units</th>
-              <th class="nw-num">5-Yr Hard Ruin</th>
+              <th class="nw-num" title="Standard point-estimate bootstrap">5-Yr Hard Ruin</th>
+              <th class="nw-num" title="Hierarchical bootstrap incorporating estimation uncertainty in true EV">5-Yr EV-Uncertain</th>
               <th class="nw-num">5-Yr Can't Cover Wk</th>
               <th class="nw-num">Infinite RoR</th>
               <th class="nw-num">50%-Edge 5-Yr RoR</th>
@@ -134,6 +137,7 @@
               <td class="nw-num"><strong>${{ r.bankroll.toLocaleString() }}</strong></td>
               <td class="nw-num nw-muted">{{ r.units }}u</td>
               <td class="nw-num" :class="rorColor(r.ror_hard_5yr)">{{ r.ror_hard_5yr.toFixed(2) }}%</td>
+              <td class="nw-num" :class="rorColor(r.ror_uncertain_5yr ?? r.ror_hard_5yr)">{{ (r.ror_uncertain_5yr ?? r.ror_hard_5yr).toFixed(2) }}%</td>
               <td class="nw-num" :class="rorColor(r.ror_margin_5yr)">{{ r.ror_margin_5yr.toFixed(2) }}%</td>
               <td class="nw-num" :class="rorColor(r.ror_infinite)">{{ r.ror_infinite.toFixed(2) }}%</td>
               <td class="nw-num" :class="rorColor(r.ror_half_edge_5yr)">{{ r.ror_half_edge_5yr.toFixed(2) }}%</td>
@@ -152,9 +156,16 @@ import { computed, ref, watch } from 'vue'
 
 const props = defineProps({
   ror: { type: Object, required: true },
+  modelVersion: { type: String, default: 'v2' },
 })
 
 const emit = defineEmits(['recalculate'])
+
+const isV1 = computed(() => props.modelVersion === 'v1')
+const strat4dKey = computed(() => (isV1.value ? '4d_under_0.5' : 'v2_4d_under'))
+const strat2dKey = computed(() => (isV1.value ? '2d_both_0.5' : 'v2_2d_under'))
+const strat4dLabel = computed(() => (isV1.value ? '4d 0.5 Unders' : '4d Unders (V2)'))
+const strat2dLabel = computed(() => (isV1.value ? '2d 0.5 Both' : '2d Unders (V2)'))
 
 const localBankroll = ref(props.ror.custom_bankroll || 5000)
 const localUnit = ref(props.ror.unit_stake || 100)
@@ -162,13 +173,19 @@ const selectedStrat = ref('combined')
 
 watch(() => props.ror.custom_bankroll, (v) => { if (v) localBankroll.value = v })
 watch(() => props.ror.unit_stake, (v) => { if (v) localUnit.value = v })
+watch(() => props.modelVersion, () => { selectedStrat.value = 'combined' })
 
-const stratTabs = [
+const stratTabs = computed(() => [
   { key: 'combined', label: 'Combined' },
-  { key: '4d_under_0.5', label: '4d 0.5 Unders' },
-  { key: '2d_both_0.5', label: '2d 0.5 Both' },
+  { key: strat4dKey.value, label: strat4dLabel.value },
+  { key: strat2dKey.value, label: strat2dLabel.value },
   { key: 'all', label: 'All' },
-]
+])
+
+const primaryCurveField = computed(() => {
+  const rows = props.ror.table || []
+  return rows.length && rows[0].ror_uncertain_5yr !== undefined ? 'ror_uncertain_5yr' : 'ror_hard_5yr'
+})
 
 const filteredRows = computed(() => {
   const rows = props.ror.table || []
@@ -209,7 +226,7 @@ function curvePoints(stratKey, field) {
   const rows = (props.ror.table || [])
     .filter((r) => r.strategy_key === stratKey)
     .sort((a, b) => a.bankroll - b.bankroll)
-  return rows.map((r) => `${mapX(r.bankroll).toFixed(1)},${mapY(r[field]).toFixed(1)}`).join(' ')
+  return rows.map((r) => `${mapX(r.bankroll).toFixed(1)},${mapY(r[field] ?? 0).toFixed(1)}`).join(' ')
 }
 
 function rorColor(pct) {
